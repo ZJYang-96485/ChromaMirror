@@ -1,0 +1,4129 @@
+{
+  "baseline": {
+    "minus_half": {
+      "same": 531,
+      "changed": 34,
+      "rejected": 0,
+      "shortfall": 0,
+      "all_rejected": 2,
+      "jointly_valid": 565,
+      "ceiling": 1.0
+    },
+    "plus_half": {
+      "same": 413,
+      "changed": 33,
+      "rejected": 119,
+      "shortfall": 96,
+      "all_rejected": 120,
+      "jointly_valid": 446,
+      "ceiling": 0.7893805309734513
+    },
+    "red_gain": {
+      "same": 520,
+      "changed": 36,
+      "rejected": 9,
+      "shortfall": 0,
+      "all_rejected": 11,
+      "jointly_valid": 556,
+      "ceiling": 0.984070796460177
+    },
+    "blue_gain": {
+      "same": 537,
+      "changed": 28,
+      "rejected": 0,
+      "shortfall": 0,
+      "all_rejected": 2,
+      "jointly_valid": 565,
+      "ceiling": 1.0
+    },
+    "left": {
+      "same": 507,
+      "changed": 58,
+      "rejected": 0,
+      "shortfall": 2,
+      "all_rejected": 2,
+      "jointly_valid": 565,
+      "ceiling": 1.0
+    },
+    "right": {
+      "same": 505,
+      "changed": 60,
+      "rejected": 0,
+      "shortfall": 4,
+      "all_rejected": 2,
+      "jointly_valid": 565,
+      "ceiling": 1.0
+    }
+  },
+  "masked": {
+    "scope": "isolated foreground",
+    "correction": "identity, no card",
+    "probe_max_error": 2.5033950805664062e-06,
+    "conditions": {
+      "original": {
+        "baseline": {
+          "attempts": 567,
+          "initial_valid": 565,
+          "valid": 565,
+          "valid_rate": 0.9964726631393298,
+          "rejected": 2,
+          "paired_valid": 565,
+          "pair_hits": 565,
+          "exact_pair": 1.0,
+          "return_initial": 1.0,
+          "return_all": 0.9964726631393298,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "eligible": 565,
+          "top2_hits": 459,
+          "top2": 0.8123893805309734,
+          "top1": 0.5539823008849557,
+          "constant_top2": 0.511504424778761,
+          "constant_pair_return_initial": 1.0,
+          "constant_pair_counts": {
+            "Autumn/Winter": 565
+          },
+          "macro_f1": 0.5540299533201603,
+          "pair_counts": {
+            "Autumn/Spring": 120,
+            "Autumn/Winter": 206,
+            "Autumn/Summer": 25,
+            "Summer/Winter": 29,
+            "Spring/Summer": 179,
+            "Spring/Winter": 6
+          },
+          "rejection_counts": {
+            "dark": 2
+          },
+          "rejected_latency_ms": {
+            "p50": 3.795624477788806,
+            "p95": 4.211162147112191
+          },
+          "valid_latency_ms": {
+            "p50": 19.534124992787838,
+            "p95": 20.464716525748372
+          },
+          "recall": {
+            "Autumn": 0.5136986301369864,
+            "Spring": 0.49640287769784175,
+            "Summer": 0.5693430656934306,
+            "Winter": 0.6363636363636364
+          },
+          "fixed": {
+            "n": 565,
+            "same": 565,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 565,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0,
+            "return_all": 0.9964726631393298,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 565,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 565,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0
+          },
+          "matched": {
+            "n": 553,
+            "same": 553,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 553,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0,
+            "top1": 0.5605786618444847,
+            "top2": 0.8137432188065099,
+            "macro_f1": 0.5602785743393057,
+            "pair_counts": {
+              "Autumn/Spring": 118,
+              "Autumn/Winter": 202,
+              "Autumn/Summer": 25,
+              "Spring/Summer": 174,
+              "Summer/Winter": 28,
+              "Spring/Winter": 6
+            },
+            "constant_top2": 0.5081374321880651,
+            "recall": {
+              "Autumn": 0.5285714285714286,
+              "Spring": 0.5036496350364964,
+              "Summer": 0.562962962962963,
+              "Winter": 0.6453900709219859
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 109122,
+            "after": 109122,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 567,
+          "initial_valid": 553,
+          "valid": 553,
+          "valid_rate": 0.9753086419753086,
+          "rejected": 14,
+          "paired_valid": 553,
+          "pair_hits": 553,
+          "exact_pair": 1.0,
+          "return_initial": 1.0,
+          "return_all": 0.9753086419753086,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "eligible": 553,
+          "top2_hits": 449,
+          "top2": 0.8119349005424955,
+          "top1": 0.5605786618444847,
+          "constant_top2": 0.5081374321880651,
+          "constant_pair_return_initial": 1.0,
+          "constant_pair_counts": {
+            "Autumn/Winter": 553
+          },
+          "macro_f1": 0.5607557735027271,
+          "pair_counts": {
+            "Autumn/Spring": 124,
+            "Autumn/Winter": 200,
+            "Autumn/Summer": 25,
+            "Spring/Summer": 173,
+            "Summer/Winter": 27,
+            "Spring/Winter": 4
+          },
+          "rejection_counts": {
+            "missing_eyes": 12,
+            "dark": 2
+          },
+          "rejected_latency_ms": {
+            "p50": 5.315020564012229,
+            "p95": 5.955485289450735
+          },
+          "valid_latency_ms": {
+            "p50": 23.0750001501292,
+            "p95": 24.34145836159587
+          },
+          "recall": {
+            "Autumn": 0.5428571428571428,
+            "Spring": 0.48905109489051096,
+            "Summer": 0.5703703703703704,
+            "Winter": 0.6382978723404256
+          },
+          "fixed": {
+            "n": 565,
+            "same": 553,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 12,
+            "missing": 12,
+            "rejection_counts": {},
+            "lost_counts": {
+              "missing_eyes": 12
+            },
+            "jointly_valid": 553,
+            "agreement": 1.0,
+            "pair_return": 0.9787610619469026,
+            "flips": 0,
+            "return_all": 0.9753086419753086,
+            "constant_pair_return": 0.9787610619469026
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 501,
+            "changed": 52,
+            "rejected": 12,
+            "lost_reference": 0,
+            "missing": 12,
+            "rejection_counts": {
+              "missing_eyes": 12
+            },
+            "lost_counts": {},
+            "jointly_valid": 553,
+            "agreement": 0.9059674502712477,
+            "pair_return": 0.8867256637168142,
+            "flips": 45
+          },
+          "matched": {
+            "n": 553,
+            "same": 553,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 553,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0,
+            "top1": 0.5605786618444847,
+            "top2": 0.8119349005424955,
+            "macro_f1": 0.5607557735027271,
+            "pair_counts": {
+              "Autumn/Spring": 124,
+              "Autumn/Winter": 200,
+              "Autumn/Summer": 25,
+              "Spring/Summer": 173,
+              "Summer/Winter": 27,
+              "Spring/Winter": 4
+            },
+            "constant_top2": 0.5081374321880651,
+            "recall": {
+              "Autumn": 0.5428571428571428,
+              "Spring": 0.48905109489051096,
+              "Summer": 0.5703703703703704,
+              "Winter": 0.6382978723404256
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 109122,
+            "after": 109122,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "label_hit_delta": -10
+      },
+      "minus_half": {
+        "baseline": {
+          "attempts": 567,
+          "initial_valid": 565,
+          "valid": 565,
+          "valid_rate": 0.9964726631393298,
+          "rejected": 2,
+          "paired_valid": 565,
+          "pair_hits": 531,
+          "exact_pair": 0.9398230088495575,
+          "return_initial": 0.9398230088495575,
+          "return_all": 0.9365079365079365,
+          "flips": 30,
+          "flip_rate": 0.05309734513274336,
+          "eligible": 565,
+          "top2_hits": 461,
+          "top2": 0.815929203539823,
+          "top1": 0.5716814159292035,
+          "constant_top2": 0.511504424778761,
+          "constant_pair_return_initial": 1.0,
+          "constant_pair_counts": {
+            "Autumn/Winter": 565
+          },
+          "macro_f1": 0.5706747508937547,
+          "pair_counts": {
+            "Autumn/Spring": 129,
+            "Autumn/Winter": 209,
+            "Autumn/Summer": 26,
+            "Summer/Winter": 27,
+            "Spring/Summer": 168,
+            "Spring/Winter": 6
+          },
+          "rejection_counts": {
+            "dark": 2
+          },
+          "rejected_latency_ms": {
+            "p50": 3.7740415427833796,
+            "p95": 4.124254430644214
+          },
+          "valid_latency_ms": {
+            "p50": 19.57737491466105,
+            "p95": 20.646924944594502
+          },
+          "recall": {
+            "Autumn": 0.547945205479452,
+            "Spring": 0.4892086330935252,
+            "Summer": 0.5766423357664233,
+            "Winter": 0.6713286713286714
+          },
+          "fixed": {
+            "n": 565,
+            "same": 531,
+            "changed": 34,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 565,
+            "agreement": 0.9398230088495575,
+            "pair_return": 0.9398230088495575,
+            "flips": 30,
+            "return_all": 0.9365079365079365,
+            "constant_pair_return": 1.0,
+            "shortfall": 0
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 531,
+            "changed": 34,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 565,
+            "agreement": 0.9398230088495575,
+            "pair_return": 0.9398230088495575,
+            "flips": 30
+          },
+          "matched": {
+            "n": 553,
+            "same": 519,
+            "changed": 34,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 553,
+            "agreement": 0.9385171790235082,
+            "pair_return": 0.9385171790235082,
+            "flips": 29,
+            "top1": 0.5768535262206148,
+            "top2": 0.8173598553345389,
+            "macro_f1": 0.5756847166869578,
+            "pair_counts": {
+              "Autumn/Spring": 127,
+              "Autumn/Winter": 205,
+              "Autumn/Summer": 26,
+              "Spring/Summer": 163,
+              "Summer/Winter": 26,
+              "Spring/Winter": 6
+            },
+            "constant_top2": 0.5081374321880651,
+            "recall": {
+              "Autumn": 0.5642857142857143,
+              "Spring": 0.49635036496350365,
+              "Summer": 0.5703703703703704,
+              "Winter": 0.6737588652482269
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 0,
+            "after": 0,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 567,
+          "initial_valid": 553,
+          "valid": 553,
+          "valid_rate": 0.9753086419753086,
+          "rejected": 14,
+          "paired_valid": 553,
+          "pair_hits": 515,
+          "exact_pair": 0.9312839059674503,
+          "return_initial": 0.9312839059674503,
+          "return_all": 0.908289241622575,
+          "flips": 28,
+          "flip_rate": 0.05063291139240506,
+          "eligible": 553,
+          "top2_hits": 453,
+          "top2": 0.8191681735985533,
+          "top1": 0.5623869801084991,
+          "constant_top2": 0.5081374321880651,
+          "constant_pair_return_initial": 1.0,
+          "constant_pair_counts": {
+            "Autumn/Winter": 553
+          },
+          "macro_f1": 0.5620248942397176,
+          "pair_counts": {
+            "Autumn/Spring": 123,
+            "Autumn/Winter": 213,
+            "Autumn/Summer": 21,
+            "Spring/Summer": 166,
+            "Summer/Winter": 26,
+            "Spring/Winter": 4
+          },
+          "rejection_counts": {
+            "missing_eyes": 12,
+            "dark": 2
+          },
+          "rejected_latency_ms": {
+            "p50": 5.3634579526260495,
+            "p95": 6.4187978743575504
+          },
+          "valid_latency_ms": {
+            "p50": 23.043458117172122,
+            "p95": 24.377641547471285
+          },
+          "recall": {
+            "Autumn": 0.5642857142857143,
+            "Spring": 0.46715328467153283,
+            "Summer": 0.5703703703703704,
+            "Winter": 0.6453900709219859
+          },
+          "fixed": {
+            "n": 565,
+            "same": 515,
+            "changed": 38,
+            "rejected": 0,
+            "lost_reference": 12,
+            "missing": 12,
+            "rejection_counts": {},
+            "lost_counts": {
+              "missing_eyes": 12
+            },
+            "jointly_valid": 553,
+            "agreement": 0.9312839059674503,
+            "pair_return": 0.911504424778761,
+            "flips": 28,
+            "return_all": 0.908289241622575,
+            "constant_pair_return": 0.9787610619469026,
+            "shortfall": 0
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 489,
+            "changed": 64,
+            "rejected": 12,
+            "lost_reference": 0,
+            "missing": 12,
+            "rejection_counts": {
+              "missing_eyes": 12
+            },
+            "lost_counts": {},
+            "jointly_valid": 553,
+            "agreement": 0.8842676311030742,
+            "pair_return": 0.8654867256637168,
+            "flips": 46
+          },
+          "matched": {
+            "n": 553,
+            "same": 515,
+            "changed": 38,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 553,
+            "agreement": 0.9312839059674503,
+            "pair_return": 0.9312839059674503,
+            "flips": 28,
+            "top1": 0.5623869801084991,
+            "top2": 0.8191681735985533,
+            "macro_f1": 0.5620248942397176,
+            "pair_counts": {
+              "Autumn/Spring": 123,
+              "Autumn/Winter": 213,
+              "Autumn/Summer": 21,
+              "Spring/Summer": 166,
+              "Summer/Winter": 26,
+              "Spring/Winter": 4
+            },
+            "constant_top2": 0.5081374321880651,
+            "recall": {
+              "Autumn": 0.5642857142857143,
+              "Spring": 0.46715328467153283,
+              "Summer": 0.5703703703703704,
+              "Winter": 0.6453900709219859
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 0,
+            "after": 0,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "label_hit_delta": -8
+      },
+      "plus_half": {
+        "baseline": {
+          "attempts": 567,
+          "initial_valid": 565,
+          "valid": 447,
+          "valid_rate": 0.7883597883597884,
+          "rejected": 120,
+          "paired_valid": 446,
+          "pair_hits": 413,
+          "exact_pair": 0.9260089686098655,
+          "return_initial": 0.7309734513274336,
+          "return_all": 0.7283950617283951,
+          "flips": 25,
+          "flip_rate": 0.05605381165919283,
+          "eligible": 447,
+          "top2_hits": 359,
+          "top2": 0.8031319910514542,
+          "top1": 0.5413870246085011,
+          "constant_top2": 0.5592841163310962,
+          "constant_pair_return_initial": 0.7893805309734513,
+          "constant_pair_counts": {
+            "Autumn/Winter": 447
+          },
+          "macro_f1": 0.5388121635835562,
+          "pair_counts": {
+            "Autumn/Spring": 91,
+            "Autumn/Winter": 189,
+            "Spring/Winter": 4,
+            "Spring/Summer": 123,
+            "Autumn/Summer": 20,
+            "Summer/Winter": 20
+          },
+          "rejection_counts": {
+            "highlight": 119,
+            "dark": 1
+          },
+          "rejected_latency_ms": {
+            "p50": 3.3482291037216783,
+            "p95": 4.2739058611914515
+          },
+          "valid_latency_ms": {
+            "p50": 19.57800006493926,
+            "p95": 20.65938739106059
+          },
+          "recall": {
+            "Autumn": 0.5354330708661418,
+            "Spring": 0.46875,
+            "Summer": 0.5148514851485149,
+            "Winter": 0.6260162601626016
+          },
+          "fixed": {
+            "n": 565,
+            "same": 413,
+            "changed": 33,
+            "rejected": 119,
+            "lost_reference": 0,
+            "missing": 119,
+            "rejection_counts": {
+              "highlight": 119
+            },
+            "lost_counts": {},
+            "jointly_valid": 446,
+            "agreement": 0.9260089686098655,
+            "pair_return": 0.7309734513274336,
+            "flips": 25,
+            "return_all": 0.7283950617283951,
+            "constant_pair_return": 0.7893805309734513,
+            "shortfall": 96
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 413,
+            "changed": 33,
+            "rejected": 119,
+            "lost_reference": 0,
+            "missing": 119,
+            "rejection_counts": {
+              "highlight": 119
+            },
+            "lost_counts": {},
+            "jointly_valid": 446,
+            "agreement": 0.9260089686098655,
+            "pair_return": 0.7309734513274336,
+            "flips": 25
+          },
+          "matched": {
+            "n": 433,
+            "same": 401,
+            "changed": 32,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 433,
+            "agreement": 0.9260969976905312,
+            "pair_return": 0.9260969976905312,
+            "flips": 24,
+            "top1": 0.5450346420323325,
+            "top2": 0.8036951501154734,
+            "macro_f1": 0.5415016213389726,
+            "pair_counts": {
+              "Autumn/Spring": 89,
+              "Autumn/Winter": 185,
+              "Spring/Summer": 116,
+              "Autumn/Summer": 20,
+              "Summer/Winter": 20,
+              "Spring/Winter": 3
+            },
+            "constant_top2": 0.558891454965358,
+            "recall": {
+              "Autumn": 0.5491803278688525,
+              "Spring": 0.4787234042553192,
+              "Summer": 0.4948453608247423,
+              "Winter": 0.6333333333333333
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 2946813,
+            "after": 2946813,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 567,
+          "initial_valid": 553,
+          "valid": 434,
+          "valid_rate": 0.7654320987654321,
+          "rejected": 133,
+          "paired_valid": 433,
+          "pair_hits": 399,
+          "exact_pair": 0.9214780600461894,
+          "return_initial": 0.7215189873417721,
+          "return_all": 0.7037037037037037,
+          "flips": 27,
+          "flip_rate": 0.06235565819861432,
+          "eligible": 434,
+          "top2_hits": 344,
+          "top2": 0.7926267281105991,
+          "top1": 0.5345622119815668,
+          "constant_top2": 0.5599078341013825,
+          "constant_pair_return_initial": 0.783001808318264,
+          "constant_pair_counts": {
+            "Autumn/Winter": 434
+          },
+          "macro_f1": 0.5285206158387479,
+          "pair_counts": {
+            "Autumn/Spring": 92,
+            "Autumn/Winter": 185,
+            "Autumn/Summer": 19,
+            "Spring/Summer": 114,
+            "Summer/Winter": 21,
+            "Spring/Winter": 3
+          },
+          "rejection_counts": {
+            "highlight": 122,
+            "missing_eyes": 10,
+            "dark": 1
+          },
+          "rejected_latency_ms": {
+            "p50": 3.3261249773204327,
+            "p95": 5.342583125457166
+          },
+          "valid_latency_ms": {
+            "p50": 23.12493813224137,
+            "p95": 24.34239430585876
+          },
+          "recall": {
+            "Autumn": 0.5409836065573771,
+            "Spring": 0.4148936170212766,
+            "Summer": 0.5051546391752577,
+            "Winter": 0.6446280991735537
+          },
+          "fixed": {
+            "n": 565,
+            "same": 399,
+            "changed": 34,
+            "rejected": 120,
+            "lost_reference": 12,
+            "missing": 132,
+            "rejection_counts": {
+              "highlight": 120
+            },
+            "lost_counts": {
+              "missing_eyes": 12
+            },
+            "jointly_valid": 433,
+            "agreement": 0.9214780600461894,
+            "pair_return": 0.7061946902654868,
+            "flips": 27,
+            "return_all": 0.7037037037037037,
+            "constant_pair_return": 0.7663716814159292,
+            "shortfall": 110
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 381,
+            "changed": 52,
+            "rejected": 132,
+            "lost_reference": 0,
+            "missing": 132,
+            "rejection_counts": {
+              "highlight": 122,
+              "missing_eyes": 10
+            },
+            "lost_counts": {},
+            "jointly_valid": 433,
+            "agreement": 0.8799076212471132,
+            "pair_return": 0.6743362831858407,
+            "flips": 41
+          },
+          "matched": {
+            "n": 433,
+            "same": 399,
+            "changed": 34,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 433,
+            "agreement": 0.9214780600461894,
+            "pair_return": 0.9214780600461894,
+            "flips": 27,
+            "top1": 0.5334872979214781,
+            "top2": 0.792147806004619,
+            "macro_f1": 0.5277666163632693,
+            "pair_counts": {
+              "Autumn/Spring": 92,
+              "Autumn/Winter": 184,
+              "Autumn/Summer": 19,
+              "Spring/Summer": 114,
+              "Summer/Winter": 21,
+              "Spring/Winter": 3
+            },
+            "constant_top2": 0.558891454965358,
+            "recall": {
+              "Autumn": 0.5409836065573771,
+              "Spring": 0.4148936170212766,
+              "Summer": 0.5051546391752577,
+              "Winter": 0.6416666666666667
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 2946813,
+            "after": 2946813,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "label_hit_delta": -15
+      },
+      "minus_one": {
+        "baseline": {
+          "attempts": 567,
+          "initial_valid": 565,
+          "valid": 561,
+          "valid_rate": 0.9894179894179894,
+          "rejected": 6,
+          "paired_valid": 561,
+          "pair_hits": 503,
+          "exact_pair": 0.8966131907308378,
+          "return_initial": 0.8902654867256637,
+          "return_all": 0.8871252204585538,
+          "flips": 45,
+          "flip_rate": 0.08021390374331551,
+          "eligible": 561,
+          "top2_hits": 456,
+          "top2": 0.8128342245989305,
+          "top1": 0.5597147950089126,
+          "constant_top2": 0.5080213903743316,
+          "constant_pair_return_initial": 0.9929203539823008,
+          "constant_pair_counts": {
+            "Autumn/Winter": 561
+          },
+          "macro_f1": 0.5584545373799659,
+          "pair_counts": {
+            "Autumn/Spring": 135,
+            "Autumn/Winter": 216,
+            "Autumn/Summer": 22,
+            "Summer/Winter": 23,
+            "Spring/Summer": 157,
+            "Spring/Winter": 8
+          },
+          "rejection_counts": {
+            "dark": 6
+          },
+          "rejected_latency_ms": {
+            "p50": 4.187208600342274,
+            "p95": 4.8479477991349995
+          },
+          "valid_latency_ms": {
+            "p50": 19.58387508057058,
+            "p95": 20.623582880944014
+          },
+          "recall": {
+            "Autumn": 0.5379310344827586,
+            "Spring": 0.460431654676259,
+            "Summer": 0.5547445255474452,
+            "Winter": 0.6857142857142857
+          },
+          "fixed": {
+            "n": 565,
+            "same": 503,
+            "changed": 58,
+            "rejected": 4,
+            "lost_reference": 0,
+            "missing": 4,
+            "rejection_counts": {
+              "dark": 4
+            },
+            "lost_counts": {},
+            "jointly_valid": 561,
+            "agreement": 0.8966131907308378,
+            "pair_return": 0.8902654867256637,
+            "flips": 45,
+            "return_all": 0.8871252204585538,
+            "constant_pair_return": 0.9929203539823008
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 503,
+            "changed": 58,
+            "rejected": 4,
+            "lost_reference": 0,
+            "missing": 4,
+            "rejection_counts": {
+              "dark": 4
+            },
+            "lost_counts": {},
+            "jointly_valid": 561,
+            "agreement": 0.8966131907308378,
+            "pair_return": 0.8902654867256637,
+            "flips": 45
+          },
+          "matched": {
+            "n": 550,
+            "same": 492,
+            "changed": 58,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 550,
+            "agreement": 0.8945454545454545,
+            "pair_return": 0.8945454545454545,
+            "flips": 44,
+            "top1": 0.5636363636363636,
+            "top2": 0.8145454545454546,
+            "macro_f1": 0.5622608434465008,
+            "pair_counts": {
+              "Autumn/Spring": 133,
+              "Autumn/Winter": 213,
+              "Autumn/Summer": 22,
+              "Spring/Summer": 152,
+              "Summer/Winter": 22,
+              "Spring/Winter": 8
+            },
+            "constant_top2": 0.5054545454545455,
+            "recall": {
+              "Autumn": 0.55,
+              "Spring": 0.46715328467153283,
+              "Summer": 0.5481481481481482,
+              "Winter": 0.6884057971014492
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 0,
+            "after": 0,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 567,
+          "initial_valid": 553,
+          "valid": 550,
+          "valid_rate": 0.9700176366843033,
+          "rejected": 17,
+          "paired_valid": 550,
+          "pair_hits": 489,
+          "exact_pair": 0.889090909090909,
+          "return_initial": 0.8842676311030742,
+          "return_all": 0.8624338624338624,
+          "flips": 56,
+          "flip_rate": 0.10181818181818182,
+          "eligible": 550,
+          "top2_hits": 450,
+          "top2": 0.8181818181818182,
+          "top1": 0.5581818181818182,
+          "constant_top2": 0.5054545454545455,
+          "constant_pair_return_initial": 0.9945750452079566,
+          "constant_pair_counts": {
+            "Autumn/Winter": 550
+          },
+          "macro_f1": 0.55779842837142,
+          "pair_counts": {
+            "Autumn/Spring": 126,
+            "Autumn/Winter": 219,
+            "Autumn/Summer": 21,
+            "Spring/Summer": 156,
+            "Summer/Winter": 21,
+            "Spring/Winter": 7
+          },
+          "rejection_counts": {
+            "missing_eyes": 11,
+            "dark": 6
+          },
+          "rejected_latency_ms": {
+            "p50": 5.214625038206577,
+            "p95": 5.9003164526075125
+          },
+          "valid_latency_ms": {
+            "p50": 23.043270455673337,
+            "p95": 24.308093928266317
+          },
+          "recall": {
+            "Autumn": 0.55,
+            "Spring": 0.45985401459854014,
+            "Summer": 0.562962962962963,
+            "Winter": 0.6594202898550725
+          },
+          "fixed": {
+            "n": 565,
+            "same": 489,
+            "changed": 61,
+            "rejected": 3,
+            "lost_reference": 12,
+            "missing": 15,
+            "rejection_counts": {
+              "dark": 3
+            },
+            "lost_counts": {
+              "missing_eyes": 12
+            },
+            "jointly_valid": 550,
+            "agreement": 0.889090909090909,
+            "pair_return": 0.8654867256637168,
+            "flips": 56,
+            "return_all": 0.8624338624338624,
+            "constant_pair_return": 0.9734513274336283
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 470,
+            "changed": 80,
+            "rejected": 15,
+            "lost_reference": 0,
+            "missing": 15,
+            "rejection_counts": {
+              "missing_eyes": 11,
+              "dark": 4
+            },
+            "lost_counts": {},
+            "jointly_valid": 550,
+            "agreement": 0.8545454545454545,
+            "pair_return": 0.831858407079646,
+            "flips": 58
+          },
+          "matched": {
+            "n": 550,
+            "same": 489,
+            "changed": 61,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 550,
+            "agreement": 0.889090909090909,
+            "pair_return": 0.889090909090909,
+            "flips": 56,
+            "top1": 0.5581818181818182,
+            "top2": 0.8181818181818182,
+            "macro_f1": 0.55779842837142,
+            "pair_counts": {
+              "Autumn/Spring": 126,
+              "Autumn/Winter": 219,
+              "Autumn/Summer": 21,
+              "Spring/Summer": 156,
+              "Summer/Winter": 21,
+              "Spring/Winter": 7
+            },
+            "constant_top2": 0.5054545454545455,
+            "recall": {
+              "Autumn": 0.55,
+              "Spring": 0.45985401459854014,
+              "Summer": 0.562962962962963,
+              "Winter": 0.6594202898550725
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 0,
+            "after": 0,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "label_hit_delta": -6
+      },
+      "plus_one": {
+        "baseline": {
+          "attempts": 567,
+          "initial_valid": 565,
+          "valid": 183,
+          "valid_rate": 0.32275132275132273,
+          "rejected": 384,
+          "paired_valid": 182,
+          "pair_hits": 159,
+          "exact_pair": 0.8736263736263736,
+          "return_initial": 0.2814159292035398,
+          "return_all": 0.2804232804232804,
+          "flips": 16,
+          "flip_rate": 0.08791208791208792,
+          "eligible": 183,
+          "top2_hits": 147,
+          "top2": 0.8032786885245902,
+          "top1": 0.5191256830601093,
+          "constant_top2": 0.5956284153005464,
+          "constant_pair_return_initial": 0.32212389380530976,
+          "constant_pair_counts": {
+            "Autumn/Winter": 183
+          },
+          "macro_f1": 0.5014337995688575,
+          "pair_counts": {
+            "Autumn/Spring": 33,
+            "Autumn/Winter": 97,
+            "Autumn/Summer": 15,
+            "Spring/Summer": 30,
+            "Summer/Winter": 8
+          },
+          "rejection_counts": {
+            "highlight": 384
+          },
+          "rejected_latency_ms": {
+            "p50": 3.3755420008674264,
+            "p95": 4.344153474085032
+          },
+          "valid_latency_ms": {
+            "p50": 19.644750049337745,
+            "p95": 20.83007898181677
+          },
+          "recall": {
+            "Autumn": 0.5901639344262295,
+            "Spring": 0.325,
+            "Summer": 0.4117647058823529,
+            "Winter": 0.6666666666666666
+          },
+          "fixed": {
+            "n": 565,
+            "same": 159,
+            "changed": 23,
+            "rejected": 383,
+            "lost_reference": 0,
+            "missing": 383,
+            "rejection_counts": {
+              "highlight": 383
+            },
+            "lost_counts": {},
+            "jointly_valid": 182,
+            "agreement": 0.8736263736263736,
+            "pair_return": 0.2814159292035398,
+            "flips": 16,
+            "return_all": 0.2804232804232804,
+            "constant_pair_return": 0.32212389380530976
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 159,
+            "changed": 23,
+            "rejected": 383,
+            "lost_reference": 0,
+            "missing": 383,
+            "rejection_counts": {
+              "highlight": 383
+            },
+            "lost_counts": {},
+            "jointly_valid": 182,
+            "agreement": 0.8736263736263736,
+            "pair_return": 0.2814159292035398,
+            "flips": 16
+          },
+          "matched": {
+            "n": 174,
+            "same": 152,
+            "changed": 22,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 174,
+            "agreement": 0.8735632183908046,
+            "pair_return": 0.8735632183908046,
+            "flips": 16,
+            "top1": 0.5287356321839081,
+            "top2": 0.7988505747126436,
+            "macro_f1": 0.5069603918404502,
+            "pair_counts": {
+              "Autumn/Spring": 30,
+              "Autumn/Winter": 94,
+              "Autumn/Summer": 15,
+              "Spring/Summer": 27,
+              "Summer/Winter": 8
+            },
+            "constant_top2": 0.5977011494252874,
+            "recall": {
+              "Autumn": 0.6140350877192983,
+              "Spring": 0.3157894736842105,
+              "Summer": 0.40625,
+              "Winter": 0.6808510638297872
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 6004265,
+            "after": 6004265,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 567,
+          "initial_valid": 553,
+          "valid": 175,
+          "valid_rate": 0.30864197530864196,
+          "rejected": 392,
+          "paired_valid": 174,
+          "pair_hits": 145,
+          "exact_pair": 0.8333333333333334,
+          "return_initial": 0.26220614828209765,
+          "return_all": 0.25573192239858905,
+          "flips": 17,
+          "flip_rate": 0.09770114942528736,
+          "eligible": 175,
+          "top2_hits": 137,
+          "top2": 0.7828571428571428,
+          "top1": 0.5257142857142857,
+          "constant_top2": 0.6,
+          "constant_pair_return_initial": 0.31464737793851716,
+          "constant_pair_counts": {
+            "Autumn/Winter": 175
+          },
+          "macro_f1": 0.5059350091309486,
+          "pair_counts": {
+            "Autumn/Spring": 27,
+            "Autumn/Winter": 95,
+            "Autumn/Summer": 17,
+            "Spring/Summer": 29,
+            "Summer/Winter": 7
+          },
+          "rejection_counts": {
+            "highlight": 388,
+            "missing_eyes": 4
+          },
+          "rejected_latency_ms": {
+            "p50": 3.3294790191575885,
+            "p95": 4.355387424584478
+          },
+          "valid_latency_ms": {
+            "p50": 23.134290939196944,
+            "p95": 24.21972481533885
+          },
+          "recall": {
+            "Autumn": 0.5862068965517241,
+            "Spring": 0.34210526315789475,
+            "Summer": 0.40625,
+            "Winter": 0.6808510638297872
+          },
+          "fixed": {
+            "n": 565,
+            "same": 145,
+            "changed": 29,
+            "rejected": 379,
+            "lost_reference": 12,
+            "missing": 391,
+            "rejection_counts": {
+              "highlight": 379
+            },
+            "lost_counts": {
+              "missing_eyes": 12
+            },
+            "jointly_valid": 174,
+            "agreement": 0.8333333333333334,
+            "pair_return": 0.25663716814159293,
+            "flips": 17,
+            "return_all": 0.25573192239858905,
+            "constant_pair_return": 0.30796460176991153
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 144,
+            "changed": 30,
+            "rejected": 391,
+            "lost_reference": 0,
+            "missing": 391,
+            "rejection_counts": {
+              "highlight": 387,
+              "missing_eyes": 4
+            },
+            "lost_counts": {},
+            "jointly_valid": 174,
+            "agreement": 0.8275862068965517,
+            "pair_return": 0.25486725663716814,
+            "flips": 19
+          },
+          "matched": {
+            "n": 174,
+            "same": 145,
+            "changed": 29,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 174,
+            "agreement": 0.8333333333333334,
+            "pair_return": 0.8333333333333334,
+            "flips": 17,
+            "top1": 0.5287356321839081,
+            "top2": 0.7816091954022989,
+            "macro_f1": 0.5084424692705382,
+            "pair_counts": {
+              "Autumn/Spring": 27,
+              "Autumn/Winter": 94,
+              "Autumn/Summer": 17,
+              "Spring/Summer": 29,
+              "Summer/Winter": 7
+            },
+            "constant_top2": 0.5977011494252874,
+            "recall": {
+              "Autumn": 0.5964912280701754,
+              "Spring": 0.34210526315789475,
+              "Summer": 0.40625,
+              "Winter": 0.6808510638297872
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 6004265,
+            "after": 6004265,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "label_hit_delta": -10
+      },
+      "red_gain": {
+        "baseline": {
+          "attempts": 567,
+          "initial_valid": 565,
+          "valid": 556,
+          "valid_rate": 0.9805996472663139,
+          "rejected": 11,
+          "paired_valid": 556,
+          "pair_hits": 520,
+          "exact_pair": 0.935251798561151,
+          "return_initial": 0.9203539823008849,
+          "return_all": 0.9171075837742504,
+          "flips": 35,
+          "flip_rate": 0.06294964028776978,
+          "eligible": 556,
+          "top2_hits": 450,
+          "top2": 0.8093525179856115,
+          "top1": 0.5503597122302158,
+          "constant_top2": 0.5161870503597122,
+          "constant_pair_return_initial": 0.984070796460177,
+          "constant_pair_counts": {
+            "Autumn/Winter": 556
+          },
+          "macro_f1": 0.5516559524819034,
+          "pair_counts": {
+            "Autumn/Spring": 139,
+            "Autumn/Winter": 207,
+            "Autumn/Summer": 27,
+            "Summer/Winter": 21,
+            "Spring/Winter": 6,
+            "Spring/Summer": 156
+          },
+          "rejection_counts": {
+            "dark": 2,
+            "highlight": 9
+          },
+          "rejected_latency_ms": {
+            "p50": 3.332042135298252,
+            "p95": 3.903500037267804
+          },
+          "valid_latency_ms": {
+            "p50": 19.597270991653204,
+            "p95": 20.519260957371444
+          },
+          "recall": {
+            "Autumn": 0.5833333333333334,
+            "Spring": 0.5037593984962406,
+            "Summer": 0.5367647058823529,
+            "Winter": 0.5734265734265734
+          },
+          "fixed": {
+            "n": 565,
+            "same": 520,
+            "changed": 36,
+            "rejected": 9,
+            "lost_reference": 0,
+            "missing": 9,
+            "rejection_counts": {
+              "highlight": 9
+            },
+            "lost_counts": {},
+            "jointly_valid": 556,
+            "agreement": 0.935251798561151,
+            "pair_return": 0.9203539823008849,
+            "flips": 35,
+            "return_all": 0.9171075837742504,
+            "constant_pair_return": 0.984070796460177,
+            "shortfall": 0
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 520,
+            "changed": 36,
+            "rejected": 9,
+            "lost_reference": 0,
+            "missing": 9,
+            "rejection_counts": {
+              "highlight": 9
+            },
+            "lost_counts": {},
+            "jointly_valid": 556,
+            "agreement": 0.935251798561151,
+            "pair_return": 0.9203539823008849,
+            "flips": 35
+          },
+          "matched": {
+            "n": 544,
+            "same": 509,
+            "changed": 35,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 544,
+            "agreement": 0.9356617647058824,
+            "pair_return": 0.9356617647058824,
+            "flips": 35,
+            "top1": 0.5569852941176471,
+            "top2": 0.8125,
+            "macro_f1": 0.557969222422622,
+            "pair_counts": {
+              "Autumn/Spring": 137,
+              "Autumn/Winter": 204,
+              "Autumn/Summer": 27,
+              "Spring/Summer": 151,
+              "Summer/Winter": 20,
+              "Spring/Winter": 5
+            },
+            "constant_top2": 0.5128676470588235,
+            "recall": {
+              "Autumn": 0.6014492753623188,
+              "Spring": 0.5114503816793893,
+              "Summer": 0.5298507462686567,
+              "Winter": 0.5815602836879432
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 666742,
+            "after": 666742,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 567,
+          "initial_valid": 553,
+          "valid": 544,
+          "valid_rate": 0.9594356261022927,
+          "rejected": 23,
+          "paired_valid": 544,
+          "pair_hits": 509,
+          "exact_pair": 0.9356617647058824,
+          "return_initial": 0.9204339963833634,
+          "return_all": 0.8977072310405644,
+          "flips": 35,
+          "flip_rate": 0.06433823529411764,
+          "eligible": 544,
+          "top2_hits": 440,
+          "top2": 0.8088235294117647,
+          "top1": 0.5551470588235294,
+          "constant_top2": 0.5128676470588235,
+          "constant_pair_return_initial": 0.9837251356238698,
+          "constant_pair_counts": {
+            "Autumn/Winter": 544
+          },
+          "macro_f1": 0.5563018198814402,
+          "pair_counts": {
+            "Autumn/Spring": 134,
+            "Autumn/Winter": 207,
+            "Autumn/Summer": 25,
+            "Spring/Summer": 155,
+            "Summer/Winter": 20,
+            "Spring/Winter": 3
+          },
+          "rejection_counts": {
+            "missing_eyes": 12,
+            "dark": 2,
+            "highlight": 9
+          },
+          "rejected_latency_ms": {
+            "p50": 4.868124844506383,
+            "p95": 5.8974789921194315
+          },
+          "valid_latency_ms": {
+            "p50": 23.080145940184593,
+            "p95": 24.26991508109495
+          },
+          "recall": {
+            "Autumn": 0.6014492753623188,
+            "Spring": 0.46564885496183206,
+            "Summer": 0.5447761194029851,
+            "Winter": 0.6028368794326241
+          },
+          "fixed": {
+            "n": 565,
+            "same": 509,
+            "changed": 35,
+            "rejected": 9,
+            "lost_reference": 12,
+            "missing": 21,
+            "rejection_counts": {
+              "highlight": 9
+            },
+            "lost_counts": {
+              "missing_eyes": 12
+            },
+            "jointly_valid": 544,
+            "agreement": 0.9356617647058824,
+            "pair_return": 0.9008849557522124,
+            "flips": 35,
+            "return_all": 0.8977072310405644,
+            "constant_pair_return": 0.9628318584070796,
+            "shortfall": 0
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 481,
+            "changed": 63,
+            "rejected": 21,
+            "lost_reference": 0,
+            "missing": 21,
+            "rejection_counts": {
+              "missing_eyes": 12,
+              "highlight": 9
+            },
+            "lost_counts": {},
+            "jointly_valid": 544,
+            "agreement": 0.8841911764705882,
+            "pair_return": 0.8513274336283185,
+            "flips": 57
+          },
+          "matched": {
+            "n": 544,
+            "same": 509,
+            "changed": 35,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 544,
+            "agreement": 0.9356617647058824,
+            "pair_return": 0.9356617647058824,
+            "flips": 35,
+            "top1": 0.5551470588235294,
+            "top2": 0.8088235294117647,
+            "macro_f1": 0.5563018198814402,
+            "pair_counts": {
+              "Autumn/Spring": 134,
+              "Autumn/Winter": 207,
+              "Autumn/Summer": 25,
+              "Spring/Summer": 155,
+              "Summer/Winter": 20,
+              "Spring/Winter": 3
+            },
+            "constant_top2": 0.5128676470588235,
+            "recall": {
+              "Autumn": 0.6014492753623188,
+              "Spring": 0.46564885496183206,
+              "Summer": 0.5447761194029851,
+              "Winter": 0.6028368794326241
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 666742,
+            "after": 666742,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "label_hit_delta": -10
+      },
+      "blue_gain": {
+        "baseline": {
+          "attempts": 567,
+          "initial_valid": 565,
+          "valid": 565,
+          "valid_rate": 0.9964726631393298,
+          "rejected": 2,
+          "paired_valid": 565,
+          "pair_hits": 537,
+          "exact_pair": 0.9504424778761061,
+          "return_initial": 0.9504424778761061,
+          "return_all": 0.9470899470899471,
+          "flips": 36,
+          "flip_rate": 0.06371681415929203,
+          "eligible": 565,
+          "top2_hits": 468,
+          "top2": 0.8283185840707965,
+          "top1": 0.5610619469026549,
+          "constant_top2": 0.511504424778761,
+          "constant_pair_return_initial": 1.0,
+          "constant_pair_counts": {
+            "Autumn/Winter": 565
+          },
+          "macro_f1": 0.5587845375634207,
+          "pair_counts": {
+            "Autumn/Spring": 111,
+            "Autumn/Winter": 208,
+            "Autumn/Summer": 22,
+            "Summer/Winter": 34,
+            "Spring/Summer": 185,
+            "Spring/Winter": 5
+          },
+          "rejection_counts": {
+            "dark": 2
+          },
+          "rejected_latency_ms": {
+            "p50": 3.5661455476656556,
+            "p95": 3.8722395547665656
+          },
+          "valid_latency_ms": {
+            "p50": 19.61862505413592,
+            "p95": 20.52621659822762
+          },
+          "recall": {
+            "Autumn": 0.4657534246575342,
+            "Spring": 0.4748201438848921,
+            "Summer": 0.6277372262773723,
+            "Winter": 0.6783216783216783
+          },
+          "fixed": {
+            "n": 565,
+            "same": 537,
+            "changed": 28,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 565,
+            "agreement": 0.9504424778761061,
+            "pair_return": 0.9504424778761061,
+            "flips": 36,
+            "return_all": 0.9470899470899471,
+            "constant_pair_return": 1.0,
+            "shortfall": 0
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 537,
+            "changed": 28,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 565,
+            "agreement": 0.9504424778761061,
+            "pair_return": 0.9504424778761061,
+            "flips": 36
+          },
+          "matched": {
+            "n": 553,
+            "same": 525,
+            "changed": 28,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 553,
+            "agreement": 0.9493670886075949,
+            "pair_return": 0.9493670886075949,
+            "flips": 35,
+            "top1": 0.566003616636528,
+            "top2": 0.8300180831826401,
+            "macro_f1": 0.5635763485877605,
+            "pair_counts": {
+              "Autumn/Spring": 109,
+              "Autumn/Winter": 204,
+              "Autumn/Summer": 22,
+              "Spring/Summer": 180,
+              "Summer/Winter": 33,
+              "Spring/Winter": 5
+            },
+            "constant_top2": 0.5081374321880651,
+            "recall": {
+              "Autumn": 0.4785714285714286,
+              "Spring": 0.48175182481751827,
+              "Summer": 0.6222222222222222,
+              "Winter": 0.6808510638297872
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 15495,
+            "after": 15495,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 567,
+          "initial_valid": 553,
+          "valid": 553,
+          "valid_rate": 0.9753086419753086,
+          "rejected": 14,
+          "paired_valid": 553,
+          "pair_hits": 516,
+          "exact_pair": 0.9330922242314648,
+          "return_initial": 0.9330922242314648,
+          "return_all": 0.91005291005291,
+          "flips": 41,
+          "flip_rate": 0.07414104882459313,
+          "eligible": 553,
+          "top2_hits": 450,
+          "top2": 0.8137432188065099,
+          "top1": 0.5641952983725136,
+          "constant_top2": 0.5081374321880651,
+          "constant_pair_return_initial": 1.0,
+          "constant_pair_counts": {
+            "Autumn/Winter": 553
+          },
+          "macro_f1": 0.5618795530669929,
+          "pair_counts": {
+            "Autumn/Spring": 104,
+            "Autumn/Winter": 199,
+            "Autumn/Summer": 28,
+            "Spring/Summer": 182,
+            "Summer/Winter": 34,
+            "Spring/Winter": 6
+          },
+          "rejection_counts": {
+            "missing_eyes": 12,
+            "dark": 2
+          },
+          "rejected_latency_ms": {
+            "p50": 5.26995793916285,
+            "p95": 5.730866570957005
+          },
+          "valid_latency_ms": {
+            "p50": 23.08366703800857,
+            "p95": 24.43639151751995
+          },
+          "recall": {
+            "Autumn": 0.4928571428571429,
+            "Spring": 0.48175182481751827,
+            "Summer": 0.6074074074074074,
+            "Winter": 0.6737588652482269
+          },
+          "fixed": {
+            "n": 565,
+            "same": 516,
+            "changed": 37,
+            "rejected": 0,
+            "lost_reference": 12,
+            "missing": 12,
+            "rejection_counts": {},
+            "lost_counts": {
+              "missing_eyes": 12
+            },
+            "jointly_valid": 553,
+            "agreement": 0.9330922242314648,
+            "pair_return": 0.9132743362831859,
+            "flips": 41,
+            "return_all": 0.91005291005291,
+            "constant_pair_return": 0.9787610619469026,
+            "shortfall": 0
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 489,
+            "changed": 64,
+            "rejected": 12,
+            "lost_reference": 0,
+            "missing": 12,
+            "rejection_counts": {
+              "missing_eyes": 12
+            },
+            "lost_counts": {},
+            "jointly_valid": 553,
+            "agreement": 0.8842676311030742,
+            "pair_return": 0.8654867256637168,
+            "flips": 57
+          },
+          "matched": {
+            "n": 553,
+            "same": 516,
+            "changed": 37,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 553,
+            "agreement": 0.9330922242314648,
+            "pair_return": 0.9330922242314648,
+            "flips": 41,
+            "top1": 0.5641952983725136,
+            "top2": 0.8137432188065099,
+            "macro_f1": 0.5618795530669929,
+            "pair_counts": {
+              "Autumn/Spring": 104,
+              "Autumn/Winter": 199,
+              "Autumn/Summer": 28,
+              "Spring/Summer": 182,
+              "Summer/Winter": 34,
+              "Spring/Winter": 6
+            },
+            "constant_top2": 0.5081374321880651,
+            "recall": {
+              "Autumn": 0.4928571428571429,
+              "Spring": 0.48175182481751827,
+              "Summer": 0.6074074074074074,
+              "Winter": 0.6737588652482269
+            }
+          },
+          "clipping": {
+            "pixels": 18416623,
+            "before": 15495,
+            "after": 15495,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "label_hit_delta": -18
+      },
+      "left": {
+        "baseline": {
+          "attempts": 567,
+          "initial_valid": 565,
+          "valid": 565,
+          "valid_rate": 0.9964726631393298,
+          "rejected": 2,
+          "paired_valid": 565,
+          "pair_hits": 507,
+          "exact_pair": 0.8973451327433628,
+          "return_initial": 0.8973451327433628,
+          "return_all": 0.8941798941798942,
+          "flips": 48,
+          "flip_rate": 0.08495575221238938,
+          "eligible": 565,
+          "top2_hits": 459,
+          "top2": 0.8123893805309734,
+          "top1": 0.5486725663716814,
+          "constant_top2": 0.511504424778761,
+          "constant_pair_return_initial": 1.0,
+          "constant_pair_counts": {
+            "Autumn/Winter": 565
+          },
+          "macro_f1": 0.549937693184032,
+          "pair_counts": {
+            "Autumn/Spring": 128,
+            "Autumn/Winter": 196,
+            "Autumn/Summer": 29,
+            "Summer/Winter": 25,
+            "Spring/Winter": 6,
+            "Spring/Summer": 181
+          },
+          "rejection_counts": {
+            "dark": 2
+          },
+          "rejected_latency_ms": {
+            "p50": 3.5955836065113544,
+            "p95": 3.757733409292996
+          },
+          "valid_latency_ms": {
+            "p50": 19.574333913624287,
+            "p95": 20.594874350354075
+          },
+          "recall": {
+            "Autumn": 0.5205479452054794,
+            "Spring": 0.5107913669064749,
+            "Summer": 0.5547445255474452,
+            "Winter": 0.6083916083916084
+          },
+          "fixed": {
+            "n": 565,
+            "same": 507,
+            "changed": 58,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 565,
+            "agreement": 0.8973451327433628,
+            "pair_return": 0.8973451327433628,
+            "flips": 48,
+            "return_all": 0.8941798941798942,
+            "constant_pair_return": 1.0,
+            "shortfall": 2
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 507,
+            "changed": 58,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 565,
+            "agreement": 0.8973451327433628,
+            "pair_return": 0.8973451327433628,
+            "flips": 48
+          },
+          "matched": {
+            "n": 542,
+            "same": 486,
+            "changed": 56,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 542,
+            "agreement": 0.8966789667896679,
+            "pair_return": 0.8966789667896679,
+            "flips": 48,
+            "top1": 0.5479704797047971,
+            "top2": 0.8154981549815498,
+            "macro_f1": 0.5491296888221511,
+            "pair_counts": {
+              "Autumn/Spring": 124,
+              "Autumn/Winter": 188,
+              "Autumn/Summer": 27,
+              "Spring/Summer": 174,
+              "Summer/Winter": 24,
+              "Spring/Winter": 5
+            },
+            "constant_top2": 0.5018450184501845,
+            "recall": {
+              "Autumn": 0.5185185185185185,
+              "Spring": 0.5147058823529411,
+              "Summer": 0.5447761194029851,
+              "Winter": 0.6131386861313869
+            }
+          },
+          "clipping": {
+            "pixels": 18255086,
+            "before": 108937,
+            "after": 108937,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 567,
+          "initial_valid": 553,
+          "valid": 544,
+          "valid_rate": 0.9594356261022927,
+          "rejected": 23,
+          "paired_valid": 542,
+          "pair_hits": 504,
+          "exact_pair": 0.9298892988929889,
+          "return_initial": 0.9113924050632911,
+          "return_all": 0.8888888888888888,
+          "flips": 26,
+          "flip_rate": 0.04797047970479705,
+          "eligible": 544,
+          "top2_hits": 439,
+          "top2": 0.8069852941176471,
+          "top1": 0.5514705882352942,
+          "constant_top2": 0.5018382352941176,
+          "constant_pair_return_initial": 0.9801084990958409,
+          "constant_pair_counts": {
+            "Autumn/Winter": 544
+          },
+          "macro_f1": 0.5522451039773875,
+          "pair_counts": {
+            "Autumn/Spring": 119,
+            "Autumn/Winter": 190,
+            "Autumn/Summer": 29,
+            "Summer/Winter": 28,
+            "Spring/Summer": 173,
+            "Spring/Winter": 5
+          },
+          "rejection_counts": {
+            "missing_eyes": 21,
+            "dark": 2
+          },
+          "rejected_latency_ms": {
+            "p50": 5.140416091307998,
+            "p95": 5.747578456066549
+          },
+          "valid_latency_ms": {
+            "p50": 23.0706250295043,
+            "p95": 24.432564130984247
+          },
+          "recall": {
+            "Autumn": 0.5220588235294118,
+            "Spring": 0.5109489051094891,
+            "Summer": 0.5373134328358209,
+            "Winter": 0.635036496350365
+          },
+          "fixed": {
+            "n": 565,
+            "same": 504,
+            "changed": 38,
+            "rejected": 11,
+            "lost_reference": 12,
+            "missing": 23,
+            "rejection_counts": {
+              "missing_eyes": 11
+            },
+            "lost_counts": {
+              "missing_eyes": 12
+            },
+            "jointly_valid": 542,
+            "agreement": 0.9298892988929889,
+            "pair_return": 0.8920353982300885,
+            "flips": 26,
+            "return_all": 0.8888888888888888,
+            "constant_pair_return": 0.95929203539823,
+            "shortfall": 5
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 492,
+            "changed": 52,
+            "rejected": 21,
+            "lost_reference": 0,
+            "missing": 21,
+            "rejection_counts": {
+              "missing_eyes": 21
+            },
+            "lost_counts": {},
+            "jointly_valid": 544,
+            "agreement": 0.9044117647058824,
+            "pair_return": 0.8707964601769912,
+            "flips": 43
+          },
+          "matched": {
+            "n": 542,
+            "same": 504,
+            "changed": 38,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 542,
+            "agreement": 0.9298892988929889,
+            "pair_return": 0.9298892988929889,
+            "flips": 26,
+            "top1": 0.5535055350553506,
+            "top2": 0.8081180811808119,
+            "macro_f1": 0.5541507788886305,
+            "pair_counts": {
+              "Autumn/Spring": 118,
+              "Autumn/Winter": 190,
+              "Autumn/Summer": 29,
+              "Spring/Summer": 173,
+              "Summer/Winter": 27,
+              "Spring/Winter": 5
+            },
+            "constant_top2": 0.5018450184501845,
+            "recall": {
+              "Autumn": 0.5259259259259259,
+              "Spring": 0.5147058823529411,
+              "Summer": 0.5373134328358209,
+              "Winter": 0.635036496350365
+            }
+          },
+          "clipping": {
+            "pixels": 18255086,
+            "before": 108937,
+            "after": 108937,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "label_hit_delta": -20
+      },
+      "right": {
+        "baseline": {
+          "attempts": 567,
+          "initial_valid": 565,
+          "valid": 565,
+          "valid_rate": 0.9964726631393298,
+          "rejected": 2,
+          "paired_valid": 565,
+          "pair_hits": 505,
+          "exact_pair": 0.8938053097345132,
+          "return_initial": 0.8938053097345132,
+          "return_all": 0.890652557319224,
+          "flips": 49,
+          "flip_rate": 0.08672566371681416,
+          "eligible": 565,
+          "top2_hits": 456,
+          "top2": 0.8070796460176991,
+          "top1": 0.5610619469026549,
+          "constant_top2": 0.511504424778761,
+          "constant_pair_return_initial": 1.0,
+          "constant_pair_counts": {
+            "Autumn/Winter": 565
+          },
+          "macro_f1": 0.5615324400518575,
+          "pair_counts": {
+            "Autumn/Spring": 123,
+            "Autumn/Winter": 213,
+            "Autumn/Summer": 30,
+            "Summer/Winter": 26,
+            "Spring/Winter": 5,
+            "Spring/Summer": 168
+          },
+          "rejection_counts": {
+            "dark": 2
+          },
+          "rejected_latency_ms": {
+            "p50": 3.6143544130027294,
+            "p95": 3.9945481112226844
+          },
+          "valid_latency_ms": {
+            "p50": 19.58204200491309,
+            "p95": 20.66475828178227
+          },
+          "recall": {
+            "Autumn": 0.5342465753424658,
+            "Spring": 0.4892086330935252,
+            "Summer": 0.5912408759124088,
+            "Winter": 0.6293706293706294
+          },
+          "fixed": {
+            "n": 565,
+            "same": 505,
+            "changed": 60,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 565,
+            "agreement": 0.8938053097345132,
+            "pair_return": 0.8938053097345132,
+            "flips": 49,
+            "return_all": 0.890652557319224,
+            "constant_pair_return": 1.0,
+            "shortfall": 4
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 505,
+            "changed": 60,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 565,
+            "agreement": 0.8938053097345132,
+            "pair_return": 0.8938053097345132,
+            "flips": 49
+          },
+          "matched": {
+            "n": 551,
+            "same": 493,
+            "changed": 58,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 551,
+            "agreement": 0.8947368421052632,
+            "pair_return": 0.8947368421052632,
+            "flips": 48,
+            "top1": 0.5662431941923775,
+            "top2": 0.8112522686025408,
+            "macro_f1": 0.5663481241526065,
+            "pair_counts": {
+              "Autumn/Spring": 121,
+              "Autumn/Winter": 210,
+              "Autumn/Summer": 30,
+              "Spring/Summer": 161,
+              "Summer/Winter": 25,
+              "Spring/Winter": 4
+            },
+            "constant_top2": 0.5081669691470054,
+            "recall": {
+              "Autumn": 0.5539568345323741,
+              "Spring": 0.49264705882352944,
+              "Summer": 0.5851851851851851,
+              "Winter": 0.6312056737588653
+            }
+          },
+          "clipping": {
+            "pixels": 18231285,
+            "before": 108927,
+            "after": 108927,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 567,
+          "initial_valid": 553,
+          "valid": 555,
+          "valid_rate": 0.9788359788359788,
+          "rejected": 12,
+          "paired_valid": 551,
+          "pair_hits": 512,
+          "exact_pair": 0.9292196007259528,
+          "return_initial": 0.9258589511754068,
+          "return_all": 0.9029982363315696,
+          "flips": 33,
+          "flip_rate": 0.05989110707803993,
+          "eligible": 555,
+          "top2_hits": 445,
+          "top2": 0.8018018018018018,
+          "top1": 0.5531531531531532,
+          "constant_top2": 0.5099099099099099,
+          "constant_pair_return_initial": 0.9963833634719711,
+          "constant_pair_counts": {
+            "Autumn/Winter": 555
+          },
+          "macro_f1": 0.5523315003491399,
+          "pair_counts": {
+            "Autumn/Spring": 118,
+            "Autumn/Winter": 207,
+            "Autumn/Summer": 27,
+            "Spring/Summer": 174,
+            "Summer/Winter": 24,
+            "Spring/Winter": 5
+          },
+          "rejection_counts": {
+            "missing_eyes": 10,
+            "dark": 2
+          },
+          "rejected_latency_ms": {
+            "p50": 5.147729068994522,
+            "p95": 5.852866638451815
+          },
+          "valid_latency_ms": {
+            "p50": 23.10562483035028,
+            "p95": 24.483107961714268
+          },
+          "recall": {
+            "Autumn": 0.524822695035461,
+            "Spring": 0.4744525547445255,
+            "Summer": 0.5555555555555556,
+            "Winter": 0.6549295774647887
+          },
+          "fixed": {
+            "n": 565,
+            "same": 512,
+            "changed": 39,
+            "rejected": 2,
+            "lost_reference": 12,
+            "missing": 14,
+            "rejection_counts": {
+              "missing_eyes": 2
+            },
+            "lost_counts": {
+              "missing_eyes": 12
+            },
+            "jointly_valid": 551,
+            "agreement": 0.9292196007259528,
+            "pair_return": 0.9061946902654867,
+            "flips": 33,
+            "return_all": 0.9029982363315696,
+            "constant_pair_return": 0.9752212389380531,
+            "shortfall": 0
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 503,
+            "changed": 52,
+            "rejected": 10,
+            "lost_reference": 0,
+            "missing": 10,
+            "rejection_counts": {
+              "missing_eyes": 10
+            },
+            "lost_counts": {},
+            "jointly_valid": 555,
+            "agreement": 0.9063063063063063,
+            "pair_return": 0.8902654867256637,
+            "flips": 41
+          },
+          "matched": {
+            "n": 551,
+            "same": 512,
+            "changed": 39,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 551,
+            "agreement": 0.9292196007259528,
+            "pair_return": 0.9292196007259528,
+            "flips": 33,
+            "top1": 0.5553539019963702,
+            "top2": 0.8021778584392014,
+            "macro_f1": 0.554675431698048,
+            "pair_counts": {
+              "Autumn/Spring": 118,
+              "Autumn/Winter": 205,
+              "Autumn/Summer": 27,
+              "Spring/Summer": 172,
+              "Summer/Winter": 24,
+              "Spring/Winter": 5
+            },
+            "constant_top2": 0.5081669691470054,
+            "recall": {
+              "Autumn": 0.5323741007194245,
+              "Spring": 0.47794117647058826,
+              "Summer": 0.5555555555555556,
+              "Winter": 0.6524822695035462
+            }
+          },
+          "clipping": {
+            "pixels": 18231285,
+            "before": 108927,
+            "after": 108927,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "label_hit_delta": -11
+      },
+      "combined": {
+        "baseline": {
+          "attempts": 567,
+          "initial_valid": 565,
+          "valid": 352,
+          "valid_rate": 0.6208112874779541,
+          "rejected": 215,
+          "paired_valid": 351,
+          "pair_hits": 299,
+          "exact_pair": 0.8518518518518519,
+          "return_initial": 0.5292035398230088,
+          "return_all": 0.527336860670194,
+          "flips": 37,
+          "flip_rate": 0.10541310541310542,
+          "eligible": 352,
+          "top2_hits": 277,
+          "top2": 0.7869318181818182,
+          "top1": 0.5284090909090909,
+          "constant_top2": 0.5994318181818182,
+          "constant_pair_return_initial": 0.6212389380530974,
+          "constant_pair_counts": {
+            "Autumn/Winter": 352
+          },
+          "macro_f1": 0.516533343458774,
+          "pair_counts": {
+            "Autumn/Spring": 81,
+            "Autumn/Winter": 166,
+            "Autumn/Summer": 22,
+            "Spring/Winter": 4,
+            "Spring/Summer": 70,
+            "Summer/Winter": 9
+          },
+          "rejection_counts": {
+            "highlight": 214,
+            "dark": 1
+          },
+          "rejected_latency_ms": {
+            "p50": 3.355375025421381,
+            "p95": 4.254562733694911
+          },
+          "valid_latency_ms": {
+            "p50": 19.68512509483844,
+            "p95": 20.61016421066597
+          },
+          "recall": {
+            "Autumn": 0.6037735849056604,
+            "Spring": 0.37681159420289856,
+            "Summer": 0.4722222222222222,
+            "Winter": 0.5904761904761905
+          },
+          "fixed": {
+            "n": 565,
+            "same": 299,
+            "changed": 52,
+            "rejected": 214,
+            "lost_reference": 0,
+            "missing": 214,
+            "rejection_counts": {
+              "highlight": 214
+            },
+            "lost_counts": {},
+            "jointly_valid": 351,
+            "agreement": 0.8518518518518519,
+            "pair_return": 0.5292035398230088,
+            "flips": 37,
+            "return_all": 0.527336860670194,
+            "constant_pair_return": 0.6212389380530974
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 299,
+            "changed": 52,
+            "rejected": 214,
+            "lost_reference": 0,
+            "missing": 214,
+            "rejection_counts": {
+              "highlight": 214
+            },
+            "lost_counts": {},
+            "jointly_valid": 351,
+            "agreement": 0.8518518518518519,
+            "pair_return": 0.5292035398230088,
+            "flips": 37
+          },
+          "matched": {
+            "n": 336,
+            "same": 287,
+            "changed": 49,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 336,
+            "agreement": 0.8541666666666666,
+            "pair_return": 0.8541666666666666,
+            "flips": 35,
+            "top1": 0.5267857142857143,
+            "top2": 0.7857142857142857,
+            "macro_f1": 0.51374034121133,
+            "pair_counts": {
+              "Autumn/Spring": 80,
+              "Autumn/Winter": 159,
+              "Autumn/Summer": 22,
+              "Spring/Summer": 63,
+              "Spring/Winter": 3,
+              "Summer/Winter": 9
+            },
+            "constant_top2": 0.5982142857142857,
+            "recall": {
+              "Autumn": 0.62,
+              "Spring": 0.3787878787878788,
+              "Summer": 0.4492753623188406,
+              "Winter": 0.5841584158415841
+            }
+          },
+          "clipping": {
+            "pixels": 18231285,
+            "before": 3856446,
+            "after": 3856446,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 567,
+          "initial_valid": 553,
+          "valid": 341,
+          "valid_rate": 0.6014109347442681,
+          "rejected": 226,
+          "paired_valid": 336,
+          "pair_hits": 299,
+          "exact_pair": 0.8898809523809523,
+          "return_initial": 0.5406871609403255,
+          "return_all": 0.527336860670194,
+          "flips": 30,
+          "flip_rate": 0.08928571428571429,
+          "eligible": 341,
+          "top2_hits": 270,
+          "top2": 0.7917888563049853,
+          "top1": 0.5161290322580645,
+          "constant_top2": 0.6041055718475073,
+          "constant_pair_return_initial": 0.6075949367088608,
+          "constant_pair_counts": {
+            "Autumn/Winter": 341
+          },
+          "macro_f1": 0.5048838600038721,
+          "pair_counts": {
+            "Autumn/Spring": 78,
+            "Autumn/Winter": 162,
+            "Autumn/Summer": 16,
+            "Spring/Summer": 70,
+            "Summer/Winter": 13,
+            "Spring/Winter": 2
+          },
+          "rejection_counts": {
+            "highlight": 218,
+            "dark": 1,
+            "missing_eyes": 7
+          },
+          "rejected_latency_ms": {
+            "p50": 3.3105420880019665,
+            "p95": 4.8706146772019565
+          },
+          "valid_latency_ms": {
+            "p50": 23.10979086905718,
+            "p95": 24.34316696599126
+          },
+          "recall": {
+            "Autumn": 0.5631067961165048,
+            "Spring": 0.3939393939393939,
+            "Summer": 0.4492753623188406,
+            "Winter": 0.5922330097087378
+          },
+          "fixed": {
+            "n": 565,
+            "same": 299,
+            "changed": 37,
+            "rejected": 217,
+            "lost_reference": 12,
+            "missing": 229,
+            "rejection_counts": {
+              "highlight": 215,
+              "missing_eyes": 2
+            },
+            "lost_counts": {
+              "missing_eyes": 12
+            },
+            "jointly_valid": 336,
+            "agreement": 0.8898809523809523,
+            "pair_return": 0.5292035398230088,
+            "flips": 30,
+            "return_all": 0.527336860670194,
+            "constant_pair_return": 0.5946902654867257
+          },
+          "vs_original": {
+            "n": 565,
+            "same": 300,
+            "changed": 40,
+            "rejected": 225,
+            "lost_reference": 0,
+            "missing": 225,
+            "rejection_counts": {
+              "highlight": 218,
+              "missing_eyes": 7
+            },
+            "lost_counts": {},
+            "jointly_valid": 340,
+            "agreement": 0.8823529411764706,
+            "pair_return": 0.5309734513274337,
+            "flips": 37
+          },
+          "matched": {
+            "n": 336,
+            "same": 299,
+            "changed": 37,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 336,
+            "agreement": 0.8898809523809523,
+            "pair_return": 0.8898809523809523,
+            "flips": 30,
+            "top1": 0.5208333333333334,
+            "top2": 0.7916666666666666,
+            "macro_f1": 0.5094040404040404,
+            "pair_counts": {
+              "Autumn/Spring": 78,
+              "Autumn/Winter": 158,
+              "Autumn/Summer": 16,
+              "Spring/Summer": 69,
+              "Summer/Winter": 13,
+              "Spring/Winter": 2
+            },
+            "constant_top2": 0.5982142857142857,
+            "recall": {
+              "Autumn": 0.58,
+              "Spring": 0.3939393939393939,
+              "Summer": 0.4492753623188406,
+              "Winter": 0.594059405940594
+            }
+          },
+          "clipping": {
+            "pixels": 18231285,
+            "before": 3856446,
+            "after": 3856446,
+            "frames": 567
+          },
+          "single_pair": false
+        },
+        "label_hit_delta": -7
+      }
+    }
+  },
+  "dast": {
+    "scope": "segmented skin",
+    "correction": "identity, no card",
+    "inventory": {
+      "files": 36,
+      "subjects": 3,
+      "cameras": 2,
+      "paired_groups": 5,
+      "paired_subjects": 3,
+      "paired_cameras": 2,
+      "missing_metadata": 4,
+      "no_nominal": 2
+    },
+    "negative_rejections": {
+      "empty": 1,
+      "no_face": 1,
+      "blown": 1,
+      "two_faces": 5
+    },
+    "conditions": {
+      "nominal": {
+        "baseline": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 5,
+          "exact_pair": 1.0,
+          "return_initial": 1.0,
+          "return_all": 1.0,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "pair_counts": {
+            "Autumn/Winter": 2,
+            "Summer/Winter": 1,
+            "Autumn/Summer": 1,
+            "Spring/Summer": 1
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 151.99658391065896,
+            "p95": 160.5532914865762
+          },
+          "fixed": {
+            "n": 5,
+            "same": 5,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0,
+            "return_all": 1.0,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 5,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0
+          },
+          "matched": {
+            "n": 5,
+            "same": 5,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0
+          },
+          "clipping": {
+            "pixels": 95809,
+            "before": 1,
+            "after": 1,
+            "frames": 5
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 5,
+          "exact_pair": 1.0,
+          "return_initial": 1.0,
+          "return_all": 1.0,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "pair_counts": {
+            "Autumn/Winter": 2,
+            "Summer/Winter": 1,
+            "Spring/Summer": 1,
+            "Autumn/Summer": 1
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 155.10391700081527,
+            "p95": 156.42184149473906
+          },
+          "fixed": {
+            "n": 5,
+            "same": 5,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0,
+            "return_all": 1.0,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 1
+          },
+          "matched": {
+            "n": 5,
+            "same": 5,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0
+          },
+          "clipping": {
+            "pixels": 95809,
+            "before": 1,
+            "after": 1,
+            "frames": 5
+          },
+          "single_pair": false
+        }
+      },
+      "second": {
+        "baseline": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 5,
+          "exact_pair": 1.0,
+          "return_initial": 1.0,
+          "return_all": 1.0,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "pair_counts": {
+            "Autumn/Winter": 2,
+            "Summer/Winter": 1,
+            "Autumn/Summer": 1,
+            "Spring/Summer": 1
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 151.84041601605713,
+            "p95": 154.556333553046
+          },
+          "fixed": {
+            "n": 5,
+            "same": 5,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0,
+            "return_all": 1.0,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 5,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0
+          },
+          "matched": {
+            "n": 5,
+            "same": 5,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0
+          },
+          "clipping": {
+            "pixels": 94392,
+            "before": 3,
+            "after": 3,
+            "frames": 5
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 3,
+          "exact_pair": 0.6,
+          "return_initial": 0.6,
+          "return_all": 0.6,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "pair_counts": {
+            "Autumn/Winter": 2,
+            "Summer/Winter": 1,
+            "Autumn/Summer": 1,
+            "Spring/Summer": 1
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 156.26937500201166,
+            "p95": 157.1605418343097
+          },
+          "fixed": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 0,
+            "return_all": 0.6,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 5,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 1
+          },
+          "matched": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 0
+          },
+          "clipping": {
+            "pixels": 94392,
+            "before": 3,
+            "after": 3,
+            "frames": 5
+          },
+          "single_pair": false
+        }
+      },
+      "two_shot": {
+        "baseline": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 5,
+          "exact_pair": 1.0,
+          "return_initial": 1.0,
+          "return_all": 1.0,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "pair_counts": {
+            "Autumn/Winter": 2,
+            "Summer/Winter": 1,
+            "Autumn/Summer": 1,
+            "Spring/Summer": 1
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 304.6040839981288,
+            "p95": 312.928316090256
+          },
+          "fixed": {
+            "n": 5,
+            "same": 5,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0,
+            "return_all": 1.0,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 5,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0
+          },
+          "matched": {
+            "n": 5,
+            "same": 5,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 1.0,
+            "pair_return": 1.0,
+            "flips": 0
+          },
+          "clipping": {
+            "pixels": 190201,
+            "before": 4,
+            "after": 4,
+            "frames": 10
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 4,
+          "exact_pair": 0.8,
+          "return_initial": 0.8,
+          "return_all": 0.8,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "pair_counts": {
+            "Autumn/Winter": 2,
+            "Summer/Winter": 1,
+            "Spring/Summer": 2
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 311.7974160704762,
+            "p95": 312.2471755836159
+          },
+          "fixed": {
+            "n": 5,
+            "same": 4,
+            "changed": 1,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.8,
+            "pair_return": 0.8,
+            "flips": 0,
+            "return_all": 0.8,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 4,
+            "changed": 1,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.8,
+            "pair_return": 0.8,
+            "flips": 1
+          },
+          "matched": {
+            "n": 5,
+            "same": 4,
+            "changed": 1,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.8,
+            "pair_return": 0.8,
+            "flips": 0
+          },
+          "clipping": {
+            "pixels": 190201,
+            "before": 4,
+            "after": 4,
+            "frames": 10
+          },
+          "single_pair": false
+        }
+      },
+      "centered": {
+        "baseline": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 3,
+          "exact_pair": 0.6,
+          "return_initial": 0.6,
+          "return_all": 0.6,
+          "flips": 2,
+          "flip_rate": 0.4,
+          "pair_counts": {
+            "Autumn/Winter": 3,
+            "Autumn/Summer": 1,
+            "Autumn/Spring": 1
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 163.8522499706596,
+            "p95": 165.60686663724482
+          },
+          "fixed": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 2,
+            "return_all": 0.6,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 2
+          },
+          "matched": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 2
+          },
+          "clipping": {
+            "pixels": 91354,
+            "before": 0,
+            "after": 0,
+            "frames": 5
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 4,
+          "exact_pair": 0.8,
+          "return_initial": 0.8,
+          "return_all": 0.8,
+          "flips": 2,
+          "flip_rate": 0.4,
+          "pair_counts": {
+            "Autumn/Winter": 3,
+            "Spring/Summer": 1,
+            "Autumn/Summer": 1
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 168.63195900805295,
+            "p95": 169.21247458085418
+          },
+          "fixed": {
+            "n": 5,
+            "same": 4,
+            "changed": 1,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.8,
+            "pair_return": 0.8,
+            "flips": 2,
+            "return_all": 0.8,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 2,
+            "changed": 3,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.4,
+            "pair_return": 0.4,
+            "flips": 3
+          },
+          "matched": {
+            "n": 5,
+            "same": 4,
+            "changed": 1,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.8,
+            "pair_return": 0.8,
+            "flips": 2
+          },
+          "clipping": {
+            "pixels": 91354,
+            "before": 0,
+            "after": 0,
+            "frames": 5
+          },
+          "single_pair": false
+        }
+      },
+      "offset": {
+        "baseline": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 3,
+          "exact_pair": 0.6,
+          "return_initial": 0.6,
+          "return_all": 0.6,
+          "flips": 2,
+          "flip_rate": 0.4,
+          "pair_counts": {
+            "Autumn/Winter": 3,
+            "Autumn/Summer": 1,
+            "Autumn/Spring": 1
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 165.00991582870483,
+            "p95": 165.76731647364795
+          },
+          "fixed": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 2,
+            "return_all": 0.6,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 2
+          },
+          "matched": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 2
+          },
+          "clipping": {
+            "pixels": 91077,
+            "before": 2,
+            "after": 2,
+            "frames": 5
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 4,
+          "exact_pair": 0.8,
+          "return_initial": 0.8,
+          "return_all": 0.8,
+          "flips": 1,
+          "flip_rate": 0.2,
+          "pair_counts": {
+            "Autumn/Winter": 3,
+            "Spring/Summer": 1,
+            "Autumn/Summer": 1
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 166.98587499558926,
+            "p95": 168.6264160554856
+          },
+          "fixed": {
+            "n": 5,
+            "same": 4,
+            "changed": 1,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.8,
+            "pair_return": 0.8,
+            "flips": 1,
+            "return_all": 0.8,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 2,
+            "changed": 3,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.4,
+            "pair_return": 0.4,
+            "flips": 2
+          },
+          "matched": {
+            "n": 5,
+            "same": 4,
+            "changed": 1,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.8,
+            "pair_return": 0.8,
+            "flips": 1
+          },
+          "clipping": {
+            "pixels": 91077,
+            "before": 2,
+            "after": 2,
+            "frames": 5
+          },
+          "single_pair": false
+        }
+      },
+      "ue2": {
+        "baseline": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 3,
+          "exact_pair": 0.6,
+          "return_initial": 0.6,
+          "return_all": 0.6,
+          "flips": 3,
+          "flip_rate": 0.6,
+          "pair_counts": {
+            "Autumn/Winter": 4,
+            "Autumn/Summer": 1
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 151.84054197743535,
+            "p95": 153.2071835361421
+          },
+          "fixed": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 3,
+            "return_all": 0.6,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 3
+          },
+          "matched": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 3
+          },
+          "clipping": {
+            "pixels": 96256,
+            "before": 0,
+            "after": 0,
+            "frames": 5
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 2,
+          "exact_pair": 0.4,
+          "return_initial": 0.4,
+          "return_all": 0.4,
+          "flips": 2,
+          "flip_rate": 0.4,
+          "pair_counts": {
+            "Autumn/Winter": 5
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 154.93266703560948,
+            "p95": 158.157517015934
+          },
+          "fixed": {
+            "n": 5,
+            "same": 2,
+            "changed": 3,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.4,
+            "pair_return": 0.4,
+            "flips": 2,
+            "return_all": 0.4,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 2,
+            "changed": 3,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.4,
+            "pair_return": 0.4,
+            "flips": 3
+          },
+          "matched": {
+            "n": 5,
+            "same": 2,
+            "changed": 3,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.4,
+            "pair_return": 0.4,
+            "flips": 2
+          },
+          "clipping": {
+            "pixels": 96256,
+            "before": 0,
+            "after": 0,
+            "frames": 5
+          },
+          "single_pair": true
+        }
+      },
+      "ue1": {
+        "baseline": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 3,
+          "exact_pair": 0.6,
+          "return_initial": 0.6,
+          "return_all": 0.6,
+          "flips": 3,
+          "flip_rate": 0.6,
+          "pair_counts": {
+            "Autumn/Winter": 3,
+            "Summer/Winter": 1,
+            "Autumn/Summer": 1
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 153.2834169920534,
+            "p95": 155.51541685126722
+          },
+          "fixed": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 3,
+            "return_all": 0.6,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 3
+          },
+          "matched": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 3
+          },
+          "clipping": {
+            "pixels": 94766,
+            "before": 0,
+            "after": 0,
+            "frames": 5
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 3,
+          "exact_pair": 0.6,
+          "return_initial": 0.6,
+          "return_all": 0.6,
+          "flips": 3,
+          "flip_rate": 0.6,
+          "pair_counts": {
+            "Autumn/Winter": 3,
+            "Autumn/Summer": 2
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 156.0506250243634,
+            "p95": 156.77316626533866
+          },
+          "fixed": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 3,
+            "return_all": 0.6,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 4
+          },
+          "matched": {
+            "n": 5,
+            "same": 3,
+            "changed": 2,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.6,
+            "pair_return": 0.6,
+            "flips": 3
+          },
+          "clipping": {
+            "pixels": 94766,
+            "before": 0,
+            "after": 0,
+            "frames": 5
+          },
+          "single_pair": false
+        }
+      },
+      "oe1": {
+        "baseline": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 4,
+          "exact_pair": 0.8,
+          "return_initial": 0.8,
+          "return_all": 0.8,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "pair_counts": {
+            "Autumn/Winter": 2,
+            "Summer/Winter": 1,
+            "Spring/Summer": 2
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 151.3591669499874,
+            "p95": 152.56682503968477
+          },
+          "fixed": {
+            "n": 5,
+            "same": 4,
+            "changed": 1,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.8,
+            "pair_return": 0.8,
+            "flips": 0,
+            "return_all": 0.8,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 4,
+            "changed": 1,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.8,
+            "pair_return": 0.8,
+            "flips": 0
+          },
+          "matched": {
+            "n": 5,
+            "same": 4,
+            "changed": 1,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.8,
+            "pair_return": 0.8,
+            "flips": 0
+          },
+          "clipping": {
+            "pixels": 97293,
+            "before": 15308,
+            "after": 15308,
+            "frames": 5
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 5,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 5,
+          "pair_hits": 4,
+          "exact_pair": 0.8,
+          "return_initial": 0.8,
+          "return_all": 0.8,
+          "flips": 1,
+          "flip_rate": 0.2,
+          "pair_counts": {
+            "Autumn/Winter": 2,
+            "Summer/Winter": 1,
+            "Spring/Summer": 2
+          },
+          "rejection_counts": {},
+          "rejected_latency_ms": null,
+          "valid_latency_ms": {
+            "p50": 155.04729212261736,
+            "p95": 156.1997494660318
+          },
+          "fixed": {
+            "n": 5,
+            "same": 4,
+            "changed": 1,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.8,
+            "pair_return": 0.8,
+            "flips": 1,
+            "return_all": 0.8,
+            "constant_pair_return": 1.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 4,
+            "changed": 1,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.8,
+            "pair_return": 0.8,
+            "flips": 0
+          },
+          "matched": {
+            "n": 5,
+            "same": 4,
+            "changed": 1,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 5,
+            "agreement": 0.8,
+            "pair_return": 0.8,
+            "flips": 1
+          },
+          "clipping": {
+            "pixels": 97293,
+            "before": 15308,
+            "after": 15308,
+            "frames": 5
+          },
+          "single_pair": false
+        }
+      },
+      "oe2": {
+        "baseline": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 0,
+          "valid_rate": 0.0,
+          "rejected": 5,
+          "paired_valid": 0,
+          "pair_hits": 0,
+          "exact_pair": null,
+          "return_initial": 0.0,
+          "return_all": 0.0,
+          "flips": 0,
+          "flip_rate": null,
+          "pair_counts": {},
+          "rejection_counts": {
+            "highlight": 5
+          },
+          "rejected_latency_ms": {
+            "p50": 135.5968751013279,
+            "p95": 136.07861697673798
+          },
+          "valid_latency_ms": null,
+          "fixed": {
+            "n": 5,
+            "same": 0,
+            "changed": 0,
+            "rejected": 5,
+            "lost_reference": 0,
+            "missing": 5,
+            "rejection_counts": {
+              "highlight": 5
+            },
+            "lost_counts": {},
+            "jointly_valid": 0,
+            "agreement": null,
+            "pair_return": 0.0,
+            "flips": 0,
+            "return_all": 0.0,
+            "constant_pair_return": 0.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 0,
+            "changed": 0,
+            "rejected": 5,
+            "lost_reference": 0,
+            "missing": 5,
+            "rejection_counts": {
+              "highlight": 5
+            },
+            "lost_counts": {},
+            "jointly_valid": 0,
+            "agreement": null,
+            "pair_return": 0.0,
+            "flips": 0
+          },
+          "matched": {
+            "n": 0,
+            "same": 0,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 0,
+            "agreement": null,
+            "pair_return": null,
+            "flips": 0
+          },
+          "clipping": {
+            "pixels": 100392,
+            "before": 56183,
+            "after": 56183,
+            "frames": 5
+          },
+          "single_pair": false
+        },
+        "centered_eyes": {
+          "attempts": 5,
+          "initial_valid": 5,
+          "valid": 0,
+          "valid_rate": 0.0,
+          "rejected": 5,
+          "paired_valid": 0,
+          "pair_hits": 0,
+          "exact_pair": null,
+          "return_initial": 0.0,
+          "return_all": 0.0,
+          "flips": 0,
+          "flip_rate": null,
+          "pair_counts": {},
+          "rejection_counts": {
+            "highlight": 5
+          },
+          "rejected_latency_ms": {
+            "p50": 135.25870884768665,
+            "p95": 136.57352435402572
+          },
+          "valid_latency_ms": null,
+          "fixed": {
+            "n": 5,
+            "same": 0,
+            "changed": 0,
+            "rejected": 5,
+            "lost_reference": 0,
+            "missing": 5,
+            "rejection_counts": {
+              "highlight": 5
+            },
+            "lost_counts": {},
+            "jointly_valid": 0,
+            "agreement": null,
+            "pair_return": 0.0,
+            "flips": 0,
+            "return_all": 0.0,
+            "constant_pair_return": 0.0
+          },
+          "vs_original": {
+            "n": 5,
+            "same": 0,
+            "changed": 0,
+            "rejected": 5,
+            "lost_reference": 0,
+            "missing": 5,
+            "rejection_counts": {
+              "highlight": 5
+            },
+            "lost_counts": {},
+            "jointly_valid": 0,
+            "agreement": null,
+            "pair_return": 0.0,
+            "flips": 0
+          },
+          "matched": {
+            "n": 0,
+            "same": 0,
+            "changed": 0,
+            "rejected": 0,
+            "lost_reference": 0,
+            "missing": 0,
+            "rejection_counts": {},
+            "lost_counts": {},
+            "jointly_valid": 0,
+            "agreement": null,
+            "pair_return": null,
+            "flips": 0
+          },
+          "clipping": {
+            "pixels": 100392,
+            "before": 56183,
+            "after": 56183,
+            "frames": 5
+          },
+          "single_pair": false
+        }
+      }
+    }
+  },
+  "card-fixtures": {
+    "even": {
+      "baseline": {
+        "accepted": true,
+        "pixels": 1600,
+        "before": 400,
+        "after": 400,
+        "frames": 1,
+        "warning": false
+      },
+      "guided": {
+        "accepted": true,
+        "pixels": 1600,
+        "before": 400,
+        "after": 400,
+        "frames": 1,
+        "warning": false
+      }
+    },
+    "dim": {
+      "baseline": {
+        "accepted": true,
+        "pixels": 1600,
+        "before": 400,
+        "after": 800,
+        "frames": 1,
+        "warning": false
+      },
+      "guided": {
+        "accepted": true,
+        "pixels": 1600,
+        "before": 400,
+        "after": 800,
+        "frames": 1,
+        "warning": true
+      }
+    },
+    "glare": {
+      "baseline": {
+        "accepted": true,
+        "pixels": 1600,
+        "before": 400,
+        "after": 400,
+        "frames": 1,
+        "warning": false
+      },
+      "guided": {
+        "accepted": false
+      }
+    },
+    "uneven": {
+      "baseline": {
+        "accepted": false
+      },
+      "guided": {
+        "accepted": false
+      }
+    }
+  },
+  "scripted": {
+    "visits": 20,
+    "total_ms": 0.061374157667160034,
+    "resets": 20,
+    "scope": "Scripted state transitions including reset, no display, operator or lamp"
+  },
+  "layout": {
+    "screen": [
+      1512,
+      982
+    ],
+    "canvas_checks": [
+      {
+        "width": 1512,
+        "height": 982,
+        "pages": [
+          "home",
+          "setup",
+          "arrange",
+          "switch",
+          "pick",
+          "result",
+          "neither",
+          "neutral",
+          "limited"
+        ]
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "pages": [
+          "home",
+          "setup",
+          "arrange",
+          "switch",
+          "pick",
+          "result",
+          "neither",
+          "neutral",
+          "limited"
+        ]
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "pages": [
+          "home",
+          "setup",
+          "arrange",
+          "switch",
+          "pick",
+          "result",
+          "neither",
+          "neutral",
+          "limited"
+        ]
+      },
+      {
+        "width": 900,
+        "height": 520,
+        "pages": [
+          "home",
+          "setup",
+          "arrange",
+          "switch",
+          "pick",
+          "result",
+          "neither",
+          "neutral",
+          "limited"
+        ]
+      }
+    ],
+    "scope": "Hidden native Tk layout, bounds and button labels"
+  },
+  "method": {
+    "checkpoint": "images_mobile",
+    "reference_commit": "f745bfff53ecab9cb002c2a14c16be9fdeb49670",
+    "fixed": "CP02 clean-valid cohort, within-method comparison. Lost references and rejected repeats both miss.",
+    "vs_original": "Same cohort, frozen CP02 reference for both methods",
+    "matched": "Both methods valid on reference and repeat",
+    "target": 0.9,
+    "minimum": 509,
+    "mild": [
+      "minus_half",
+      "plus_half",
+      "red_gain",
+      "blue_gain",
+      "left",
+      "right"
+    ]
+  },
+  "physical": {
+    "manual": "pending",
+    "baseline": "pending",
+    "guided": "pending",
+    "scope": "Offline report only. Operator counters are local and excluded."
+  }
+}

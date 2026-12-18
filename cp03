@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+export PYTHONPATH=src MPLCONFIGDIR=.cache/mpl
+python=.venv/bin/python
+if [ ! -x "$python" ]; then python=python3; fi
+case "${1:-}" in
+  compare|cards|scripted|audit|totals) exec "$python" -S -m chromamirror.lab "$@" ;;
+  *) exec "$python" -m chromamirror.lab "$@" ;;
+esac

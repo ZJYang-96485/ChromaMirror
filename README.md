@@ -1,6 +1,18 @@
 # ChromaMirror
 An AI-powered smart mirror integrating deep learning, computer vision, color science, and automated fabric selection for personalized color analysis. Developed for UIUC Engineering Open House 2027.
 
+## CP03 · Fabric table
+
+Run `./cp03 compare` with Python 3.11 or 3.12 and Tk. Select the fabrics on hand
+in Setup. Use `./cp03 cards` to prepare the printable takeaways. The exhibit works
+offline without research packages, model weights or a camera.
+
+[Table and private pilot instructions](docs/CP03.md) · [Printable sample sheet](docs/cp03-cards.html) · [Validation results](docs/cp03-metrics.json)
+
+The table is ready for three timed rehearsals. Camera work remains private and
+operator-initiated. Neither framing method reached the repeatability target in
+every mild lighting and framing test.
+
 ## CP01 · Two-season shortlist
 
 CP01 measures how often a model ranks the assigned season first or second. It covers

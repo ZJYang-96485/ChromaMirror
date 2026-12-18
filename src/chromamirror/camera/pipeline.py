@@ -127,7 +127,7 @@ class Parser:
         self.det.close()
         self.seg.close()
 
-    def parse(self, frame, known=None):
+    def parse(self, frame, known=None, *, return_transform=False):
         check_frame(frame)
         h, w = frame.shape[:2]
         ratio = min(1, 512 / max(h, w))
@@ -160,6 +160,9 @@ class Parser:
         masks = regions(result.category_mask.numpy_view().reshape(224, 224), support, eyes)
         if masks["skin"].sum() < 900:
             raise ValueError("Remove obstructions and face the light.")
+        if return_transform:
+            # Reuse the exact detected crop for before/after card diagnostics.
+            return rgb, masks, matrix if known is None else None
         return rgb, masks
 
 
