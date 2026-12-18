@@ -1,2 +1,69 @@
 # ChromaMirror
 An AI-powered smart mirror integrating deep learning, computer vision, color science, and automated fabric selection for personalized color analysis. Developed for UIUC Engineering Open House 2027.
+
+## CP01 · Two-season shortlist
+
+CP01 measures how often a model ranks the assigned season first or second. It covers
+local research on published feature tables and masked portraits. It does not measure
+personal preference, fabric suitability or performance at the exhibition.
+
+[Read the results and limitations](docs/CP01.md) · [Source inventory](docs/inventory.json) · [Metrics](docs/metrics.json)
+
+### Run from the repository root
+
+Use Python 3.11 or 3.12. The recorded environment was Python 3.11.3 on Apple
+silicon. The first run downloads several thousand files. Anonymous Hugging Face
+access can take multiple rate windows. The client waits for the provider's reset
+and checks all files before accepting a snapshot. No paid services are needed.
+
+```sh
+python3.11 -m venv .venv
+.venv/bin/python -m pip install -r requirements-vision.txt
+./cp01 all
+```
+
+For the feature branch alone, install `requirements.txt` instead and run
+`./cp01 all --only features`. [Resolved packages](requirements-lock.txt) record
+the tested macOS environment. For a matching platform, use that file in place of
+`requirements-vision.txt` to pin transitive versions. The current setup uses
+CUDA, then MPS, then CPU in availability order. No remote tracking is used.
+
+### Individual stages
+
+| Task | Command |
+| --- | --- |
+| Download and validate sources | `./cp01 acquire` |
+| Audit and write both splits | `./cp01 audit --offline` |
+| Fit the reference and strict feature models | `./cp01 features --offline` |
+| Fit the image model | `./cp01 images --offline` |
+| Evaluate frozen models | `./cp01 evaluate --offline` |
+| Reload in fresh Python processes and time CPU inference | `./cp01 verify --offline` |
+| Generate aggregate JSON and SVGs | `./cp01 report --offline` |
+| Rerun from validated local data and checkpoints | `./cp01 all --offline` |
+| Test with synthetic inputs | `PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v` |
+
+Add `--only features` or `--only images` to acquisition, audit, evaluation,
+verification or the full run to isolate that branch. Run audit before training.
+The full command runs acquisition in parallel and continues available branches
+when a source fails. Retry the same command to resume. An incomplete training
+branch returns a nonzero exit after remaining work. Gated auxiliary datasets
+are recorded separately in the inventory.
+
+Settings live in [configs/cp01.toml](configs/cp01.toml). Each family uses the same
+published test partition across its models. The checkpoint cache checks the
+configuration, split digest and artifact hashes. Set a fresh `run` directory
+for a new experiment or after changing model code. The image trainer saves a
+resumable state after each epoch.
+
+| Local path | Contents |
+| --- | --- |
+| `data/` | Verified downloads, pinned snapshot index and private file hashes |
+| `runs/cp01/summary.json` | Most recent command, device and stage outcomes |
+| `runs/cp01/*_audit.json`, `*_train.json`, `*_eval.json`, `*_verify.json` | Detailed per-branch records |
+| `runs/cp01/models/` | Weights, schemas, preprocessing and separate probe arrays |
+| `runs/cp01/report/` | Regenerated aggregate figures, inventory and metrics |
+
+Keep data, row assignments, logs, cached arrays and checkpoints local. Only reviewed
+aggregate exports belong in `docs/`. No exhibition, camera capture or public
+deployment is authorized by this checkpoint. See the [access notes](docs/CP01.md#sources-and-access)
+before using the sources.

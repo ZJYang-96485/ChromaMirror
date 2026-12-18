@@ -1,0 +1,14 @@
+data = "data"
+run = "runs/cp01"
+split_seed = 42
+validation = 0.15
+seeds = [0, 1, 2]
+batch = 64
+epochs = 60
+patience = 8
+lr = 0.001
+image_seed = 0
+head_epochs = 5
+tune_epochs = 5
+workers = 6
+threads = 4

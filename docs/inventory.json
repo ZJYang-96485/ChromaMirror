@@ -1,0 +1,352 @@
+{
+  "lumina": {
+    "status": "acquired",
+    "source": "https://github.com/nypoclary/armocromia-classical-ml",
+    "revision": "63d3338078c27a3b2a89b340e0ad38d8f2c46388",
+    "terms": "MIT repository. Derivative use treated conservatively. Scientific research only. No exhibition permission established.",
+    "access_date": "2026-12-18",
+    "errors": [],
+    "partitions": {
+      "features_30_per_region": {
+        "train": 4008,
+        "test": 912
+      },
+      "features_10_merged": {
+        "train": 4008,
+        "test": 912
+      }
+    },
+    "files": 2,
+    "bytes": 2937845,
+    "manifest_sha256": "ce0a654027b1a01798e65f0a418ff5d2fa573c57affa83e1aa09b33cc0601162",
+    "audit": {
+      "split_sha256": "2fc1928dcf62eab42e38fa7f30fbd1183a3f8f25ac50bdbbb7d9e909dc2c87b3",
+      "counts": {
+        "published_train": [
+          1046,
+          978,
+          943,
+          1041
+        ],
+        "fit": [
+          890,
+          839,
+          803,
+          894
+        ],
+        "validation": [
+          156,
+          139,
+          140,
+          147
+        ],
+        "test": [
+          259,
+          203,
+          186,
+          264
+        ]
+      },
+      "subtypes": {
+        "train": {
+          "Autumn_Deep": 445,
+          "Autumn_Soft": 318,
+          "Autumn_Warm": 283,
+          "Spring_Bright": 291,
+          "Spring_Light": 331,
+          "Spring_Warm": 356,
+          "Summer_Cool": 276,
+          "Summer_Light": 312,
+          "Summer_Soft": 355,
+          "Winter_Bright": 271,
+          "Winter_Cool": 345,
+          "Winter_Deep": 425
+        },
+        "test": {
+          "Autumn_Deep": 112,
+          "Autumn_Soft": 73,
+          "Autumn_Warm": 74,
+          "Spring_Bright": 66,
+          "Spring_Light": 64,
+          "Spring_Warm": 73,
+          "Summer_Cool": 53,
+          "Summer_Light": 70,
+          "Summer_Soft": 63,
+          "Winter_Bright": 58,
+          "Winter_Cool": 89,
+          "Winter_Deep": 117
+        }
+      },
+      "exact_extra_copies": 0,
+      "train_exact_in_test": 0,
+      "excluded_training": 0,
+      "near_pairs": 0,
+      "near_within_train": 0,
+      "near_within_test": 0,
+      "near_across_test": 0,
+      "missing": {
+        "skin": 0,
+        "hair": 5,
+        "eye": 59
+      },
+      "unknown_ids": {
+        "published_train": 2069,
+        "test": 912
+      },
+      "distinct_known_keys": 557,
+      "skin_extra_copies": 0
+    }
+  },
+  "masked_faces": {
+    "status": "acquired",
+    "source": "https://huggingface.co/datasets/menes000/armocromia-12-season",
+    "revision": "a65d0615b24c0d4ba1e8df446f7adcc653a4e501",
+    "terms": "Scientific research only. No exhibition permission established. No commercial use. CelebA terms may also apply.",
+    "access_date": "2026-12-18",
+    "errors": [],
+    "partitions": {
+      "test": 912,
+      "train": 3798
+    },
+    "files": 4711,
+    "bytes": 289737860,
+    "manifest_sha256": "26aacec594189b0d5c59ca9015d594912a61d175a90786d14574ab400699189b",
+    "audit": {
+      "split_sha256": "1fc739e42905dbc5bb8d6a5647f13c8bdfee2258c4f5ceebdc97bbc84ed40b67",
+      "counts": {
+        "published_train": [
+          986,
+          927,
+          921,
+          964
+        ],
+        "fit": [
+          834,
+          783,
+          779,
+          815
+        ],
+        "validation": [
+          147,
+          139,
+          137,
+          144
+        ],
+        "test": [
+          259,
+          203,
+          186,
+          264
+        ]
+      },
+      "subtypes": {
+        "train": {
+          "autumn_deep": 409,
+          "autumn_soft": 301,
+          "autumn_warm": 276,
+          "spring_bright": 275,
+          "spring_light": 310,
+          "spring_warm": 342,
+          "summer_cool": 274,
+          "summer_light": 300,
+          "summer_soft": 347,
+          "winter_bright": 255,
+          "winter_cool": 321,
+          "winter_deep": 388
+        },
+        "test": {
+          "autumn_deep": 112,
+          "autumn_soft": 73,
+          "autumn_warm": 74,
+          "spring_bright": 66,
+          "spring_light": 64,
+          "spring_warm": 73,
+          "summer_cool": 53,
+          "summer_light": 70,
+          "summer_soft": 63,
+          "winter_bright": 58,
+          "winter_cool": 89,
+          "winter_deep": 117
+        }
+      },
+      "exact_extra_copies": 0,
+      "train_exact_in_test": 0,
+      "excluded_training": 20,
+      "near_pairs": 60,
+      "near_within_train": 41,
+      "near_within_test": 3,
+      "near_across_test": 16,
+      "decoded": 4710,
+      "format": "224x224 PNG, RGB after dropping fully opaque alpha",
+      "original_modes": {
+        "train": {
+          "RGB": 3796,
+          "RGBA": 2
+        },
+        "test": {
+          "RGB": 912
+        }
+      },
+      "without_black": 0,
+      "mean_black": 0.3553095735706703,
+      "mean_unmasked_rgb": [
+        133.14642496553103,
+        99.32524262728468,
+        81.9870690997503
+      ],
+      "exact_file_extra_copies": 0
+    }
+  },
+  "deep_armocromia": {
+    "status": "gated",
+    "source": "https://github.com/lorenzo-stacchio/Deep-Armocromia",
+    "revision": "ECCV 2024 release",
+    "terms": "Scientific research only. No exhibition permission established.",
+    "access_date": "2026-12-18",
+    "errors": [
+      "Password request pending"
+    ],
+    "files": 0,
+    "bytes": 0,
+    "manifest_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "dast": {
+    "source": "https://raw.githubusercontent.com/dasec/DAST-SkinTone-database/48c4d9aee9ca0ca5e288b82dcb136927ece04b39/example-data.zip",
+    "revision": "48c4d9aee9ca0ca5e288b82dcb136927ece04b39",
+    "terms": "Public example only. Full set by request. Calibration only.",
+    "formats": {
+      ".cmf": 3,
+      ".csv": 1,
+      ".db": 1,
+      ".jpg": 36
+    },
+    "uncompressed_bytes": 8085350,
+    "metadata_rows": 36,
+    "colorimeter_fields": [
+      "CCLEAR",
+      "CF1",
+      "CF2",
+      "CF3",
+      "CF4",
+      "CF5",
+      "CF6",
+      "CF7",
+      "CF8",
+      "CIE-L*",
+      "CIE-a*",
+      "CIE-b*",
+      "CNIR",
+      "Calib.",
+      "Chroma",
+      "Date",
+      "Eryth.",
+      "GCLEAR",
+      "GF1",
+      "GF2",
+      "GF3",
+      "GF4",
+      "GF5",
+      "GF6",
+      "GF7",
+      "GF8",
+      "GNIR",
+      "Gloss",
+      "Hue",
+      "ITA",
+      "Label",
+      "Melanin",
+      "Status",
+      "X",
+      "Y",
+      "Z",
+      "sB",
+      "sG",
+      "sR"
+    ],
+    "measurements": 15,
+    "status": "acquired",
+    "errors": [],
+    "files": 1,
+    "bytes": 8043401,
+    "manifest_sha256": "af90e4a2ce9bebf3219ead1d6b7fa35a8eb2dc15e6250d85907536021efb34b0",
+    "access_date": "2026-12-18"
+  },
+  "capstonea": {
+    "source": "https://universe.roboflow.com/capstonea-9fv4r/personal-color/dataset/1",
+    "revision": "1",
+    "terms": "CC BY 4.0 as listed. Overlap and provenance review pending.",
+    "source_images": 230,
+    "augmented_version_files": 531,
+    "status": "gated",
+    "errors": [
+      "HTTPError HTTP 401"
+    ],
+    "files": 0,
+    "bytes": 0,
+    "manifest_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "access_date": "2026-12-18"
+  },
+  "toronto": {
+    "source": "https://www.dgp.toronto.edu/~donovan/cfcolor/",
+    "revision": "linked cfcolor.zip",
+    "terms": "Retain original copyright notice and link. Preference research only.",
+    "formats": {
+      ".m": 2,
+      ".mat": 2
+    },
+    "uncompressed_bytes": 53844851,
+    "ratings_shapes": {
+      "testRatings": [
+        528106,
+        3
+      ],
+      "train_vec": [
+        317770,
+        3
+      ],
+      "probe_vec": [
+        104206,
+        3
+      ],
+      "test_vec": [
+        106132,
+        3
+      ]
+    },
+    "status": "acquired",
+    "errors": [],
+    "files": 1,
+    "bytes": 53745893,
+    "manifest_sha256": "e8a8fe0c0f35f35699b16dbcbca9ce88e5fbf6495744ff5a568ca0c9eeb7d2e9",
+    "access_date": "2026-12-18"
+  },
+  "perrett_2021": {
+    "source": "https://api.figshare.com/v2/articles/14596905/versions/1",
+    "revision": "1",
+    "terms": "Public v1. No license value in v1 API. Verify reuse before distribution.",
+    "formats": {
+      ".csv": 2,
+      ".xlsx": 1
+    },
+    "status": "acquired",
+    "errors": [],
+    "files": 3,
+    "bytes": 706997,
+    "manifest_sha256": "c9100b305420651f286bbc528ca4ac9ecd9d211f869401a555adc831383e3330",
+    "access_date": "2026-12-18"
+  },
+  "perrett_2023": {
+    "source": "https://api.figshare.com/v2/articles/20795986/versions/1",
+    "revision": "1",
+    "terms": "Public v1. No license value in v1 API. Verify reuse before distribution.",
+    "formats": {
+      ".csv": 4
+    },
+    "status": "acquired",
+    "errors": [],
+    "files": 4,
+    "bytes": 1037563,
+    "manifest_sha256": "602411b5cd7752b27a2a55fb713324c6f0cfdd8f676dcced4fa1c6dc24d9b7d1",
+    "access_date": "2026-12-18"
+  }
+}

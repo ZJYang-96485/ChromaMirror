@@ -1,0 +1,4 @@
+-r requirements.txt
+torchvision==0.23.0
+huggingface_hub>=0.34,<1
+Pillow
