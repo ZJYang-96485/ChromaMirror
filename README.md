@@ -67,3 +67,41 @@ Keep data, row assignments, logs, cached arrays and checkpoints local. Only revi
 aggregate exports belong in `docs/`. No exhibition, camera capture or public
 deployment is authorized by this checkpoint. See the [access notes](docs/CP01.md#sources-and-access)
 before using the sources.
+
+## CP02 · Camera readiness
+
+**Start with the camera-free comparison.** Both frozen pipelines missed
+the repeatability target. [Read CP02](docs/CP02.md) for the measured results,
+[aggregate metrics](docs/cp02-metrics.json) and [operator checklist](output/pdf/CP02-checklist.pdf).
+
+Use the CP01 environment and run the following from this checkout. The
+swatch screen needs Tk and a local display. It opens without camera access
+and requires no research weights, datasets or MediaPipe assets.
+
+```sh
+./cp02 compare
+```
+
+For research replay, keep the original CP01 run and data in place.
+Install the additional requirements, cache the two pinned Google models
+once, then run the offline experiment and render the aggregate report.
+
+```sh
+.venv/bin/python -m pip install -r requirements-cp02.txt
+./cp02 setup
+./cp02 replay
+./cp02 report
+PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v
+```
+
+Only `setup` downloads assets. `replay --only verify`, `replay --only masked`
+and `replay --only raw` isolate stages. Run `report` after a full replay.
+Results stay under `runs/cp02/`. To recover missing CP01 inputs in a fresh
+checkout, see the CP01 setup above. A new fit is a separate experiment.
+The historical checks expect the original selections and splits.
+
+A **consenting adult teammate** can start the supervised engineering test
+with `./cp02 camera --adult-consent --path images` or replace `images` with
+`features`. Use a neutral drape, a matte 18% gray card and stable neutral
+lighting. The camera starts only on the preview button. The display also
+offers the camera-free route. Do not use the research weights with the public.

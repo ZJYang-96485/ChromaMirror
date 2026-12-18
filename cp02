@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+export PYTHONPATH=src MPLCONFIGDIR=.cache/mpl
+exec .venv/bin/python -m chromamirror.camera "$@"

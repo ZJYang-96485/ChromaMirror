@@ -1,0 +1,3838 @@
+{
+  "classes": [
+    "Autumn",
+    "Spring",
+    "Summer",
+    "Winter"
+  ],
+  "platform": [
+    "Darwin",
+    "arm64",
+    "26.5.2"
+  ],
+  "python": "3.11.3",
+  "versions": {
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "mediapipe": "0.10.32",
+    "opencv-contrib-python": "4.13.0.92",
+    "numpy": "2.3.5"
+  },
+  "mild": [
+    "minus_half",
+    "plus_half",
+    "red_gain",
+    "blue_gain",
+    "left",
+    "right"
+  ],
+  "pair_target": 0.9,
+  "physical": "pending",
+  "frozen": {
+    "features": {
+      "checkpoint": "strict_full_torch_2",
+      "epoch": 23,
+      "seed": 2,
+      "split_sha256": "2fc1928dcf62eab42e38fa7f30fbd1183a3f8f25ac50bdbbb7d9e909dc2c87b3",
+      "validation_f1": 0.5447018995488182,
+      "historical_full_hits": 766,
+      "historical_full_n": 912,
+      "published_train": {
+        "counts": [
+          1046,
+          978,
+          943,
+          1041
+        ],
+        "classes": [
+          "Autumn",
+          "Winter"
+        ],
+        "historical_n": 912,
+        "historical_top1_hits": 259,
+        "historical_top2_hits": 523
+      },
+      "fit": {
+        "counts": [
+          890,
+          839,
+          803,
+          894
+        ],
+        "classes": [
+          "Winter",
+          "Autumn"
+        ],
+        "historical_n": 912,
+        "historical_top1_hits": 264,
+        "historical_top2_hits": 523
+      },
+      "probe_max_error": 1.1920928955078125e-07
+    },
+    "images": {
+      "checkpoint": "images_mobile",
+      "epoch": 9,
+      "seed": 0,
+      "split_sha256": "1fc739e42905dbc5bb8d6a5647f13c8bdfee2258c4f5ceebdc97bbc84ed40b67",
+      "validation_f1": 0.5537304297089317,
+      "validation": {
+        "n": 567,
+        "top1": 0.5537918871252204,
+        "top2": 0.8130511463844797,
+        "macro_f1": 0.5537304297089317,
+        "recall": [
+          0.5102040816326531,
+          0.49640287769784175,
+          0.5693430656934306,
+          0.6388888888888888
+        ],
+        "confusion": [
+          [
+            75,
+            23,
+            17,
+            32
+          ],
+          [
+            30,
+            69,
+            30,
+            10
+          ],
+          [
+            19,
+            23,
+            78,
+            17
+          ],
+          [
+            32,
+            9,
+            11,
+            92
+          ]
+        ]
+      },
+      "fit": {
+        "counts": [
+          834,
+          783,
+          779,
+          815
+        ],
+        "classes": [
+          "Autumn",
+          "Winter"
+        ],
+        "historical_n": 912,
+        "historical_top1_hits": 259,
+        "historical_top2_hits": 523
+      },
+      "probe_max_error": 2.5033950805664062e-06
+    }
+  },
+  "artificial_card": {
+    "held_out": 6,
+    "mean_delta_e76_before": 7.331998505625336,
+    "mean_delta_e76_after": 0.34464382860227655
+  },
+  "dast": {
+    "features": {
+      "nominal": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 5,
+        "exact_pair": 1.0,
+        "return_initial": 1.0,
+        "return_all": 1.0,
+        "flips": 0,
+        "flip_rate": 0.0,
+        "pair_counts": {
+          "Autumn/Winter": 2,
+          "Spring/Summer": 1,
+          "Autumn/Spring": 2
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 136.74737513065338,
+          "p95": 140.0883575901389
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 136.74737513065338,
+          "p95": 140.0883575901389
+        },
+        "region_counts": {
+          "skin": 5,
+          "hair": 5,
+          "eye": 5
+        },
+        "skin_drift_de76": {
+          "p50": 0.0,
+          "p95": 0.0
+        }
+      },
+      "second": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 5,
+        "exact_pair": 1.0,
+        "return_initial": 1.0,
+        "return_all": 1.0,
+        "flips": 0,
+        "flip_rate": 0.0,
+        "pair_counts": {
+          "Autumn/Winter": 2,
+          "Spring/Summer": 1,
+          "Autumn/Spring": 2
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 138.1376669742167,
+          "p95": 139.1992746386677
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 138.1376669742167,
+          "p95": 139.1992746386677
+        },
+        "region_counts": {
+          "skin": 5,
+          "hair": 5,
+          "eye": 5
+        },
+        "skin_drift_de76": {
+          "p50": 0.5913364239090618,
+          "p95": 1.4144688944019406
+        }
+      },
+      "centered": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 5,
+        "exact_pair": 1.0,
+        "return_initial": 1.0,
+        "return_all": 1.0,
+        "flips": 1,
+        "flip_rate": 0.2,
+        "pair_counts": {
+          "Autumn/Winter": 2,
+          "Spring/Summer": 1,
+          "Autumn/Spring": 2
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 148.93516688607633,
+          "p95": 150.3025836776942
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 148.93516688607633,
+          "p95": 150.3025836776942
+        },
+        "region_counts": {
+          "skin": 5,
+          "hair": 5,
+          "eye": 5
+        },
+        "skin_drift_de76": {
+          "p50": 0.05453291918095962,
+          "p95": 0.07815890950794495
+        }
+      },
+      "offset": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 5,
+        "exact_pair": 1.0,
+        "return_initial": 1.0,
+        "return_all": 1.0,
+        "flips": 1,
+        "flip_rate": 0.2,
+        "pair_counts": {
+          "Autumn/Winter": 2,
+          "Spring/Summer": 1,
+          "Autumn/Spring": 2
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 149.90899967961013,
+          "p95": 150.5773662123829
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 149.90899967961013,
+          "p95": 150.5773662123829
+        },
+        "region_counts": {
+          "skin": 5,
+          "hair": 5,
+          "eye": 5
+        },
+        "skin_drift_de76": {
+          "p50": 0.06653087436130696,
+          "p95": 0.141387004629829
+        }
+      },
+      "ue2": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 2,
+        "exact_pair": 0.4,
+        "return_initial": 0.4,
+        "return_all": 0.4,
+        "flips": 5,
+        "flip_rate": 1.0,
+        "pair_counts": {
+          "Autumn/Winter": 4,
+          "Autumn/Summer": 1
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 136.98758301325142,
+          "p95": 139.0708330553025
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 136.98758301325142,
+          "p95": 139.0708330553025
+        },
+        "region_counts": {
+          "skin": 5,
+          "hair": 5,
+          "eye": 5
+        },
+        "skin_drift_de76": {
+          "p50": 36.75477946113928,
+          "p95": 38.599737892681624
+        }
+      },
+      "ue1": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 3,
+        "exact_pair": 0.6,
+        "return_initial": 0.6,
+        "return_all": 0.6,
+        "flips": 2,
+        "flip_rate": 0.4,
+        "pair_counts": {
+          "Autumn/Winter": 4,
+          "Spring/Summer": 1
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 137.4659170396626,
+          "p95": 150.24024187587202
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 137.4659170396626,
+          "p95": 150.24024187587202
+        },
+        "region_counts": {
+          "skin": 5,
+          "hair": 5,
+          "eye": 5
+        },
+        "skin_drift_de76": {
+          "p50": 18.904380840580387,
+          "p95": 20.361196214823117
+        }
+      },
+      "oe1": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 3,
+        "exact_pair": 0.6,
+        "return_initial": 0.6,
+        "return_all": 0.6,
+        "flips": 3,
+        "flip_rate": 0.6,
+        "pair_counts": {
+          "Autumn/Spring": 4,
+          "Spring/Summer": 1
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 137.3401249293238,
+          "p95": 137.70567472092807
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 137.3401249293238,
+          "p95": 137.70567472092807
+        },
+        "region_counts": {
+          "skin": 5,
+          "hair": 5,
+          "eye": 5
+        },
+        "skin_drift_de76": {
+          "p50": 18.542579610199688,
+          "p95": 21.092637495800478
+        }
+      },
+      "oe2": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "rejected": 5,
+        "paired_valid": 0,
+        "pair_hits": 0,
+        "exact_pair": null,
+        "return_initial": 0.0,
+        "return_all": 0.0,
+        "flips": 0,
+        "flip_rate": null,
+        "pair_counts": {},
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 5
+        },
+        "latency_ms": {
+          "p50": 135.50308300182223,
+          "p95": 138.71454182080925
+        },
+        "rejected_latency_ms": {
+          "p50": 135.50308300182223,
+          "p95": 138.71454182080925
+        },
+        "valid_latency_ms": null,
+        "region_counts": {}
+      },
+      "two_shot": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 5,
+        "exact_pair": 1.0,
+        "return_initial": 1.0,
+        "return_all": 1.0,
+        "flips": 0,
+        "flip_rate": 0.0,
+        "pair_counts": {
+          "Autumn/Winter": 2,
+          "Spring/Summer": 1,
+          "Autumn/Spring": 2
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 274.6069999411702,
+          "p95": 278.4959069918841
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 274.6069999411702,
+          "p95": 278.4959069918841
+        },
+        "region_counts": {}
+      }
+    },
+    "images": {
+      "nominal": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 5,
+        "exact_pair": 1.0,
+        "return_initial": 1.0,
+        "return_all": 1.0,
+        "flips": 0,
+        "flip_rate": 0.0,
+        "pair_counts": {
+          "Autumn/Winter": 2,
+          "Summer/Winter": 1,
+          "Autumn/Summer": 1,
+          "Spring/Summer": 1
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 150.87383310310543,
+          "p95": 154.3630411848426
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 150.87383310310543,
+          "p95": 154.3630411848426
+        },
+        "region_counts": {}
+      },
+      "second": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 5,
+        "exact_pair": 1.0,
+        "return_initial": 1.0,
+        "return_all": 1.0,
+        "flips": 0,
+        "flip_rate": 0.0,
+        "pair_counts": {
+          "Autumn/Winter": 2,
+          "Summer/Winter": 1,
+          "Autumn/Summer": 1,
+          "Spring/Summer": 1
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 151.40758268535137,
+          "p95": 152.79785068705678
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 151.40758268535137,
+          "p95": 152.79785068705678
+        },
+        "region_counts": {}
+      },
+      "centered": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 3,
+        "exact_pair": 0.6,
+        "return_initial": 0.6,
+        "return_all": 0.6,
+        "flips": 2,
+        "flip_rate": 0.4,
+        "pair_counts": {
+          "Autumn/Winter": 3,
+          "Autumn/Summer": 1,
+          "Autumn/Spring": 1
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 163.58258412219584,
+          "p95": 164.71547442488372
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 163.58258412219584,
+          "p95": 164.71547442488372
+        },
+        "region_counts": {}
+      },
+      "offset": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 3,
+        "exact_pair": 0.6,
+        "return_initial": 0.6,
+        "return_all": 0.6,
+        "flips": 2,
+        "flip_rate": 0.4,
+        "pair_counts": {
+          "Autumn/Winter": 3,
+          "Autumn/Summer": 1,
+          "Autumn/Spring": 1
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 163.4573747869581,
+          "p95": 164.16570786386728
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 163.4573747869581,
+          "p95": 164.16570786386728
+        },
+        "region_counts": {}
+      },
+      "ue2": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 3,
+        "exact_pair": 0.6,
+        "return_initial": 0.6,
+        "return_all": 0.6,
+        "flips": 3,
+        "flip_rate": 0.6,
+        "pair_counts": {
+          "Autumn/Winter": 4,
+          "Autumn/Summer": 1
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 151.41095826402307,
+          "p95": 152.85846651531756
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 151.41095826402307,
+          "p95": 152.85846651531756
+        },
+        "region_counts": {}
+      },
+      "ue1": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 3,
+        "exact_pair": 0.6,
+        "return_initial": 0.6,
+        "return_all": 0.6,
+        "flips": 3,
+        "flip_rate": 0.6,
+        "pair_counts": {
+          "Autumn/Winter": 3,
+          "Summer/Winter": 1,
+          "Autumn/Summer": 1
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 151.6656659077853,
+          "p95": 163.9431508257985
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 151.6656659077853,
+          "p95": 163.9431508257985
+        },
+        "region_counts": {}
+      },
+      "oe1": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 4,
+        "exact_pair": 0.8,
+        "return_initial": 0.8,
+        "return_all": 0.8,
+        "flips": 0,
+        "flip_rate": 0.0,
+        "pair_counts": {
+          "Autumn/Winter": 2,
+          "Summer/Winter": 1,
+          "Spring/Summer": 2
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 150.82579175941646,
+          "p95": 151.99835025705397
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 150.82579175941646,
+          "p95": 151.99835025705397
+        },
+        "region_counts": {}
+      },
+      "oe2": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "rejected": 5,
+        "paired_valid": 0,
+        "pair_hits": 0,
+        "exact_pair": null,
+        "return_initial": 0.0,
+        "return_all": 0.0,
+        "flips": 0,
+        "flip_rate": null,
+        "pair_counts": {},
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 5
+        },
+        "latency_ms": {
+          "p50": 135.50500012934208,
+          "p95": 138.71677536517382
+        },
+        "rejected_latency_ms": {
+          "p50": 135.50500012934208,
+          "p95": 138.71677536517382
+        },
+        "valid_latency_ms": null,
+        "region_counts": {}
+      },
+      "two_shot": {
+        "attempts": 5,
+        "initial_valid": 5,
+        "valid": 5,
+        "valid_rate": 1.0,
+        "rejected": 0,
+        "paired_valid": 5,
+        "pair_hits": 5,
+        "exact_pair": 1.0,
+        "return_initial": 1.0,
+        "return_all": 1.0,
+        "flips": 0,
+        "flip_rate": 0.0,
+        "pair_counts": {
+          "Autumn/Winter": 2,
+          "Summer/Winter": 1,
+          "Autumn/Summer": 1,
+          "Spring/Summer": 1
+        },
+        "rejection_counts": {},
+        "latency_ms": {
+          "p50": 301.4812506735325,
+          "p95": 305.7421243749559
+        },
+        "rejected_latency_ms": null,
+        "valid_latency_ms": {
+          "p50": 301.4812506735325,
+          "p95": 305.7421243749559
+        },
+        "region_counts": {}
+      }
+    },
+    "inventory": {
+      "files": 36,
+      "subjects": 3,
+      "cameras": 2,
+      "paired_groups": 5,
+      "paired_subjects": 3,
+      "paired_cameras": 2,
+      "missing_metadata": 4,
+      "no_nominal": 2
+    },
+    "negative_controls": {
+      "empty_rejected": 1,
+      "no_face_rejected": 1,
+      "blown_rejected": 1,
+      "two_faces_rejected": 5,
+      "two_faces_attempts": 5
+    }
+  },
+  "masked": {
+    "features": {
+      "original": {
+        "attempts": 567,
+        "initial_valid": 562,
+        "valid": 562,
+        "valid_rate": 0.9911816578483245,
+        "rejected": 5,
+        "paired_valid": 562,
+        "pair_hits": 562,
+        "exact_pair": 1.0,
+        "return_initial": 1.0,
+        "return_all": 0.9911816578483245,
+        "flips": 0,
+        "flip_rate": 0.0,
+        "eligible": 562,
+        "top2_hits": 467,
+        "top2": 0.8309608540925267,
+        "top1": 0.5604982206405694,
+        "constant_top2": 0.5160142348754448,
+        "constant_pair_return_initial": 1.0,
+        "constant_pair_counts": {
+          "Autumn/Winter": 562
+        },
+        "macro_f1": 0.561237260888448,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 147,
+            "valid": 147,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 147,
+            "pair_hits": 147,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 1.0,
+            "flips": 0,
+            "flip_rate": 0.0,
+            "eligible": 147,
+            "top2_hits": 120,
+            "top2": 0.8163265306122449,
+            "top1": 0.5510204081632653,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 135,
+            "valid": 135,
+            "valid_rate": 0.9712230215827338,
+            "rejected": 4,
+            "paired_valid": 135,
+            "pair_hits": 135,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 0.9712230215827338,
+            "flips": 0,
+            "flip_rate": 0.0,
+            "eligible": 135,
+            "top2_hits": 109,
+            "top2": 0.8074074074074075,
+            "top1": 0.5481481481481482,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 137,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 137,
+            "pair_hits": 137,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 1.0,
+            "flips": 0,
+            "flip_rate": 0.0,
+            "eligible": 137,
+            "top2_hits": 110,
+            "top2": 0.8029197080291971,
+            "top1": 0.5255474452554745,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 143,
+            "valid_rate": 0.9930555555555556,
+            "rejected": 1,
+            "paired_valid": 143,
+            "pair_hits": 143,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 0.9930555555555556,
+            "flips": 0,
+            "flip_rate": 0.0,
+            "eligible": 143,
+            "top2_hits": 128,
+            "top2": 0.8951048951048951,
+            "top1": 0.6153846153846154,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Winter": 216,
+          "Autumn/Spring": 75,
+          "Spring/Summer": 192,
+          "Spring/Winter": 16,
+          "Autumn/Summer": 19,
+          "Summer/Winter": 44
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 4,
+          "No reliable original regions.": 1
+        },
+        "latency_ms": {
+          "p50": 136.38674980029464,
+          "p95": 144.98526628594843
+        },
+        "rejected_latency_ms": {
+          "p50": 132.39329191856086,
+          "p95": 134.10093244165182
+        },
+        "valid_latency_ms": {
+          "p50": 136.39597897417843,
+          "p95": 145.0389327597804
+        },
+        "region_counts": {
+          "skin": 562,
+          "hair": 559,
+          "eye": 562
+        },
+        "skin_drift_de76": {
+          "p50": 0.0,
+          "p95": 0.0
+        }
+      },
+      "minus_half": {
+        "attempts": 567,
+        "initial_valid": 562,
+        "valid": 566,
+        "valid_rate": 0.9982363315696648,
+        "rejected": 1,
+        "paired_valid": 562,
+        "pair_hits": 491,
+        "exact_pair": 0.8736654804270463,
+        "return_initial": 0.8736654804270463,
+        "return_all": 0.8659611992945326,
+        "flips": 64,
+        "flip_rate": 0.11387900355871886,
+        "eligible": 566,
+        "top2_hits": 459,
+        "top2": 0.8109540636042403,
+        "top1": 0.549469964664311,
+        "constant_top2": 0.5141342756183745,
+        "constant_pair_return_initial": 1.0,
+        "constant_pair_counts": {
+          "Autumn/Winter": 566
+        },
+        "macro_f1": 0.5485930380164056,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 147,
+            "valid": 147,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 147,
+            "pair_hits": 133,
+            "exact_pair": 0.9047619047619048,
+            "return_initial": 0.9047619047619048,
+            "return_all": 0.9047619047619048,
+            "flips": 15,
+            "flip_rate": 0.10204081632653061,
+            "eligible": 147,
+            "top2_hits": 125,
+            "top2": 0.8503401360544217,
+            "top1": 0.5510204081632653,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 135,
+            "valid": 138,
+            "valid_rate": 0.9928057553956835,
+            "rejected": 1,
+            "paired_valid": 135,
+            "pair_hits": 117,
+            "exact_pair": 0.8666666666666667,
+            "return_initial": 0.8666666666666667,
+            "return_all": 0.841726618705036,
+            "flips": 16,
+            "flip_rate": 0.11851851851851852,
+            "eligible": 138,
+            "top2_hits": 104,
+            "top2": 0.7536231884057971,
+            "top1": 0.4782608695652174,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 137,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 137,
+            "pair_hits": 111,
+            "exact_pair": 0.8102189781021898,
+            "return_initial": 0.8102189781021898,
+            "return_all": 0.8102189781021898,
+            "flips": 17,
+            "flip_rate": 0.12408759124087591,
+            "eligible": 137,
+            "top2_hits": 101,
+            "top2": 0.7372262773722628,
+            "top1": 0.5182481751824818,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 144,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 143,
+            "pair_hits": 130,
+            "exact_pair": 0.9090909090909091,
+            "return_initial": 0.9090909090909091,
+            "return_all": 0.9027777777777778,
+            "flips": 16,
+            "flip_rate": 0.11188811188811189,
+            "eligible": 144,
+            "top2_hits": 129,
+            "top2": 0.8958333333333334,
+            "top1": 0.6458333333333334,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Winter": 252,
+          "Spring/Summer": 179,
+          "Spring/Winter": 9,
+          "Autumn/Spring": 63,
+          "Autumn/Summer": 28,
+          "Summer/Winter": 35
+        },
+        "rejection_counts": {
+          "No reliable original regions.": 1
+        },
+        "latency_ms": {
+          "p50": 136.3158340100199,
+          "p95": 144.55607407726347
+        },
+        "rejected_latency_ms": {
+          "p50": 1.985332928597927,
+          "p95": 1.985332928597927
+        },
+        "valid_latency_ms": {
+          "p50": 136.3167711533606,
+          "p95": 144.55870736856014
+        },
+        "region_counts": {
+          "skin": 566,
+          "hair": 563,
+          "eye": 566
+        },
+        "skin_drift_de76": {
+          "p50": 9.022415159172855,
+          "p95": 10.178053393733832
+        }
+      },
+      "plus_half": {
+        "attempts": 567,
+        "initial_valid": 562,
+        "valid": 249,
+        "valid_rate": 0.43915343915343913,
+        "rejected": 318,
+        "paired_valid": 249,
+        "pair_hits": 220,
+        "exact_pair": 0.8835341365461847,
+        "return_initial": 0.3914590747330961,
+        "return_all": 0.3880070546737213,
+        "flips": 22,
+        "flip_rate": 0.08835341365461848,
+        "eligible": 249,
+        "top2_hits": 205,
+        "top2": 0.8232931726907631,
+        "top1": 0.4859437751004016,
+        "constant_top2": 0.5622489959839357,
+        "constant_pair_return_initial": 0.4430604982206406,
+        "constant_pair_counts": {
+          "Autumn/Winter": 249
+        },
+        "macro_f1": 0.4744482941031574,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 147,
+            "valid": 73,
+            "valid_rate": 0.4965986394557823,
+            "rejected": 74,
+            "paired_valid": 73,
+            "pair_hits": 66,
+            "exact_pair": 0.9041095890410958,
+            "return_initial": 0.4489795918367347,
+            "return_all": 0.4489795918367347,
+            "flips": 6,
+            "flip_rate": 0.0821917808219178,
+            "eligible": 73,
+            "top2_hits": 58,
+            "top2": 0.7945205479452054,
+            "top1": 0.4657534246575342,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 135,
+            "valid": 45,
+            "valid_rate": 0.3237410071942446,
+            "rejected": 94,
+            "paired_valid": 45,
+            "pair_hits": 37,
+            "exact_pair": 0.8222222222222222,
+            "return_initial": 0.2740740740740741,
+            "return_all": 0.26618705035971224,
+            "flips": 4,
+            "flip_rate": 0.08888888888888889,
+            "eligible": 45,
+            "top2_hits": 35,
+            "top2": 0.7777777777777778,
+            "top1": 0.37777777777777777,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 64,
+            "valid_rate": 0.46715328467153283,
+            "rejected": 73,
+            "paired_valid": 64,
+            "pair_hits": 55,
+            "exact_pair": 0.859375,
+            "return_initial": 0.40145985401459855,
+            "return_all": 0.40145985401459855,
+            "flips": 9,
+            "flip_rate": 0.140625,
+            "eligible": 64,
+            "top2_hits": 49,
+            "top2": 0.765625,
+            "top1": 0.4375,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 67,
+            "valid_rate": 0.4652777777777778,
+            "rejected": 77,
+            "paired_valid": 67,
+            "pair_hits": 62,
+            "exact_pair": 0.9253731343283582,
+            "return_initial": 0.43356643356643354,
+            "return_all": 0.4305555555555556,
+            "flips": 3,
+            "flip_rate": 0.04477611940298507,
+            "eligible": 67,
+            "top2_hits": 63,
+            "top2": 0.9402985074626866,
+            "top1": 0.6268656716417911,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Winter": 106,
+          "Autumn/Spring": 27,
+          "Spring/Summer": 74,
+          "Autumn/Summer": 9,
+          "Spring/Winter": 7,
+          "Summer/Winter": 26
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 317,
+          "No reliable original regions.": 1
+        },
+        "latency_ms": {
+          "p50": 134.65179200284183,
+          "p95": 143.45522073563188
+        },
+        "rejected_latency_ms": {
+          "p50": 133.15027055796236,
+          "p95": 141.61854912526903
+        },
+        "valid_latency_ms": {
+          "p50": 136.34616695344448,
+          "p95": 143.80445824936032
+        },
+        "region_counts": {
+          "skin": 249,
+          "hair": 248,
+          "eye": 249
+        },
+        "skin_drift_de76": {
+          "p50": 9.113980306199553,
+          "p95": 10.168652860960924
+        }
+      },
+      "minus_one": {
+        "attempts": 567,
+        "initial_valid": 562,
+        "valid": 566,
+        "valid_rate": 0.9982363315696648,
+        "rejected": 1,
+        "paired_valid": 562,
+        "pair_hits": 419,
+        "exact_pair": 0.7455516014234875,
+        "return_initial": 0.7455516014234875,
+        "return_all": 0.7389770723104057,
+        "flips": 145,
+        "flip_rate": 0.2580071174377224,
+        "eligible": 566,
+        "top2_hits": 447,
+        "top2": 0.7897526501766784,
+        "top1": 0.5123674911660777,
+        "constant_top2": 0.5141342756183745,
+        "constant_pair_return_initial": 1.0,
+        "constant_pair_counts": {
+          "Autumn/Winter": 566
+        },
+        "macro_f1": 0.5056870268654416,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 147,
+            "valid": 147,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 147,
+            "pair_hits": 119,
+            "exact_pair": 0.8095238095238095,
+            "return_initial": 0.8095238095238095,
+            "return_all": 0.8095238095238095,
+            "flips": 42,
+            "flip_rate": 0.2857142857142857,
+            "eligible": 147,
+            "top2_hits": 129,
+            "top2": 0.8775510204081632,
+            "top1": 0.4557823129251701,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 135,
+            "valid": 138,
+            "valid_rate": 0.9928057553956835,
+            "rejected": 1,
+            "paired_valid": 135,
+            "pair_hits": 99,
+            "exact_pair": 0.7333333333333333,
+            "return_initial": 0.7333333333333333,
+            "return_all": 0.7122302158273381,
+            "flips": 34,
+            "flip_rate": 0.2518518518518518,
+            "eligible": 138,
+            "top2_hits": 95,
+            "top2": 0.6884057971014492,
+            "top1": 0.36231884057971014,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 137,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 137,
+            "pair_hits": 85,
+            "exact_pair": 0.6204379562043796,
+            "return_initial": 0.6204379562043796,
+            "return_all": 0.6204379562043796,
+            "flips": 37,
+            "flip_rate": 0.27007299270072993,
+            "eligible": 137,
+            "top2_hits": 95,
+            "top2": 0.6934306569343066,
+            "top1": 0.5182481751824818,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 144,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 143,
+            "pair_hits": 116,
+            "exact_pair": 0.8111888111888111,
+            "return_initial": 0.8111888111888111,
+            "return_all": 0.8055555555555556,
+            "flips": 32,
+            "flip_rate": 0.22377622377622378,
+            "eligible": 144,
+            "top2_hits": 128,
+            "top2": 0.8888888888888888,
+            "top1": 0.7083333333333334,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Winter": 288,
+          "Spring/Summer": 151,
+          "Spring/Winter": 5,
+          "Autumn/Spring": 52,
+          "Autumn/Summer": 47,
+          "Summer/Winter": 23
+        },
+        "rejection_counts": {
+          "No reliable original regions.": 1
+        },
+        "latency_ms": {
+          "p50": 136.3038739655167,
+          "p95": 144.7775622596964
+        },
+        "rejected_latency_ms": {
+          "p50": 1.9845408387482166,
+          "p95": 1.9845408387482166
+        },
+        "valid_latency_ms": {
+          "p50": 136.30560343153775,
+          "p95": 144.79426020989195
+        },
+        "region_counts": {
+          "skin": 566,
+          "hair": 563,
+          "eye": 566
+        },
+        "skin_drift_de76": {
+          "p50": 17.04535795994376,
+          "p95": 19.22323164755659
+        }
+      },
+      "plus_one": {
+        "attempts": 567,
+        "initial_valid": 562,
+        "valid": 55,
+        "valid_rate": 0.09700176366843033,
+        "rejected": 512,
+        "paired_valid": 55,
+        "pair_hits": 42,
+        "exact_pair": 0.7636363636363637,
+        "return_initial": 0.07473309608540925,
+        "return_all": 0.07407407407407407,
+        "flips": 8,
+        "flip_rate": 0.14545454545454545,
+        "eligible": 55,
+        "top2_hits": 48,
+        "top2": 0.8727272727272727,
+        "top1": 0.509090909090909,
+        "constant_top2": 0.5454545454545454,
+        "constant_pair_return_initial": 0.09786476868327403,
+        "constant_pair_counts": {
+          "Autumn/Winter": 55
+        },
+        "macro_f1": 0.5094180013534853,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 147,
+            "valid": 18,
+            "valid_rate": 0.12244897959183673,
+            "rejected": 129,
+            "paired_valid": 18,
+            "pair_hits": 16,
+            "exact_pair": 0.8888888888888888,
+            "return_initial": 0.10884353741496598,
+            "return_all": 0.10884353741496598,
+            "flips": 1,
+            "flip_rate": 0.05555555555555555,
+            "eligible": 18,
+            "top2_hits": 16,
+            "top2": 0.8888888888888888,
+            "top1": 0.3888888888888889,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 135,
+            "valid": 12,
+            "valid_rate": 0.08633093525179857,
+            "rejected": 127,
+            "paired_valid": 12,
+            "pair_hits": 9,
+            "exact_pair": 0.75,
+            "return_initial": 0.06666666666666667,
+            "return_all": 0.06474820143884892,
+            "flips": 2,
+            "flip_rate": 0.16666666666666666,
+            "eligible": 12,
+            "top2_hits": 9,
+            "top2": 0.75,
+            "top1": 0.4166666666666667,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 13,
+            "valid_rate": 0.0948905109489051,
+            "rejected": 124,
+            "paired_valid": 13,
+            "pair_hits": 8,
+            "exact_pair": 0.6153846153846154,
+            "return_initial": 0.058394160583941604,
+            "return_all": 0.058394160583941604,
+            "flips": 2,
+            "flip_rate": 0.15384615384615385,
+            "eligible": 13,
+            "top2_hits": 11,
+            "top2": 0.8461538461538461,
+            "top1": 0.6153846153846154,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 12,
+            "valid_rate": 0.08333333333333333,
+            "rejected": 132,
+            "paired_valid": 12,
+            "pair_hits": 9,
+            "exact_pair": 0.75,
+            "return_initial": 0.06293706293706294,
+            "return_all": 0.0625,
+            "flips": 3,
+            "flip_rate": 0.25,
+            "eligible": 12,
+            "top2_hits": 12,
+            "top2": 1.0,
+            "top1": 0.6666666666666666,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Winter": 24,
+          "Summer/Winter": 6,
+          "Autumn/Summer": 2,
+          "Autumn/Spring": 4,
+          "Spring/Summer": 17,
+          "Spring/Winter": 2
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 511,
+          "No reliable original regions.": 1
+        },
+        "latency_ms": {
+          "p50": 133.36691702716053,
+          "p95": 141.94239587523037
+        },
+        "rejected_latency_ms": {
+          "p50": 133.18912463728338,
+          "p95": 140.64068177249283
+        },
+        "valid_latency_ms": {
+          "p50": 136.3424987066537,
+          "p95": 175.69774147123098
+        },
+        "region_counts": {
+          "skin": 55,
+          "hair": 55,
+          "eye": 55
+        },
+        "skin_drift_de76": {
+          "p50": 16.88607611490604,
+          "p95": 19.34189956310069
+        }
+      },
+      "red_gain": {
+        "attempts": 567,
+        "initial_valid": 562,
+        "valid": 512,
+        "valid_rate": 0.9029982363315696,
+        "rejected": 55,
+        "paired_valid": 512,
+        "pair_hits": 435,
+        "exact_pair": 0.849609375,
+        "return_initial": 0.7740213523131673,
+        "return_all": 0.7671957671957672,
+        "flips": 90,
+        "flip_rate": 0.17578125,
+        "eligible": 512,
+        "top2_hits": 415,
+        "top2": 0.810546875,
+        "top1": 0.517578125,
+        "constant_top2": 0.525390625,
+        "constant_pair_return_initial": 0.9110320284697508,
+        "constant_pair_counts": {
+          "Autumn/Winter": 512
+        },
+        "macro_f1": 0.5121353233055361,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 147,
+            "valid": 136,
+            "valid_rate": 0.9251700680272109,
+            "rejected": 11,
+            "paired_valid": 136,
+            "pair_hits": 122,
+            "exact_pair": 0.8970588235294118,
+            "return_initial": 0.8299319727891157,
+            "return_all": 0.8299319727891157,
+            "flips": 22,
+            "flip_rate": 0.16176470588235295,
+            "eligible": 136,
+            "top2_hits": 119,
+            "top2": 0.875,
+            "top1": 0.6544117647058824,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 135,
+            "valid": 116,
+            "valid_rate": 0.8345323741007195,
+            "rejected": 23,
+            "paired_valid": 116,
+            "pair_hits": 98,
+            "exact_pair": 0.8448275862068966,
+            "return_initial": 0.725925925925926,
+            "return_all": 0.7050359712230215,
+            "flips": 14,
+            "flip_rate": 0.1206896551724138,
+            "eligible": 116,
+            "top2_hits": 100,
+            "top2": 0.8620689655172413,
+            "top1": 0.6120689655172413,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 127,
+            "valid_rate": 0.927007299270073,
+            "rejected": 10,
+            "paired_valid": 127,
+            "pair_hits": 100,
+            "exact_pair": 0.7874015748031497,
+            "return_initial": 0.7299270072992701,
+            "return_all": 0.7299270072992701,
+            "flips": 29,
+            "flip_rate": 0.2283464566929134,
+            "eligible": 127,
+            "top2_hits": 83,
+            "top2": 0.6535433070866141,
+            "top1": 0.33858267716535434,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 133,
+            "valid_rate": 0.9236111111111112,
+            "rejected": 11,
+            "paired_valid": 133,
+            "pair_hits": 115,
+            "exact_pair": 0.8646616541353384,
+            "return_initial": 0.8041958041958042,
+            "return_all": 0.7986111111111112,
+            "flips": 25,
+            "flip_rate": 0.18796992481203006,
+            "eligible": 133,
+            "top2_hits": 113,
+            "top2": 0.849624060150376,
+            "top1": 0.46616541353383456,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Winter": 197,
+          "Autumn/Spring": 114,
+          "Spring/Summer": 147,
+          "Autumn/Summer": 16,
+          "Spring/Winter": 20,
+          "Summer/Winter": 18
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 54,
+          "No reliable original regions.": 1
+        },
+        "latency_ms": {
+          "p50": 136.17829093709588,
+          "p95": 145.464699761942
+        },
+        "rejected_latency_ms": {
+          "p50": 133.09266697615385,
+          "p95": 135.99640785250813
+        },
+        "valid_latency_ms": {
+          "p50": 136.3476039841771,
+          "p95": 145.7883707480505
+        },
+        "region_counts": {
+          "skin": 512,
+          "hair": 509,
+          "eye": 512
+        },
+        "skin_drift_de76": {
+          "p50": 5.07989115910744,
+          "p95": 5.667885456404875
+        }
+      },
+      "blue_gain": {
+        "attempts": 567,
+        "initial_valid": 562,
+        "valid": 566,
+        "valid_rate": 0.9982363315696648,
+        "rejected": 1,
+        "paired_valid": 562,
+        "pair_hits": 491,
+        "exact_pair": 0.8736654804270463,
+        "return_initial": 0.8736654804270463,
+        "return_all": 0.8659611992945326,
+        "flips": 112,
+        "flip_rate": 0.199288256227758,
+        "eligible": 566,
+        "top2_hits": 472,
+        "top2": 0.833922261484099,
+        "top1": 0.5618374558303887,
+        "constant_top2": 0.5141342756183745,
+        "constant_pair_return_initial": 1.0,
+        "constant_pair_counts": {
+          "Autumn/Winter": 566
+        },
+        "macro_f1": 0.5535961457089873,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 147,
+            "valid": 147,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 147,
+            "pair_hits": 131,
+            "exact_pair": 0.891156462585034,
+            "return_initial": 0.891156462585034,
+            "return_all": 0.891156462585034,
+            "flips": 31,
+            "flip_rate": 0.2108843537414966,
+            "eligible": 147,
+            "top2_hits": 117,
+            "top2": 0.7959183673469388,
+            "top1": 0.41496598639455784,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 135,
+            "valid": 138,
+            "valid_rate": 0.9928057553956835,
+            "rejected": 1,
+            "paired_valid": 135,
+            "pair_hits": 117,
+            "exact_pair": 0.8666666666666667,
+            "return_initial": 0.8666666666666667,
+            "return_all": 0.841726618705036,
+            "flips": 30,
+            "flip_rate": 0.2222222222222222,
+            "eligible": 138,
+            "top2_hits": 107,
+            "top2": 0.7753623188405797,
+            "top1": 0.43478260869565216,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 137,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 137,
+            "pair_hits": 120,
+            "exact_pair": 0.8759124087591241,
+            "return_initial": 0.8759124087591241,
+            "return_all": 0.8759124087591241,
+            "flips": 25,
+            "flip_rate": 0.18248175182481752,
+            "eligible": 137,
+            "top2_hits": 118,
+            "top2": 0.8613138686131386,
+            "top1": 0.6642335766423357,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 144,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 143,
+            "pair_hits": 123,
+            "exact_pair": 0.8601398601398601,
+            "return_initial": 0.8601398601398601,
+            "return_all": 0.8541666666666666,
+            "flips": 26,
+            "flip_rate": 0.18181818181818182,
+            "eligible": 144,
+            "top2_hits": 130,
+            "top2": 0.9027777777777778,
+            "top1": 0.7361111111111112,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Winter": 217,
+          "Spring/Summer": 208,
+          "Spring/Winter": 8,
+          "Autumn/Spring": 48,
+          "Summer/Winter": 67,
+          "Autumn/Summer": 18
+        },
+        "rejection_counts": {
+          "No reliable original regions.": 1
+        },
+        "latency_ms": {
+          "p50": 136.32541615515947,
+          "p95": 144.3981919437647
+        },
+        "rejected_latency_ms": {
+          "p50": 1.9854160491377115,
+          "p95": 1.9854160491377115
+        },
+        "valid_latency_ms": {
+          "p50": 136.33370818570256,
+          "p95": 144.39889614004642
+        },
+        "region_counts": {
+          "skin": 566,
+          "hair": 563,
+          "eye": 566
+        },
+        "skin_drift_de76": {
+          "p50": 5.157807178642313,
+          "p95": 5.8141322211355995
+        }
+      },
+      "left": {
+        "attempts": 567,
+        "initial_valid": 562,
+        "valid": 562,
+        "valid_rate": 0.9911816578483245,
+        "rejected": 5,
+        "paired_valid": 562,
+        "pair_hits": 562,
+        "exact_pair": 1.0,
+        "return_initial": 1.0,
+        "return_all": 0.9911816578483245,
+        "flips": 4,
+        "flip_rate": 0.0071174377224199285,
+        "eligible": 562,
+        "top2_hits": 467,
+        "top2": 0.8309608540925267,
+        "top1": 0.5569395017793595,
+        "constant_top2": 0.5160142348754448,
+        "constant_pair_return_initial": 1.0,
+        "constant_pair_counts": {
+          "Autumn/Winter": 562
+        },
+        "macro_f1": 0.5574755757073625,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 147,
+            "valid": 147,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 147,
+            "pair_hits": 147,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 1.0,
+            "flips": 1,
+            "flip_rate": 0.006802721088435374,
+            "eligible": 147,
+            "top2_hits": 120,
+            "top2": 0.8163265306122449,
+            "top1": 0.5578231292517006,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 135,
+            "valid": 135,
+            "valid_rate": 0.9712230215827338,
+            "rejected": 4,
+            "paired_valid": 135,
+            "pair_hits": 135,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 0.9712230215827338,
+            "flips": 1,
+            "flip_rate": 0.007407407407407408,
+            "eligible": 135,
+            "top2_hits": 109,
+            "top2": 0.8074074074074075,
+            "top1": 0.5407407407407407,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 137,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 137,
+            "pair_hits": 137,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 1.0,
+            "flips": 1,
+            "flip_rate": 0.0072992700729927005,
+            "eligible": 137,
+            "top2_hits": 110,
+            "top2": 0.8029197080291971,
+            "top1": 0.5182481751824818,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 143,
+            "valid_rate": 0.9930555555555556,
+            "rejected": 1,
+            "paired_valid": 143,
+            "pair_hits": 143,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 0.9930555555555556,
+            "flips": 1,
+            "flip_rate": 0.006993006993006993,
+            "eligible": 143,
+            "top2_hits": 128,
+            "top2": 0.8951048951048951,
+            "top1": 0.6083916083916084,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Winter": 216,
+          "Autumn/Spring": 75,
+          "Spring/Summer": 192,
+          "Spring/Winter": 16,
+          "Autumn/Summer": 19,
+          "Summer/Winter": 44
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 4,
+          "No reliable original regions.": 1
+        },
+        "latency_ms": {
+          "p50": 136.33150001987815,
+          "p95": 144.76067535579202
+        },
+        "rejected_latency_ms": {
+          "p50": 132.42841698229313,
+          "p95": 134.17777391150594
+        },
+        "valid_latency_ms": {
+          "p50": 136.33468805346638,
+          "p95": 144.86459186300632
+        },
+        "region_counts": {
+          "skin": 562,
+          "hair": 559,
+          "eye": 562
+        },
+        "skin_drift_de76": {
+          "p50": 0.0,
+          "p95": 0.0
+        }
+      },
+      "right": {
+        "attempts": 567,
+        "initial_valid": 562,
+        "valid": 562,
+        "valid_rate": 0.9911816578483245,
+        "rejected": 5,
+        "paired_valid": 562,
+        "pair_hits": 562,
+        "exact_pair": 1.0,
+        "return_initial": 1.0,
+        "return_all": 0.9911816578483245,
+        "flips": 1,
+        "flip_rate": 0.0017793594306049821,
+        "eligible": 562,
+        "top2_hits": 467,
+        "top2": 0.8309608540925267,
+        "top1": 0.5604982206405694,
+        "constant_top2": 0.5160142348754448,
+        "constant_pair_return_initial": 1.0,
+        "constant_pair_counts": {
+          "Autumn/Winter": 562
+        },
+        "macro_f1": 0.5612735760971055,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 147,
+            "valid": 147,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 147,
+            "pair_hits": 147,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 1.0,
+            "flips": 0,
+            "flip_rate": 0.0,
+            "eligible": 147,
+            "top2_hits": 120,
+            "top2": 0.8163265306122449,
+            "top1": 0.5510204081632653,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 135,
+            "valid": 135,
+            "valid_rate": 0.9712230215827338,
+            "rejected": 4,
+            "paired_valid": 135,
+            "pair_hits": 135,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 0.9712230215827338,
+            "flips": 0,
+            "flip_rate": 0.0,
+            "eligible": 135,
+            "top2_hits": 109,
+            "top2": 0.8074074074074075,
+            "top1": 0.5481481481481482,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 137,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 137,
+            "pair_hits": 137,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 1.0,
+            "flips": 0,
+            "flip_rate": 0.0,
+            "eligible": 137,
+            "top2_hits": 110,
+            "top2": 0.8029197080291971,
+            "top1": 0.5255474452554745,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 143,
+            "valid_rate": 0.9930555555555556,
+            "rejected": 1,
+            "paired_valid": 143,
+            "pair_hits": 143,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 0.9930555555555556,
+            "flips": 1,
+            "flip_rate": 0.006993006993006993,
+            "eligible": 143,
+            "top2_hits": 128,
+            "top2": 0.8951048951048951,
+            "top1": 0.6153846153846154,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Winter": 216,
+          "Autumn/Spring": 75,
+          "Spring/Summer": 192,
+          "Spring/Winter": 16,
+          "Autumn/Summer": 19,
+          "Summer/Winter": 44
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 4,
+          "No reliable original regions.": 1
+        },
+        "latency_ms": {
+          "p50": 136.33083389140666,
+          "p95": 144.60299101192504
+        },
+        "rejected_latency_ms": {
+          "p50": 132.41470884531736,
+          "p95": 134.12074875086546
+        },
+        "valid_latency_ms": {
+          "p50": 136.33897888939828,
+          "p95": 144.6356367203407
+        },
+        "region_counts": {
+          "skin": 562,
+          "hair": 559,
+          "eye": 562
+        },
+        "skin_drift_de76": {
+          "p50": 0.0,
+          "p95": 0.0
+        }
+      },
+      "combined": {
+        "attempts": 567,
+        "initial_valid": 562,
+        "valid": 166,
+        "valid_rate": 0.2927689594356261,
+        "rejected": 401,
+        "paired_valid": 166,
+        "pair_hits": 139,
+        "exact_pair": 0.8373493975903614,
+        "return_initial": 0.24733096085409254,
+        "return_all": 0.24514991181657847,
+        "flips": 37,
+        "flip_rate": 0.22289156626506024,
+        "eligible": 166,
+        "top2_hits": 138,
+        "top2": 0.8313253012048193,
+        "top1": 0.4879518072289157,
+        "constant_top2": 0.572289156626506,
+        "constant_pair_return_initial": 0.29537366548042704,
+        "constant_pair_counts": {
+          "Autumn/Winter": 166
+        },
+        "macro_f1": 0.47332325298451344,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 147,
+            "valid": 48,
+            "valid_rate": 0.32653061224489793,
+            "rejected": 99,
+            "paired_valid": 48,
+            "pair_hits": 44,
+            "exact_pair": 0.9166666666666666,
+            "return_initial": 0.29931972789115646,
+            "return_all": 0.29931972789115646,
+            "flips": 11,
+            "flip_rate": 0.22916666666666666,
+            "eligible": 48,
+            "top2_hits": 42,
+            "top2": 0.875,
+            "top1": 0.6458333333333334,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 135,
+            "valid": 27,
+            "valid_rate": 0.19424460431654678,
+            "rejected": 112,
+            "paired_valid": 27,
+            "pair_hits": 19,
+            "exact_pair": 0.7037037037037037,
+            "return_initial": 0.14074074074074075,
+            "return_all": 0.1366906474820144,
+            "flips": 3,
+            "flip_rate": 0.1111111111111111,
+            "eligible": 27,
+            "top2_hits": 21,
+            "top2": 0.7777777777777778,
+            "top1": 0.4074074074074074,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 44,
+            "valid_rate": 0.32116788321167883,
+            "rejected": 93,
+            "paired_valid": 44,
+            "pair_hits": 36,
+            "exact_pair": 0.8181818181818182,
+            "return_initial": 0.26277372262773724,
+            "return_all": 0.26277372262773724,
+            "flips": 10,
+            "flip_rate": 0.22727272727272727,
+            "eligible": 44,
+            "top2_hits": 32,
+            "top2": 0.7272727272727273,
+            "top1": 0.36363636363636365,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 47,
+            "valid_rate": 0.3263888888888889,
+            "rejected": 97,
+            "paired_valid": 47,
+            "pair_hits": 40,
+            "exact_pair": 0.851063829787234,
+            "return_initial": 0.27972027972027974,
+            "return_all": 0.2777777777777778,
+            "flips": 13,
+            "flip_rate": 0.2765957446808511,
+            "eligible": 47,
+            "top2_hits": 43,
+            "top2": 0.9148936170212766,
+            "top1": 0.48936170212765956,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Winter": 80,
+          "Autumn/Spring": 26,
+          "Spring/Summer": 41,
+          "Autumn/Summer": 5,
+          "Summer/Winter": 11,
+          "Spring/Winter": 3
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 400,
+          "No reliable original regions.": 1
+        },
+        "latency_ms": {
+          "p50": 133.853540988639,
+          "p95": 143.12712047249076
+        },
+        "rejected_latency_ms": {
+          "p50": 133.1712498795241,
+          "p95": 140.74791711755097
+        },
+        "valid_latency_ms": {
+          "p50": 136.33081212174147,
+          "p95": 146.68979175621644
+        },
+        "region_counts": {
+          "skin": 166,
+          "hair": 165,
+          "eye": 166
+        },
+        "skin_drift_de76": {
+          "p50": 11.883265479830506,
+          "p95": 13.060364277083366
+        }
+      }
+    },
+    "images": {
+      "original": {
+        "attempts": 567,
+        "initial_valid": 565,
+        "valid": 565,
+        "valid_rate": 0.9964726631393298,
+        "rejected": 2,
+        "paired_valid": 565,
+        "pair_hits": 565,
+        "exact_pair": 1.0,
+        "return_initial": 1.0,
+        "return_all": 0.9964726631393298,
+        "flips": 0,
+        "flip_rate": 0.0,
+        "eligible": 565,
+        "top2_hits": 459,
+        "top2": 0.8123893805309734,
+        "top1": 0.5539823008849557,
+        "constant_top2": 0.511504424778761,
+        "constant_pair_return_initial": 1.0,
+        "constant_pair_counts": {
+          "Autumn/Winter": 565
+        },
+        "macro_f1": 0.5540299533201603,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 146,
+            "valid": 146,
+            "valid_rate": 0.9931972789115646,
+            "rejected": 1,
+            "paired_valid": 146,
+            "pair_hits": 146,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 0.9931972789115646,
+            "flips": 0,
+            "flip_rate": 0.0,
+            "eligible": 146,
+            "top2_hits": 119,
+            "top2": 0.815068493150685,
+            "top1": 0.5136986301369864,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 139,
+            "valid": 139,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 139,
+            "pair_hits": 139,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 1.0,
+            "flips": 0,
+            "flip_rate": 0.0,
+            "eligible": 139,
+            "top2_hits": 117,
+            "top2": 0.841726618705036,
+            "top1": 0.49640287769784175,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 137,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 137,
+            "pair_hits": 137,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 1.0,
+            "flips": 0,
+            "flip_rate": 0.0,
+            "eligible": 137,
+            "top2_hits": 102,
+            "top2": 0.7445255474452555,
+            "top1": 0.5693430656934306,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 143,
+            "valid_rate": 0.9930555555555556,
+            "rejected": 1,
+            "paired_valid": 143,
+            "pair_hits": 143,
+            "exact_pair": 1.0,
+            "return_initial": 1.0,
+            "return_all": 0.9930555555555556,
+            "flips": 0,
+            "flip_rate": 0.0,
+            "eligible": 143,
+            "top2_hits": 121,
+            "top2": 0.8461538461538461,
+            "top1": 0.6363636363636364,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Spring": 120,
+          "Autumn/Winter": 206,
+          "Autumn/Summer": 25,
+          "Summer/Winter": 29,
+          "Spring/Summer": 179,
+          "Spring/Winter": 6
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 2
+        },
+        "latency_ms": {
+          "p50": 17.820207867771387,
+          "p95": 19.191033043898642
+        },
+        "rejected_latency_ms": {
+          "p50": 1.2187290703877807,
+          "p95": 1.2983601889573038
+        },
+        "valid_latency_ms": {
+          "p50": 17.822124995291233,
+          "p95": 19.191633025184274
+        },
+        "region_counts": {}
+      },
+      "minus_half": {
+        "attempts": 567,
+        "initial_valid": 565,
+        "valid": 565,
+        "valid_rate": 0.9964726631393298,
+        "rejected": 2,
+        "paired_valid": 565,
+        "pair_hits": 531,
+        "exact_pair": 0.9398230088495575,
+        "return_initial": 0.9398230088495575,
+        "return_all": 0.9365079365079365,
+        "flips": 30,
+        "flip_rate": 0.05309734513274336,
+        "eligible": 565,
+        "top2_hits": 461,
+        "top2": 0.815929203539823,
+        "top1": 0.5716814159292035,
+        "constant_top2": 0.511504424778761,
+        "constant_pair_return_initial": 1.0,
+        "constant_pair_counts": {
+          "Autumn/Winter": 565
+        },
+        "macro_f1": 0.5706747508937547,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 146,
+            "valid": 146,
+            "valid_rate": 0.9931972789115646,
+            "rejected": 1,
+            "paired_valid": 146,
+            "pair_hits": 141,
+            "exact_pair": 0.9657534246575342,
+            "return_initial": 0.9657534246575342,
+            "return_all": 0.9591836734693877,
+            "flips": 10,
+            "flip_rate": 0.0684931506849315,
+            "eligible": 146,
+            "top2_hits": 121,
+            "top2": 0.8287671232876712,
+            "top1": 0.547945205479452,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 139,
+            "valid": 139,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 139,
+            "pair_hits": 124,
+            "exact_pair": 0.8920863309352518,
+            "return_initial": 0.8920863309352518,
+            "return_all": 0.8920863309352518,
+            "flips": 7,
+            "flip_rate": 0.050359712230215826,
+            "eligible": 139,
+            "top2_hits": 117,
+            "top2": 0.841726618705036,
+            "top1": 0.4892086330935252,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 137,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 137,
+            "pair_hits": 132,
+            "exact_pair": 0.9635036496350365,
+            "return_initial": 0.9635036496350365,
+            "return_all": 0.9635036496350365,
+            "flips": 6,
+            "flip_rate": 0.043795620437956206,
+            "eligible": 137,
+            "top2_hits": 101,
+            "top2": 0.7372262773722628,
+            "top1": 0.5766423357664233,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 143,
+            "valid_rate": 0.9930555555555556,
+            "rejected": 1,
+            "paired_valid": 143,
+            "pair_hits": 134,
+            "exact_pair": 0.9370629370629371,
+            "return_initial": 0.9370629370629371,
+            "return_all": 0.9305555555555556,
+            "flips": 7,
+            "flip_rate": 0.04895104895104895,
+            "eligible": 143,
+            "top2_hits": 122,
+            "top2": 0.8531468531468531,
+            "top1": 0.6713286713286714,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Spring": 129,
+          "Autumn/Winter": 209,
+          "Autumn/Summer": 26,
+          "Summer/Winter": 27,
+          "Spring/Summer": 168,
+          "Spring/Winter": 6
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 2
+        },
+        "latency_ms": {
+          "p50": 17.724332865327597,
+          "p95": 19.04507498256862
+        },
+        "rejected_latency_ms": {
+          "p50": 1.2360629625618458,
+          "p95": 1.4032567851245403
+        },
+        "valid_latency_ms": {
+          "p50": 17.734291963279247,
+          "p95": 19.04534171335399
+        },
+        "region_counts": {}
+      },
+      "plus_half": {
+        "attempts": 567,
+        "initial_valid": 565,
+        "valid": 447,
+        "valid_rate": 0.7883597883597884,
+        "rejected": 120,
+        "paired_valid": 446,
+        "pair_hits": 413,
+        "exact_pair": 0.9260089686098655,
+        "return_initial": 0.7309734513274336,
+        "return_all": 0.7283950617283951,
+        "flips": 25,
+        "flip_rate": 0.05605381165919283,
+        "eligible": 447,
+        "top2_hits": 359,
+        "top2": 0.8031319910514542,
+        "top1": 0.5413870246085011,
+        "constant_top2": 0.5592841163310962,
+        "constant_pair_return_initial": 0.7893805309734513,
+        "constant_pair_counts": {
+          "Autumn/Winter": 447
+        },
+        "macro_f1": 0.5388121635835562,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 146,
+            "valid": 127,
+            "valid_rate": 0.8639455782312925,
+            "rejected": 20,
+            "paired_valid": 127,
+            "pair_hits": 116,
+            "exact_pair": 0.9133858267716536,
+            "return_initial": 0.7945205479452054,
+            "return_all": 0.7891156462585034,
+            "flips": 9,
+            "flip_rate": 0.07086614173228346,
+            "eligible": 127,
+            "top2_hits": 104,
+            "top2": 0.8188976377952756,
+            "top1": 0.5354330708661418,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 139,
+            "valid": 96,
+            "valid_rate": 0.6906474820143885,
+            "rejected": 43,
+            "paired_valid": 96,
+            "pair_hits": 86,
+            "exact_pair": 0.8958333333333334,
+            "return_initial": 0.6187050359712231,
+            "return_all": 0.6187050359712231,
+            "flips": 5,
+            "flip_rate": 0.052083333333333336,
+            "eligible": 96,
+            "top2_hits": 75,
+            "top2": 0.78125,
+            "top1": 0.46875,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 101,
+            "valid_rate": 0.7372262773722628,
+            "rejected": 36,
+            "paired_valid": 101,
+            "pair_hits": 95,
+            "exact_pair": 0.9405940594059405,
+            "return_initial": 0.6934306569343066,
+            "return_all": 0.6934306569343066,
+            "flips": 6,
+            "flip_rate": 0.0594059405940594,
+            "eligible": 101,
+            "top2_hits": 73,
+            "top2": 0.7227722772277227,
+            "top1": 0.5148514851485149,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 123,
+            "valid_rate": 0.8541666666666666,
+            "rejected": 21,
+            "paired_valid": 122,
+            "pair_hits": 116,
+            "exact_pair": 0.9508196721311475,
+            "return_initial": 0.8111888111888111,
+            "return_all": 0.8055555555555556,
+            "flips": 5,
+            "flip_rate": 0.040983606557377046,
+            "eligible": 123,
+            "top2_hits": 107,
+            "top2": 0.8699186991869918,
+            "top1": 0.6260162601626016,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Spring": 91,
+          "Autumn/Winter": 189,
+          "Spring/Winter": 4,
+          "Spring/Summer": 123,
+          "Autumn/Summer": 20,
+          "Summer/Winter": 20
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 120
+        },
+        "latency_ms": {
+          "p50": 17.537000123411417,
+          "p95": 18.850970873609185
+        },
+        "rejected_latency_ms": {
+          "p50": 0.8437499636784196,
+          "p95": 1.1313983239233494
+        },
+        "valid_latency_ms": {
+          "p50": 17.703291028738022,
+          "p95": 19.015054334886372
+        },
+        "region_counts": {}
+      },
+      "minus_one": {
+        "attempts": 567,
+        "initial_valid": 565,
+        "valid": 561,
+        "valid_rate": 0.9894179894179894,
+        "rejected": 6,
+        "paired_valid": 561,
+        "pair_hits": 503,
+        "exact_pair": 0.8966131907308378,
+        "return_initial": 0.8902654867256637,
+        "return_all": 0.8871252204585538,
+        "flips": 45,
+        "flip_rate": 0.08021390374331551,
+        "eligible": 561,
+        "top2_hits": 456,
+        "top2": 0.8128342245989305,
+        "top1": 0.5597147950089126,
+        "constant_top2": 0.5080213903743316,
+        "constant_pair_return_initial": 0.9929203539823008,
+        "constant_pair_counts": {
+          "Autumn/Winter": 561
+        },
+        "macro_f1": 0.5584545373799659,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 146,
+            "valid": 145,
+            "valid_rate": 0.9863945578231292,
+            "rejected": 2,
+            "paired_valid": 145,
+            "pair_hits": 131,
+            "exact_pair": 0.903448275862069,
+            "return_initial": 0.8972602739726028,
+            "return_all": 0.891156462585034,
+            "flips": 12,
+            "flip_rate": 0.08275862068965517,
+            "eligible": 145,
+            "top2_hits": 124,
+            "top2": 0.8551724137931035,
+            "top1": 0.5379310344827586,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 139,
+            "valid": 139,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 139,
+            "pair_hits": 116,
+            "exact_pair": 0.8345323741007195,
+            "return_initial": 0.8345323741007195,
+            "return_all": 0.8345323741007195,
+            "flips": 11,
+            "flip_rate": 0.07913669064748201,
+            "eligible": 139,
+            "top2_hits": 115,
+            "top2": 0.8273381294964028,
+            "top1": 0.460431654676259,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 137,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 137,
+            "pair_hits": 128,
+            "exact_pair": 0.9343065693430657,
+            "return_initial": 0.9343065693430657,
+            "return_all": 0.9343065693430657,
+            "flips": 11,
+            "flip_rate": 0.08029197080291971,
+            "eligible": 137,
+            "top2_hits": 98,
+            "top2": 0.7153284671532847,
+            "top1": 0.5547445255474452,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 140,
+            "valid_rate": 0.9722222222222222,
+            "rejected": 4,
+            "paired_valid": 140,
+            "pair_hits": 128,
+            "exact_pair": 0.9142857142857143,
+            "return_initial": 0.8951048951048951,
+            "return_all": 0.8888888888888888,
+            "flips": 11,
+            "flip_rate": 0.07857142857142857,
+            "eligible": 140,
+            "top2_hits": 119,
+            "top2": 0.85,
+            "top1": 0.6857142857142857,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Spring": 135,
+          "Autumn/Winter": 216,
+          "Autumn/Summer": 22,
+          "Summer/Winter": 23,
+          "Spring/Summer": 157,
+          "Spring/Winter": 8
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 6
+        },
+        "latency_ms": {
+          "p50": 17.609666101634502,
+          "p95": 19.42543382756412
+        },
+        "rejected_latency_ms": {
+          "p50": 1.290957909077406,
+          "p95": 1.4838960487395525
+        },
+        "valid_latency_ms": {
+          "p50": 17.617042176425457,
+          "p95": 19.43183410912752
+        },
+        "region_counts": {}
+      },
+      "plus_one": {
+        "attempts": 567,
+        "initial_valid": 565,
+        "valid": 183,
+        "valid_rate": 0.32275132275132273,
+        "rejected": 384,
+        "paired_valid": 182,
+        "pair_hits": 159,
+        "exact_pair": 0.8736263736263736,
+        "return_initial": 0.2814159292035398,
+        "return_all": 0.2804232804232804,
+        "flips": 16,
+        "flip_rate": 0.08791208791208792,
+        "eligible": 183,
+        "top2_hits": 147,
+        "top2": 0.8032786885245902,
+        "top1": 0.5191256830601093,
+        "constant_top2": 0.5956284153005464,
+        "constant_pair_return_initial": 0.32212389380530976,
+        "constant_pair_counts": {
+          "Autumn/Winter": 183
+        },
+        "macro_f1": 0.5014337995688575,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 146,
+            "valid": 61,
+            "valid_rate": 0.41496598639455784,
+            "rejected": 86,
+            "paired_valid": 60,
+            "pair_hits": 54,
+            "exact_pair": 0.9,
+            "return_initial": 0.3698630136986301,
+            "return_all": 0.3673469387755102,
+            "flips": 4,
+            "flip_rate": 0.06666666666666667,
+            "eligible": 61,
+            "top2_hits": 53,
+            "top2": 0.8688524590163934,
+            "top1": 0.5901639344262295,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 139,
+            "valid": 40,
+            "valid_rate": 0.28776978417266186,
+            "rejected": 99,
+            "paired_valid": 40,
+            "pair_hits": 34,
+            "exact_pair": 0.85,
+            "return_initial": 0.2446043165467626,
+            "return_all": 0.2446043165467626,
+            "flips": 5,
+            "flip_rate": 0.125,
+            "eligible": 40,
+            "top2_hits": 26,
+            "top2": 0.65,
+            "top1": 0.325,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 34,
+            "valid_rate": 0.24817518248175183,
+            "rejected": 103,
+            "paired_valid": 34,
+            "pair_hits": 28,
+            "exact_pair": 0.8235294117647058,
+            "return_initial": 0.20437956204379562,
+            "return_all": 0.20437956204379562,
+            "flips": 3,
+            "flip_rate": 0.08823529411764706,
+            "eligible": 34,
+            "top2_hits": 22,
+            "top2": 0.6470588235294118,
+            "top1": 0.4117647058823529,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 48,
+            "valid_rate": 0.3333333333333333,
+            "rejected": 96,
+            "paired_valid": 48,
+            "pair_hits": 43,
+            "exact_pair": 0.8958333333333334,
+            "return_initial": 0.3006993006993007,
+            "return_all": 0.2986111111111111,
+            "flips": 4,
+            "flip_rate": 0.08333333333333333,
+            "eligible": 48,
+            "top2_hits": 46,
+            "top2": 0.9583333333333334,
+            "top1": 0.6666666666666666,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Spring": 33,
+          "Autumn/Winter": 97,
+          "Autumn/Summer": 15,
+          "Spring/Summer": 30,
+          "Summer/Winter": 8
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 384
+        },
+        "latency_ms": {
+          "p50": 0.9637500625103712,
+          "p95": 18.493591900914907
+        },
+        "rejected_latency_ms": {
+          "p50": 0.858104438520968,
+          "p95": 1.1378588853403926
+        },
+        "valid_latency_ms": {
+          "p50": 17.714709043502808,
+          "p95": 19.567858334630728
+        },
+        "region_counts": {}
+      },
+      "red_gain": {
+        "attempts": 567,
+        "initial_valid": 565,
+        "valid": 556,
+        "valid_rate": 0.9805996472663139,
+        "rejected": 11,
+        "paired_valid": 556,
+        "pair_hits": 520,
+        "exact_pair": 0.935251798561151,
+        "return_initial": 0.9203539823008849,
+        "return_all": 0.9171075837742504,
+        "flips": 35,
+        "flip_rate": 0.06294964028776978,
+        "eligible": 556,
+        "top2_hits": 450,
+        "top2": 0.8093525179856115,
+        "top1": 0.5503597122302158,
+        "constant_top2": 0.5161870503597122,
+        "constant_pair_return_initial": 0.984070796460177,
+        "constant_pair_counts": {
+          "Autumn/Winter": 556
+        },
+        "macro_f1": 0.5516559524819034,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 146,
+            "valid": 144,
+            "valid_rate": 0.9795918367346939,
+            "rejected": 3,
+            "paired_valid": 144,
+            "pair_hits": 141,
+            "exact_pair": 0.9791666666666666,
+            "return_initial": 0.9657534246575342,
+            "return_all": 0.9591836734693877,
+            "flips": 12,
+            "flip_rate": 0.08333333333333333,
+            "eligible": 144,
+            "top2_hits": 119,
+            "top2": 0.8263888888888888,
+            "top1": 0.5833333333333334,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 139,
+            "valid": 133,
+            "valid_rate": 0.9568345323741008,
+            "rejected": 6,
+            "paired_valid": 133,
+            "pair_hits": 113,
+            "exact_pair": 0.849624060150376,
+            "return_initial": 0.8129496402877698,
+            "return_all": 0.8129496402877698,
+            "flips": 7,
+            "flip_rate": 0.05263157894736842,
+            "eligible": 133,
+            "top2_hits": 112,
+            "top2": 0.8421052631578947,
+            "top1": 0.5037593984962406,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 136,
+            "valid_rate": 0.9927007299270073,
+            "rejected": 1,
+            "paired_valid": 136,
+            "pair_hits": 130,
+            "exact_pair": 0.9558823529411765,
+            "return_initial": 0.948905109489051,
+            "return_all": 0.948905109489051,
+            "flips": 7,
+            "flip_rate": 0.051470588235294115,
+            "eligible": 136,
+            "top2_hits": 99,
+            "top2": 0.7279411764705882,
+            "top1": 0.5367647058823529,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 143,
+            "valid_rate": 0.9930555555555556,
+            "rejected": 1,
+            "paired_valid": 143,
+            "pair_hits": 136,
+            "exact_pair": 0.951048951048951,
+            "return_initial": 0.951048951048951,
+            "return_all": 0.9444444444444444,
+            "flips": 9,
+            "flip_rate": 0.06293706293706294,
+            "eligible": 143,
+            "top2_hits": 120,
+            "top2": 0.8391608391608392,
+            "top1": 0.5734265734265734,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Spring": 139,
+          "Autumn/Winter": 207,
+          "Autumn/Summer": 27,
+          "Summer/Winter": 21,
+          "Spring/Winter": 6,
+          "Spring/Summer": 156
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 11
+        },
+        "latency_ms": {
+          "p50": 17.658791970461607,
+          "p95": 19.424474891275167
+        },
+        "rejected_latency_ms": {
+          "p50": 0.8374170865863562,
+          "p95": 1.1759998742491007
+        },
+        "valid_latency_ms": {
+          "p50": 17.67377112992108,
+          "p95": 19.44821875076741
+        },
+        "region_counts": {}
+      },
+      "blue_gain": {
+        "attempts": 567,
+        "initial_valid": 565,
+        "valid": 565,
+        "valid_rate": 0.9964726631393298,
+        "rejected": 2,
+        "paired_valid": 565,
+        "pair_hits": 537,
+        "exact_pair": 0.9504424778761061,
+        "return_initial": 0.9504424778761061,
+        "return_all": 0.9470899470899471,
+        "flips": 36,
+        "flip_rate": 0.06371681415929203,
+        "eligible": 565,
+        "top2_hits": 468,
+        "top2": 0.8283185840707965,
+        "top1": 0.5610619469026549,
+        "constant_top2": 0.511504424778761,
+        "constant_pair_return_initial": 1.0,
+        "constant_pair_counts": {
+          "Autumn/Winter": 565
+        },
+        "macro_f1": 0.5587845375634207,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 146,
+            "valid": 146,
+            "valid_rate": 0.9931972789115646,
+            "rejected": 1,
+            "paired_valid": 146,
+            "pair_hits": 141,
+            "exact_pair": 0.9657534246575342,
+            "return_initial": 0.9657534246575342,
+            "return_all": 0.9591836734693877,
+            "flips": 11,
+            "flip_rate": 0.07534246575342465,
+            "eligible": 146,
+            "top2_hits": 119,
+            "top2": 0.815068493150685,
+            "top1": 0.4657534246575342,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 139,
+            "valid": 139,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 139,
+            "pair_hits": 132,
+            "exact_pair": 0.9496402877697842,
+            "return_initial": 0.9496402877697842,
+            "return_all": 0.9496402877697842,
+            "flips": 7,
+            "flip_rate": 0.050359712230215826,
+            "eligible": 139,
+            "top2_hits": 118,
+            "top2": 0.8489208633093526,
+            "top1": 0.4748201438848921,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 137,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 137,
+            "pair_hits": 131,
+            "exact_pair": 0.9562043795620438,
+            "return_initial": 0.9562043795620438,
+            "return_all": 0.9562043795620438,
+            "flips": 10,
+            "flip_rate": 0.072992700729927,
+            "eligible": 137,
+            "top2_hits": 106,
+            "top2": 0.7737226277372263,
+            "top1": 0.6277372262773723,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 143,
+            "valid_rate": 0.9930555555555556,
+            "rejected": 1,
+            "paired_valid": 143,
+            "pair_hits": 133,
+            "exact_pair": 0.9300699300699301,
+            "return_initial": 0.9300699300699301,
+            "return_all": 0.9236111111111112,
+            "flips": 8,
+            "flip_rate": 0.055944055944055944,
+            "eligible": 143,
+            "top2_hits": 125,
+            "top2": 0.8741258741258742,
+            "top1": 0.6783216783216783,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Spring": 111,
+          "Autumn/Winter": 208,
+          "Autumn/Summer": 22,
+          "Summer/Winter": 34,
+          "Spring/Summer": 185,
+          "Spring/Winter": 5
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 2
+        },
+        "latency_ms": {
+          "p50": 17.667625099420547,
+          "p95": 19.313299655914307
+        },
+        "rejected_latency_ms": {
+          "p50": 1.1155206011608243,
+          "p95": 1.1829644325189292
+        },
+        "valid_latency_ms": {
+          "p50": 17.668791813775897,
+          "p95": 19.31365802884102
+        },
+        "region_counts": {}
+      },
+      "left": {
+        "attempts": 567,
+        "initial_valid": 565,
+        "valid": 565,
+        "valid_rate": 0.9964726631393298,
+        "rejected": 2,
+        "paired_valid": 565,
+        "pair_hits": 507,
+        "exact_pair": 0.8973451327433628,
+        "return_initial": 0.8973451327433628,
+        "return_all": 0.8941798941798942,
+        "flips": 48,
+        "flip_rate": 0.08495575221238938,
+        "eligible": 565,
+        "top2_hits": 459,
+        "top2": 0.8123893805309734,
+        "top1": 0.5486725663716814,
+        "constant_top2": 0.511504424778761,
+        "constant_pair_return_initial": 1.0,
+        "constant_pair_counts": {
+          "Autumn/Winter": 565
+        },
+        "macro_f1": 0.549937693184032,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 146,
+            "valid": 146,
+            "valid_rate": 0.9931972789115646,
+            "rejected": 1,
+            "paired_valid": 146,
+            "pair_hits": 139,
+            "exact_pair": 0.952054794520548,
+            "return_initial": 0.952054794520548,
+            "return_all": 0.9455782312925171,
+            "flips": 17,
+            "flip_rate": 0.11643835616438356,
+            "eligible": 146,
+            "top2_hits": 119,
+            "top2": 0.815068493150685,
+            "top1": 0.5205479452054794,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 139,
+            "valid": 139,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 139,
+            "pair_hits": 122,
+            "exact_pair": 0.8776978417266187,
+            "return_initial": 0.8776978417266187,
+            "return_all": 0.8776978417266187,
+            "flips": 10,
+            "flip_rate": 0.07194244604316546,
+            "eligible": 139,
+            "top2_hits": 118,
+            "top2": 0.8489208633093526,
+            "top1": 0.5107913669064749,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 137,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 137,
+            "pair_hits": 120,
+            "exact_pair": 0.8759124087591241,
+            "return_initial": 0.8759124087591241,
+            "return_all": 0.8759124087591241,
+            "flips": 15,
+            "flip_rate": 0.10948905109489052,
+            "eligible": 137,
+            "top2_hits": 106,
+            "top2": 0.7737226277372263,
+            "top1": 0.5547445255474452,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 143,
+            "valid_rate": 0.9930555555555556,
+            "rejected": 1,
+            "paired_valid": 143,
+            "pair_hits": 126,
+            "exact_pair": 0.8811188811188811,
+            "return_initial": 0.8811188811188811,
+            "return_all": 0.875,
+            "flips": 6,
+            "flip_rate": 0.04195804195804196,
+            "eligible": 143,
+            "top2_hits": 116,
+            "top2": 0.8111888111888111,
+            "top1": 0.6083916083916084,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Spring": 128,
+          "Autumn/Winter": 196,
+          "Autumn/Summer": 29,
+          "Summer/Winter": 25,
+          "Spring/Winter": 6,
+          "Spring/Summer": 181
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 2
+        },
+        "latency_ms": {
+          "p50": 17.622167011722922,
+          "p95": 18.97176692727953
+        },
+        "rejected_latency_ms": {
+          "p50": 1.1221665190532804,
+          "p95": 1.2100295047275722
+        },
+        "valid_latency_ms": {
+          "p50": 17.622250132262707,
+          "p95": 18.976983614265915
+        },
+        "region_counts": {}
+      },
+      "right": {
+        "attempts": 567,
+        "initial_valid": 565,
+        "valid": 565,
+        "valid_rate": 0.9964726631393298,
+        "rejected": 2,
+        "paired_valid": 565,
+        "pair_hits": 505,
+        "exact_pair": 0.8938053097345132,
+        "return_initial": 0.8938053097345132,
+        "return_all": 0.890652557319224,
+        "flips": 49,
+        "flip_rate": 0.08672566371681416,
+        "eligible": 565,
+        "top2_hits": 456,
+        "top2": 0.8070796460176991,
+        "top1": 0.5610619469026549,
+        "constant_top2": 0.511504424778761,
+        "constant_pair_return_initial": 1.0,
+        "constant_pair_counts": {
+          "Autumn/Winter": 565
+        },
+        "macro_f1": 0.5615324400518575,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 146,
+            "valid": 146,
+            "valid_rate": 0.9931972789115646,
+            "rejected": 1,
+            "paired_valid": 146,
+            "pair_hits": 131,
+            "exact_pair": 0.8972602739726028,
+            "return_initial": 0.8972602739726028,
+            "return_all": 0.891156462585034,
+            "flips": 13,
+            "flip_rate": 0.08904109589041095,
+            "eligible": 146,
+            "top2_hits": 120,
+            "top2": 0.821917808219178,
+            "top1": 0.5342465753424658,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 139,
+            "valid": 139,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 139,
+            "pair_hits": 116,
+            "exact_pair": 0.8345323741007195,
+            "return_initial": 0.8345323741007195,
+            "return_all": 0.8345323741007195,
+            "flips": 9,
+            "flip_rate": 0.06474820143884892,
+            "eligible": 139,
+            "top2_hits": 112,
+            "top2": 0.8057553956834532,
+            "top1": 0.4892086330935252,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 137,
+            "valid_rate": 1.0,
+            "rejected": 0,
+            "paired_valid": 137,
+            "pair_hits": 129,
+            "exact_pair": 0.9416058394160584,
+            "return_initial": 0.9416058394160584,
+            "return_all": 0.9416058394160584,
+            "flips": 18,
+            "flip_rate": 0.13138686131386862,
+            "eligible": 137,
+            "top2_hits": 102,
+            "top2": 0.7445255474452555,
+            "top1": 0.5912408759124088,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 143,
+            "valid_rate": 0.9930555555555556,
+            "rejected": 1,
+            "paired_valid": 143,
+            "pair_hits": 129,
+            "exact_pair": 0.9020979020979021,
+            "return_initial": 0.9020979020979021,
+            "return_all": 0.8958333333333334,
+            "flips": 9,
+            "flip_rate": 0.06293706293706294,
+            "eligible": 143,
+            "top2_hits": 122,
+            "top2": 0.8531468531468531,
+            "top1": 0.6293706293706294,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Spring": 123,
+          "Autumn/Winter": 213,
+          "Autumn/Summer": 30,
+          "Summer/Winter": 26,
+          "Spring/Winter": 5,
+          "Spring/Summer": 168
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 2
+        },
+        "latency_ms": {
+          "p50": 17.626999877393246,
+          "p95": 19.07480873633176
+        },
+        "rejected_latency_ms": {
+          "p50": 1.2060415465384722,
+          "p95": 1.2144416803494096
+        },
+        "valid_latency_ms": {
+          "p50": 17.632000148296356,
+          "p95": 19.074817141517997
+        },
+        "region_counts": {}
+      },
+      "combined": {
+        "attempts": 567,
+        "initial_valid": 565,
+        "valid": 352,
+        "valid_rate": 0.6208112874779541,
+        "rejected": 215,
+        "paired_valid": 351,
+        "pair_hits": 299,
+        "exact_pair": 0.8518518518518519,
+        "return_initial": 0.5292035398230088,
+        "return_all": 0.527336860670194,
+        "flips": 37,
+        "flip_rate": 0.10541310541310542,
+        "eligible": 352,
+        "top2_hits": 277,
+        "top2": 0.7869318181818182,
+        "top1": 0.5284090909090909,
+        "constant_top2": 0.5994318181818182,
+        "constant_pair_return_initial": 0.6212389380530974,
+        "constant_pair_counts": {
+          "Autumn/Winter": 352
+        },
+        "macro_f1": 0.516533343458774,
+        "seasons": {
+          "Autumn": {
+            "attempts": 147,
+            "initial_valid": 146,
+            "valid": 106,
+            "valid_rate": 0.7210884353741497,
+            "rejected": 41,
+            "paired_valid": 106,
+            "pair_hits": 92,
+            "exact_pair": 0.8679245283018868,
+            "return_initial": 0.6301369863013698,
+            "return_all": 0.6258503401360545,
+            "flips": 16,
+            "flip_rate": 0.1509433962264151,
+            "eligible": 106,
+            "top2_hits": 93,
+            "top2": 0.8773584905660378,
+            "top1": 0.6037735849056604,
+            "constant_top2": 1.0
+          },
+          "Spring": {
+            "attempts": 139,
+            "initial_valid": 139,
+            "valid": 69,
+            "valid_rate": 0.49640287769784175,
+            "rejected": 70,
+            "paired_valid": 69,
+            "pair_hits": 53,
+            "exact_pair": 0.7681159420289855,
+            "return_initial": 0.381294964028777,
+            "return_all": 0.381294964028777,
+            "flips": 7,
+            "flip_rate": 0.10144927536231885,
+            "eligible": 69,
+            "top2_hits": 51,
+            "top2": 0.7391304347826086,
+            "top1": 0.37681159420289856,
+            "constant_top2": 0.0
+          },
+          "Summer": {
+            "attempts": 137,
+            "initial_valid": 137,
+            "valid": 72,
+            "valid_rate": 0.5255474452554745,
+            "rejected": 65,
+            "paired_valid": 72,
+            "pair_hits": 61,
+            "exact_pair": 0.8472222222222222,
+            "return_initial": 0.44525547445255476,
+            "return_all": 0.44525547445255476,
+            "flips": 6,
+            "flip_rate": 0.08333333333333333,
+            "eligible": 72,
+            "top2_hits": 44,
+            "top2": 0.6111111111111112,
+            "top1": 0.4722222222222222,
+            "constant_top2": 0.0
+          },
+          "Winter": {
+            "attempts": 144,
+            "initial_valid": 143,
+            "valid": 105,
+            "valid_rate": 0.7291666666666666,
+            "rejected": 39,
+            "paired_valid": 104,
+            "pair_hits": 93,
+            "exact_pair": 0.8942307692307693,
+            "return_initial": 0.6503496503496503,
+            "return_all": 0.6458333333333334,
+            "flips": 8,
+            "flip_rate": 0.07692307692307693,
+            "eligible": 105,
+            "top2_hits": 89,
+            "top2": 0.8476190476190476,
+            "top1": 0.5904761904761905,
+            "constant_top2": 1.0
+          }
+        },
+        "pair_counts": {
+          "Autumn/Spring": 81,
+          "Autumn/Winter": 166,
+          "Autumn/Summer": 22,
+          "Spring/Winter": 4,
+          "Spring/Summer": 70,
+          "Summer/Winter": 9
+        },
+        "rejection_counts": {
+          "Adjust exposure until detail returns to the face.": 215
+        },
+        "latency_ms": {
+          "p50": 17.271750140935183,
+          "p95": 18.75330416951328
+        },
+        "rejected_latency_ms": {
+          "p50": 0.8454169146716595,
+          "p95": 1.1162626091390846
+        },
+        "valid_latency_ms": {
+          "p50": 17.70606206264347,
+          "p95": 19.05670363921672
+        },
+        "region_counts": {}
+      }
+    },
+    "pixels": {
+      "original": {
+        "clipped": 0,
+        "pixels": 18416623,
+        "cropped": 0,
+        "clip_rate": 0.0
+      },
+      "minus_half": {
+        "clipped": 0,
+        "pixels": 18416623,
+        "cropped": 0,
+        "clip_rate": 0.0
+      },
+      "plus_half": {
+        "clipped": 2845134,
+        "pixels": 18416623,
+        "cropped": 0,
+        "clip_rate": 0.1544872803227823
+      },
+      "minus_one": {
+        "clipped": 0,
+        "pixels": 18416623,
+        "cropped": 0,
+        "clip_rate": 0.0
+      },
+      "plus_one": {
+        "clipped": 5913892,
+        "pixels": 18416623,
+        "cropped": 0,
+        "clip_rate": 0.32111706907395565
+      },
+      "red_gain": {
+        "clipped": 606558,
+        "pixels": 18416623,
+        "cropped": 0,
+        "clip_rate": 0.0329353541091654
+      },
+      "blue_gain": {
+        "clipped": 13264,
+        "pixels": 18416623,
+        "cropped": 0,
+        "clip_rate": 0.0007202189022384832
+      },
+      "left": {
+        "clipped": 0,
+        "pixels": 18416623,
+        "cropped": 161537,
+        "clip_rate": 0.0
+      },
+      "right": {
+        "clipped": 0,
+        "pixels": 18416623,
+        "cropped": 185338,
+        "clip_rate": 0.0
+      },
+      "combined": {
+        "clipped": 3760736,
+        "pixels": 18416623,
+        "cropped": 185338,
+        "clip_rate": 0.20420334390295117
+      }
+    },
+    "constant": {
+      "pair": [
+        "Autumn",
+        "Winter"
+      ],
+      "attempts": 567,
+      "pair_hits": 567,
+      "top2_hits": 291
+    },
+    "matched": {
+      "original": {
+        "features": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 560,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 560,
+          "pair_hits": 560,
+          "exact_pair": 1.0,
+          "return_initial": 1.0,
+          "return_all": 1.0,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "eligible": 560,
+          "top2_hits": 465,
+          "top2": 0.8303571428571429,
+          "top1": 0.5607142857142857,
+          "constant_top2": 0.5142857142857142
+        },
+        "images": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 560,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 560,
+          "pair_hits": 560,
+          "exact_pair": 1.0,
+          "return_initial": 1.0,
+          "return_all": 1.0,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "eligible": 560,
+          "top2_hits": 454,
+          "top2": 0.8107142857142857,
+          "top1": 0.5553571428571429,
+          "constant_top2": 0.5142857142857142
+        }
+      },
+      "minus_half": {
+        "features": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 560,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 560,
+          "pair_hits": 489,
+          "exact_pair": 0.8732142857142857,
+          "return_initial": 0.8732142857142857,
+          "return_all": 0.8732142857142857,
+          "flips": 63,
+          "flip_rate": 0.1125,
+          "eligible": 560,
+          "top2_hits": 453,
+          "top2": 0.8089285714285714,
+          "top1": 0.55,
+          "constant_top2": 0.5142857142857142
+        },
+        "images": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 560,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 560,
+          "pair_hits": 527,
+          "exact_pair": 0.9410714285714286,
+          "return_initial": 0.9410714285714286,
+          "return_all": 0.9410714285714286,
+          "flips": 30,
+          "flip_rate": 0.05357142857142857,
+          "eligible": 560,
+          "top2_hits": 456,
+          "top2": 0.8142857142857143,
+          "top1": 0.5732142857142857,
+          "constant_top2": 0.5142857142857142
+        }
+      },
+      "plus_half": {
+        "features": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 248,
+          "valid_rate": 0.44285714285714284,
+          "rejected": 312,
+          "paired_valid": 248,
+          "pair_hits": 219,
+          "exact_pair": 0.8830645161290323,
+          "return_initial": 0.39107142857142857,
+          "return_all": 0.39107142857142857,
+          "flips": 22,
+          "flip_rate": 0.08870967741935484,
+          "eligible": 248,
+          "top2_hits": 204,
+          "top2": 0.8225806451612904,
+          "top1": 0.4838709677419355,
+          "constant_top2": 0.5604838709677419
+        },
+        "images": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 445,
+          "valid_rate": 0.7946428571428571,
+          "rejected": 115,
+          "paired_valid": 445,
+          "pair_hits": 412,
+          "exact_pair": 0.9258426966292135,
+          "return_initial": 0.7357142857142858,
+          "return_all": 0.7357142857142858,
+          "flips": 25,
+          "flip_rate": 0.056179775280898875,
+          "eligible": 445,
+          "top2_hits": 357,
+          "top2": 0.802247191011236,
+          "top1": 0.5415730337078651,
+          "constant_top2": 0.5595505617977528
+        }
+      },
+      "minus_one": {
+        "features": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 560,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 560,
+          "pair_hits": 417,
+          "exact_pair": 0.7446428571428572,
+          "return_initial": 0.7446428571428572,
+          "return_all": 0.7446428571428572,
+          "flips": 143,
+          "flip_rate": 0.25535714285714284,
+          "eligible": 560,
+          "top2_hits": 441,
+          "top2": 0.7875,
+          "top1": 0.5107142857142857,
+          "constant_top2": 0.5142857142857142
+        },
+        "images": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 556,
+          "valid_rate": 0.9928571428571429,
+          "rejected": 4,
+          "paired_valid": 556,
+          "pair_hits": 499,
+          "exact_pair": 0.8974820143884892,
+          "return_initial": 0.8910714285714286,
+          "return_all": 0.8910714285714286,
+          "flips": 45,
+          "flip_rate": 0.08093525179856115,
+          "eligible": 556,
+          "top2_hits": 452,
+          "top2": 0.8129496402877698,
+          "top1": 0.5611510791366906,
+          "constant_top2": 0.5107913669064749
+        }
+      },
+      "plus_one": {
+        "features": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 54,
+          "valid_rate": 0.09642857142857143,
+          "rejected": 506,
+          "paired_valid": 54,
+          "pair_hits": 41,
+          "exact_pair": 0.7592592592592593,
+          "return_initial": 0.07321428571428572,
+          "return_all": 0.07321428571428572,
+          "flips": 8,
+          "flip_rate": 0.14814814814814814,
+          "eligible": 54,
+          "top2_hits": 47,
+          "top2": 0.8703703703703703,
+          "top1": 0.5,
+          "constant_top2": 0.5370370370370371
+        },
+        "images": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 181,
+          "valid_rate": 0.32321428571428573,
+          "rejected": 379,
+          "paired_valid": 181,
+          "pair_hits": 158,
+          "exact_pair": 0.8729281767955801,
+          "return_initial": 0.28214285714285714,
+          "return_all": 0.28214285714285714,
+          "flips": 16,
+          "flip_rate": 0.08839779005524862,
+          "eligible": 181,
+          "top2_hits": 145,
+          "top2": 0.8011049723756906,
+          "top1": 0.5248618784530387,
+          "constant_top2": 0.5966850828729282
+        }
+      },
+      "red_gain": {
+        "features": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 510,
+          "valid_rate": 0.9107142857142857,
+          "rejected": 50,
+          "paired_valid": 510,
+          "pair_hits": 433,
+          "exact_pair": 0.8490196078431372,
+          "return_initial": 0.7732142857142857,
+          "return_all": 0.7732142857142857,
+          "flips": 90,
+          "flip_rate": 0.17647058823529413,
+          "eligible": 510,
+          "top2_hits": 413,
+          "top2": 0.8098039215686275,
+          "top1": 0.5176470588235295,
+          "constant_top2": 0.5235294117647059
+        },
+        "images": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 551,
+          "valid_rate": 0.9839285714285714,
+          "rejected": 9,
+          "paired_valid": 551,
+          "pair_hits": 516,
+          "exact_pair": 0.9364791288566243,
+          "return_initial": 0.9214285714285714,
+          "return_all": 0.9214285714285714,
+          "flips": 35,
+          "flip_rate": 0.06352087114337568,
+          "eligible": 551,
+          "top2_hits": 446,
+          "top2": 0.809437386569873,
+          "top1": 0.5517241379310345,
+          "constant_top2": 0.5190562613430127
+        }
+      },
+      "blue_gain": {
+        "features": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 560,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 560,
+          "pair_hits": 489,
+          "exact_pair": 0.8732142857142857,
+          "return_initial": 0.8732142857142857,
+          "return_all": 0.8732142857142857,
+          "flips": 110,
+          "flip_rate": 0.19642857142857142,
+          "eligible": 560,
+          "top2_hits": 466,
+          "top2": 0.8321428571428572,
+          "top1": 0.5607142857142857,
+          "constant_top2": 0.5142857142857142
+        },
+        "images": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 560,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 560,
+          "pair_hits": 532,
+          "exact_pair": 0.95,
+          "return_initial": 0.95,
+          "return_all": 0.95,
+          "flips": 36,
+          "flip_rate": 0.06428571428571428,
+          "eligible": 560,
+          "top2_hits": 463,
+          "top2": 0.8267857142857142,
+          "top1": 0.5625,
+          "constant_top2": 0.5142857142857142
+        }
+      },
+      "left": {
+        "features": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 560,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 560,
+          "pair_hits": 560,
+          "exact_pair": 1.0,
+          "return_initial": 1.0,
+          "return_all": 1.0,
+          "flips": 4,
+          "flip_rate": 0.007142857142857143,
+          "eligible": 560,
+          "top2_hits": 465,
+          "top2": 0.8303571428571429,
+          "top1": 0.5571428571428572,
+          "constant_top2": 0.5142857142857142
+        },
+        "images": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 560,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 560,
+          "pair_hits": 503,
+          "exact_pair": 0.8982142857142857,
+          "return_initial": 0.8982142857142857,
+          "return_all": 0.8982142857142857,
+          "flips": 48,
+          "flip_rate": 0.08571428571428572,
+          "eligible": 560,
+          "top2_hits": 454,
+          "top2": 0.8107142857142857,
+          "top1": 0.55,
+          "constant_top2": 0.5142857142857142
+        }
+      },
+      "right": {
+        "features": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 560,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 560,
+          "pair_hits": 560,
+          "exact_pair": 1.0,
+          "return_initial": 1.0,
+          "return_all": 1.0,
+          "flips": 1,
+          "flip_rate": 0.0017857142857142857,
+          "eligible": 560,
+          "top2_hits": 465,
+          "top2": 0.8303571428571429,
+          "top1": 0.5607142857142857,
+          "constant_top2": 0.5142857142857142
+        },
+        "images": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 560,
+          "valid_rate": 1.0,
+          "rejected": 0,
+          "paired_valid": 560,
+          "pair_hits": 500,
+          "exact_pair": 0.8928571428571429,
+          "return_initial": 0.8928571428571429,
+          "return_all": 0.8928571428571429,
+          "flips": 49,
+          "flip_rate": 0.0875,
+          "eligible": 560,
+          "top2_hits": 451,
+          "top2": 0.8053571428571429,
+          "top1": 0.5625,
+          "constant_top2": 0.5142857142857142
+        }
+      },
+      "combined": {
+        "features": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 165,
+          "valid_rate": 0.29464285714285715,
+          "rejected": 395,
+          "paired_valid": 165,
+          "pair_hits": 138,
+          "exact_pair": 0.8363636363636363,
+          "return_initial": 0.24642857142857144,
+          "return_all": 0.24642857142857144,
+          "flips": 37,
+          "flip_rate": 0.22424242424242424,
+          "eligible": 165,
+          "top2_hits": 137,
+          "top2": 0.8303030303030303,
+          "top1": 0.48484848484848486,
+          "constant_top2": 0.5696969696969697
+        },
+        "images": {
+          "attempts": 560,
+          "initial_valid": 560,
+          "valid": 350,
+          "valid_rate": 0.625,
+          "rejected": 210,
+          "paired_valid": 350,
+          "pair_hits": 298,
+          "exact_pair": 0.8514285714285714,
+          "return_initial": 0.5321428571428571,
+          "return_all": 0.5321428571428571,
+          "flips": 37,
+          "flip_rate": 0.10571428571428572,
+          "eligible": 350,
+          "top2_hits": 275,
+          "top2": 0.7857142857142857,
+          "top1": 0.5285714285714286,
+          "constant_top2": 0.6
+        }
+      }
+    }
+  }
+}

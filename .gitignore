@@ -80,3 +80,6 @@ wandb/
 *.raw
 *.webm
 *.params
+*.tflite
+*.task
+*.onnx.data
