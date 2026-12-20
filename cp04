@@ -1,0 +1,16 @@
+#!/bin/sh
+# CP04 runs with the standard library and Tk. Prefer a working CP03 interpreter.
+set -eu
+case "$0" in
+  /*) app="$0" ;;
+  *) app="$PWD/$0" ;;
+esac
+py=python3
+if [ -x "$PWD/.venv/bin/python" ]; then py="$PWD/.venv/bin/python"; fi
+cd "$(dirname "$app")"
+if [ -x "$PWD/.venv/bin/python" ]; then py="$PWD/.venv/bin/python"; fi
+export PYTHONPATH="$PWD/src"
+if [ "${1:-}" = test ]; then
+  exec "$py" -B -S -m unittest discover -s tests -p test_cp04_roller.py -v
+fi
+exec "$py" -B -S -m chromamirror.roller "$@"

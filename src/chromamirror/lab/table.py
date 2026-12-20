@@ -210,6 +210,6 @@ def scripted():
 
 
 def station_app():
-    from .display import launch
+    from .guided import launch
 
     launch(Exhibit(folder=OUT))

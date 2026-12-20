@@ -146,7 +146,7 @@ class Pilot(Screen):
             super().tick()
 
     def manual(self):
-        from .display import Display
+        from .guided import Display
 
         self.clear_trial()
         if self.pipe:
