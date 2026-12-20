@@ -2,6 +2,7 @@
 while comparing. The operator's window is never placed on the mirror by code.
 """
 import math
+from functools import lru_cache
 from time import monotonic
 from .session import LOADING, VOTING, MODEL, label, tint
 from .assets import PALETTES
@@ -76,8 +77,10 @@ def cloth(d, x, y, w, h, color, tag, folds=6):
     d.text(x+47, y+41, tag, 22, DARK, face="bold")
 
 
-def roller(d, ids, warm):
-    # All roller graphics are explicitly confined to the screen simulation.
+@lru_cache(maxsize=48)
+def roller_items(ids, warm):
+    """Cache only immutable drawing instructions for the static CP03 swatches."""
+    d = Scene(BACK)
     x, y, w, h = 278, 180, 644, 238
     if len(ids) > 1:
         x, w = 180, 840
@@ -91,6 +94,11 @@ def roller(d, ids, warm):
         d.box(cx, y+16, 16, h-32, "#323A39", 5)
         for yy in (y+28, y+h-36):
             d.box(cx+4, yy, 8, 8, "#A4AAA5", 4)
+    return tuple(d.items)
+
+
+def roller(d, ids, warm):
+    d.items.extend(roller_items(tuple(ids), warm))
 
 
 def details(d, s):
@@ -223,7 +231,7 @@ def visitor(s):
         d.text(600, 552, ("Did this fabric change when the light warmed up?" if s.warm else
                            "Look in the mirror. Remember this fabric before moving on." if s.booth else
                            "Remember this first fabric. The next one will take its place."), 22, SUB)
-        d.button(410, 606, 380, 75, "Next fabric", "next", MINT, DARK, 23)
+        d.button(410, 586, 380, 75, "Next fabric", "next", MINT, DARK, 23)
     return d
 
 
@@ -311,38 +319,6 @@ def qr_rectangles(x, y, side, k):
                 start = None
 
 
-def between(old, new, action, fraction):
-    """Animate only simulated fabric. Keep the rollers fixed and clip the textile."""
-    p = max(0., min(1., fraction))
-    p = p*p*(3-2*p)
-    view = Scene(new.bg)
-    view.buttons = [b for b in new.buttons if b[4] == "cancel"]
-    def fabric_item(t):
-        return (278 <= t[1] < 922 and 180 <= t[2] < 418 and
-                (t[0] != "box" or t[2]+t[4] <= 418))
-    first = [t for t in old.items if fabric_item(t)]
-    second = [t for t in new.items if fabric_item(t)]
-    view.items = [t for t in new.items if not fabric_item(t) and (t[2] < 450 or t[2]>=710)]
-    if action == "warm":
-        for orig, dest in zip(first, second, strict=True):
-            if dest[0] == "box":
-                view.items.append((*dest[:5], mix(orig[5], dest[5], p), dest[6]))
-            else:
-                view.items.append(dest)
-    else:
-        for group, offset in [(first, -238*p), (second, 238*(1-p))]:
-            for t in group:
-                top = t[2]+offset
-                if t[0] == "box":
-                    h = min(418, top+t[4])-max(180, top)
-                    if h>0:
-                        view.box(t[1], max(180, top), t[3], h, t[5], min(t[6], h/2))
-                elif 197 < top < 401:
-                    view.items.append((t[0], t[1], top, *t[3:]))
-    view.text(600, 519, "Changing the tint…" if action=="warm" else "Moving the fabric…", 29, SUB, face="serif")
-    return view
-
-
 class Surface:
     def __init__(self, app, window, operator):
         import tkinter as tk
@@ -352,6 +328,7 @@ class Surface:
         self.full = False
         self.held = set()
         self.scene = None
+        self.cursor = ""
         window.title("ChromaMirror  /  Host" if operator else "ChromaMirror  /  Mirror" if app.s.booth
                      else "ChromaMirror  /  Screen simulation")
         sw, sh = window.winfo_screenwidth(), window.winfo_screenheight()
@@ -369,6 +346,8 @@ class Surface:
         self.c.focus_set()
 
     def resize(self, e):
+        if (e.width, e.height) == (self.width, self.height):
+            return
         self.width, self.height = e.width, e.height
         if self.scene:
             self.draw(self.scene)
@@ -388,7 +367,8 @@ class Surface:
         ox = self.ox = (self.width-W*f)/2
         oy = self.oy = (self.height-H*f)/2
         self.c.delete("all")
-        self.c.configure(bg=scene.bg, cursor="")
+        self.cursor = ""
+        self.c.configure(bg=scene.bg, cursor=self.cursor)
         for op, x, y, *data in scene.items:
             x, y = ox + x*f, oy + y*f
             if op == "box":
@@ -424,13 +404,17 @@ class Surface:
         return None
 
     def hover(self, e):
-        self.c.configure(cursor="hand2" if self.hit(e) else "")
+        cursor = "hand2" if self.hit(e) else ""
+        if cursor != self.cursor:
+            self.cursor = cursor
+            self.c.configure(cursor=cursor)
 
     def click(self, e):
         self.c.focus_set()
         action = self.hit(e)
         if action:
-            self.app.dispatch(action, self.operator)
+            self.app.dispatch(action, self.operator, pointer=(e.x, e.y))
+            self.hover(e)
 
     def key(self, e):
         k = e.keysym
@@ -475,7 +459,8 @@ class App:
     def __init__(self, root, station):
         import tkinter as tk
         self.root, self.s = root, station
-        self.last_press = -float("inf")
+        self.last_click = None
+        # Keep the CP04 diagnostic attributes. The fast Tk mode has no tween.
         self.busy = False
         self.animation = None
         self.mirror = Surface(self, root, False)
@@ -490,57 +475,37 @@ class App:
             self.operator.focus = None
             self.operator.draw(host(self.s))
 
-    def stop(self):
-        if self.animation is not None:
-            self.root.after_cancel(self.animation)
-        self.animation = None
-        self.busy = False
-
     def tick(self):
         if self.s.expire():
-            self.stop()
+            self.last_click = None
             self.repaint()
         self.timer = self.root.after(250, self.tick)
 
     def close(self):
-        self.stop()
         self.root.after_cancel(self.timer)
         self.s.clear()
         self.root.destroy()
 
-    def dispatch(self, action, operator):
+    def dispatch(self, action, operator, pointer=None):
+        """Commit and draw the final state in one event, without a global timer."""
         if self.s.expire():
-            self.stop()
+            self.last_click = None
             self.repaint()
             return
         if action not in self.s.actions(operator):
             return
+
+        # Only suppress a second click landing on a newly exposed control
+        # under the same pointer. Distinct clicks, keys, windows and Escape
+        # must keep working as soon as their controls appear.
         now = monotonic()
-        if self.busy and action != "cancel":
-            return
-        if action != "cancel" and now - self.last_press < .28:
-            return
-        self.stop()
-        self.last_press = now
-        before = self.mirror.scene
-        if not self.s.act(action, operator):
-            self.repaint()
-            return
-        if self.s.booth or action not in ("next", "warm"):
-            self.repaint()
-            return
-        after = visitor(self.s)
-        self.mirror.focus = None
-        self.busy = True
-        duration = .68 if action=="warm" else .43
-        def step():
-            self.animation = None
-            t = (monotonic()-now)/duration
-            if t < 1:
-                self.mirror.draw(between(before, after, action, t))
-                self.animation = self.root.after(16, step)
-            else:
-                self.busy = False
-                self.last_press = monotonic() - .12
-                self.repaint()
-        step()
+        if pointer is not None and action != "cancel" and self.last_click:
+            prior_time, prior_window, prior_xy, prior_action = self.last_click
+            if (operator == prior_window and action != prior_action
+                    and now - prior_time <= .16 and math.dist(pointer, prior_xy) <= 8):
+                return
+
+        self.last_click = None
+        if self.s.act(action, operator) and pointer is not None and action != "cancel":
+            self.last_click = (now, operator, pointer, action)
+        self.repaint()

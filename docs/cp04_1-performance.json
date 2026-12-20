@@ -1,0 +1,1101 @@
+{
+  "checkpoint": "CP04.1",
+  "dateLocal": "2026-12-20",
+  "htmlSha256": "6be3f7bbcdb5bf237d1e644132b16333f2fb9891cb04328bec50d307db8207fa",
+  "method": {
+    "environment": "Visible Chrome, isolated profiles. Protocol 2. See docs/CP04_1.md.",
+    "hardware": [
+      "model",
+      "memoryBytes",
+      "logicalCPUs",
+      "chip"
+    ],
+    "screen": [
+      "width",
+      "height",
+      "devicePixelRatio",
+      "windowWidth",
+      "windowHeight",
+      "visibility"
+    ],
+    "summary": "Nearest rank. Time in ms except seconds and idleSeconds. n = 0 has no percentiles.",
+    "input": "Trusted click, keydown or input event timestamp to second rAF. No physical input or scanout. Superseded events before first rAF count as coalesced.",
+    "draw": "Capture to observed mutation. Includes slider scheduling. No raster or paint.",
+    "handler": "Event capture to bubble. Per-kind distributions have a JS suffix.",
+    "dispatch": "Event timestamp to capture. svg counts direct replacements in the figure.",
+    "long": "PerformanceObserver long tasks in the page during visits.",
+    "startup": "Loopback process launch to second rAF after navigation in open Chrome. Includes driver overhead.",
+    "inference": "Mean ms per forward pass in each batch of 100 after 50 warm-up batches.",
+    "frames": "rAF gaps within 120 ms of input. Delayed above 1.5x resting median. Missed slots estimated by rounding cycle counts.",
+    "resources": "Per-visit Chromium CPU time (100% per core), summed RSS and page heap in MiB. Layout includes recalc. Initial memory sample included.",
+    "comparison": "Same protocol, one extra disclosure click per revised visit. The revised 100 are included in the sustained run."
+  },
+  "matchedOriginal": {
+    "protocol": 2,
+    "baseline": true,
+    "chrome": "Chrome/159.0.8154.112",
+    "os": "26.5.2",
+    "hardware": [
+      "MacBookPro18,3",
+      "17179869184",
+      "8",
+      "Apple M1 Pro"
+    ],
+    "visits": 100,
+    "clicks": 2250,
+    "keys": 350,
+    "sweeps": 200,
+    "rapid": 100,
+    "lights": 100,
+    "resets": 100,
+    "lost": 0,
+    "skipped": 0,
+    "viewports": {
+      "1280x733": 17,
+      "1280x800": 17,
+      "1366x768": 16,
+      "1440x900": 17,
+      "1920x1080": 17,
+      "1512x982": 16
+    },
+    "startup": {
+      "n": 5,
+      "median": 77.4201,
+      "p95": 228.9723,
+      "p99": 228.9723,
+      "max": 228.9723
+    },
+    "domReady": {
+      "n": 5,
+      "median": 7.7,
+      "p95": 12.5,
+      "p99": 12.5,
+      "max": 12.5
+    },
+    "screen": [
+      1512,
+      982,
+      2,
+      1280,
+      733,
+      "visible"
+    ],
+    "cadence": {
+      "n": 99,
+      "median": 8.3,
+      "p95": 9.2,
+      "p99": 9.6,
+      "max": 9.6
+    },
+    "inference": {
+      "n": 500,
+      "median": 0.002,
+      "p95": 0.003,
+      "p99": 0.006,
+      "max": 0.007
+    },
+    "seconds": 168.00592175,
+    "timings": {
+      "click": {
+        "n": 2043,
+        "median": 12.3,
+        "p95": 16.3,
+        "p99": 16.8,
+        "max": 18.8
+      },
+      "key": {
+        "n": 253,
+        "median": 11.4,
+        "p95": 16.2,
+        "p99": 17,
+        "max": 17.5
+      },
+      "slider": {
+        "n": 4780,
+        "median": 8.4,
+        "p95": 9.4,
+        "p99": 9.5,
+        "max": 16.7
+      },
+      "handler": {
+        "n": 7506,
+        "median": 0.1,
+        "p95": 1.6,
+        "p99": 2.1,
+        "max": 7.7
+      },
+      "frame": {
+        "n": 20053,
+        "median": 8.3,
+        "p95": 9.2,
+        "p99": 9.3,
+        "max": 11.4
+      },
+      "draw": {
+        "n": 7380,
+        "median": 0.7,
+        "p95": 1.8,
+        "p99": 2.3,
+        "max": 7.7
+      },
+      "long": {
+        "n": 0
+      },
+      "dispatch": {
+        "n": 7506,
+        "median": 0,
+        "p95": 0.3,
+        "p99": 0.6,
+        "max": 3.5
+      },
+      "hidden": 0,
+      "changes": 7380,
+      "svg": 7380,
+      "clickJS": {
+        "n": 2250,
+        "median": 0.7,
+        "p95": 1.9,
+        "p99": 2.5,
+        "max": 3.7
+      },
+      "keyJS": {
+        "n": 350,
+        "median": 0.6,
+        "p95": 2,
+        "p99": 2.7,
+        "max": 7.7
+      },
+      "sliderJS": {
+        "n": 4906,
+        "median": 0,
+        "p95": 0.1,
+        "p99": 0.2,
+        "max": 2.2
+      },
+      "coalesced": 430
+    },
+    "frames": {
+      "fps": 120.02817995667662,
+      "delayed": 0,
+      "missedSlots": 0
+    },
+    "resources": {
+      "cpuPct": {
+        "n": 100,
+        "median": 35.7838,
+        "p95": 39.1585,
+        "p99": 40.5879,
+        "max": 41.0013
+      },
+      "rssMiB": {
+        "n": 101,
+        "median": 848.7188,
+        "p95": 1088.5781,
+        "p99": 1093.9219,
+        "max": 1095.5938
+      },
+      "heapMiB": {
+        "n": 101,
+        "median": 4.9614,
+        "p95": 9.4439,
+        "p99": 9.7358,
+        "max": 9.777
+      },
+      "nodes": {
+        "n": 101,
+        "median": 12689,
+        "p95": 23185,
+        "p99": 25668,
+        "max": 27432
+      },
+      "layoutMsPerSec": {
+        "n": 100,
+        "median": 32.0898,
+        "p95": 35.323,
+        "p99": 36.3711,
+        "max": 37.0398
+      },
+      "scriptMsPerSec": {
+        "n": 100,
+        "median": 34.5319,
+        "p95": 38.8797,
+        "p99": 39.7764,
+        "max": 40.7462
+      },
+      "heapEndMinusStart": 6.9047393798828125,
+      "rssEndMinusStart": -179.90625,
+      "samples": 101
+    },
+    "errors": [],
+    "externalRequests": 0
+  },
+  "matchedRevised": {
+    "protocol": 2,
+    "baseline": false,
+    "chrome": "Chrome/159.0.8154.112",
+    "os": "26.5.2",
+    "hardware": [
+      "MacBookPro18,3",
+      "17179869184",
+      "8",
+      "Apple M1 Pro"
+    ],
+    "visits": 100,
+    "clicks": 2350,
+    "keys": 350,
+    "sweeps": 200,
+    "rapid": 100,
+    "lights": 100,
+    "resets": 100,
+    "lost": 0,
+    "skipped": 0,
+    "viewports": {
+      "1280x733": 17,
+      "1280x800": 17,
+      "1366x768": 16,
+      "1440x900": 17,
+      "1920x1080": 17,
+      "1512x982": 16
+    },
+    "startup": {
+      "n": 5,
+      "median": 119.9649,
+      "p95": 362.2983,
+      "p99": 362.2983,
+      "max": 362.2983
+    },
+    "domReady": {
+      "n": 5,
+      "median": 10.1,
+      "p95": 18.7,
+      "p99": 18.7,
+      "max": 18.7
+    },
+    "screen": [
+      1512,
+      982,
+      2,
+      1280,
+      733,
+      "visible"
+    ],
+    "cadence": {
+      "n": 99,
+      "median": 8.3,
+      "p95": 9.3,
+      "p99": 9.4,
+      "max": 9.4
+    },
+    "inference": {
+      "n": 500,
+      "median": 0.002,
+      "p95": 0.004,
+      "p99": 0.006,
+      "max": 0.009
+    },
+    "seconds": 173.069158292,
+    "timings": {
+      "click": {
+        "n": 2094,
+        "median": 12.2,
+        "p95": 16.3,
+        "p99": 17.4,
+        "max": 48.1
+      },
+      "key": {
+        "n": 240,
+        "median": 11.9,
+        "p95": 16.1,
+        "p99": 17.6,
+        "max": 266.2
+      },
+      "slider": {
+        "n": 4755,
+        "median": 8.5,
+        "p95": 9.5,
+        "p99": 10,
+        "max": 14.2
+      },
+      "handler": {
+        "n": 7592,
+        "median": 0.1,
+        "p95": 0.6,
+        "p99": 1,
+        "max": 3
+      },
+      "frame": {
+        "n": 20343,
+        "median": 8.3,
+        "p95": 9.2,
+        "p99": 9.4,
+        "max": 317
+      },
+      "draw": {
+        "n": 7455,
+        "median": 0.3,
+        "p95": 0.7,
+        "p99": 1.2,
+        "max": 3.6
+      },
+      "long": {
+        "n": 0
+      },
+      "dispatch": {
+        "n": 7592,
+        "median": 0,
+        "p95": 0.3,
+        "p99": 0.9,
+        "max": 2.8
+      },
+      "hidden": 2,
+      "changes": 7455,
+      "svg": 0,
+      "clickJS": {
+        "n": 2350,
+        "median": 0.3,
+        "p95": 0.7,
+        "p99": 1.3,
+        "max": 2.6
+      },
+      "keyJS": {
+        "n": 350,
+        "median": 0.3,
+        "p95": 1,
+        "p99": 1.3,
+        "max": 3
+      },
+      "sliderJS": {
+        "n": 4892,
+        "median": 0,
+        "p95": 0.1,
+        "p99": 0.2,
+        "max": 1
+      },
+      "coalesced": 503
+    },
+    "frames": {
+      "fps": 119.56392053051749,
+      "delayed": 5,
+      "missedSlots": 77
+    },
+    "resources": {
+      "cpuPct": {
+        "n": 100,
+        "median": 51.2444,
+        "p95": 55.6284,
+        "p99": 56.2365,
+        "max": 56.397
+      },
+      "rssMiB": {
+        "n": 101,
+        "median": 778.6875,
+        "p95": 961.6406,
+        "p99": 962.6563,
+        "max": 962.8594
+      },
+      "heapMiB": {
+        "n": 101,
+        "median": 3.4729,
+        "p95": 4.3829,
+        "p99": 4.704,
+        "max": 4.7409
+      },
+      "nodes": {
+        "n": 101,
+        "median": 3036,
+        "p95": 3628,
+        "p99": 4872,
+        "max": 5183
+      },
+      "layoutMsPerSec": {
+        "n": 100,
+        "median": 41.9169,
+        "p95": 53.7271,
+        "p99": 57.5791,
+        "max": 58.799
+      },
+      "scriptMsPerSec": {
+        "n": 100,
+        "median": 11.7977,
+        "p95": 13.6191,
+        "p99": 14.4747,
+        "max": 14.6264
+      },
+      "heapEndMinusStart": 2.0884170532226562,
+      "rssEndMinusStart": -157.84375,
+      "samples": 101
+    },
+    "errors": [],
+    "externalRequests": 0
+  },
+  "sustained": {
+    "protocol": 2,
+    "baseline": false,
+    "chrome": "Chrome/159.0.8154.112",
+    "os": "26.5.2",
+    "hardware": [
+      "MacBookPro18,3",
+      "17179869184",
+      "8",
+      "Apple M1 Pro"
+    ],
+    "visits": 352,
+    "clicks": 8272,
+    "keys": 1232,
+    "sweeps": 704,
+    "rapid": 352,
+    "lights": 352,
+    "resets": 352,
+    "lost": 0,
+    "skipped": 0,
+    "viewports": {
+      "1280x733": 68,
+      "1280x800": 68,
+      "1366x768": 64,
+      "1440x900": 53,
+      "1920x1080": 51,
+      "1512x982": 48
+    },
+    "startup": {
+      "n": 5,
+      "median": 119.9649,
+      "p95": 362.2983,
+      "p99": 362.2983,
+      "max": 362.2983
+    },
+    "domReady": {
+      "n": 5,
+      "median": 10.1,
+      "p95": 18.7,
+      "p99": 18.7,
+      "max": 18.7
+    },
+    "screen": [
+      1512,
+      982,
+      2,
+      1280,
+      733,
+      "visible"
+    ],
+    "cadence": {
+      "n": 99,
+      "median": 8.3,
+      "p95": 9.3,
+      "p99": 9.4,
+      "max": 9.4
+    },
+    "inference": {
+      "n": 500,
+      "median": 0.002,
+      "p95": 0.004,
+      "p99": 0.006,
+      "max": 0.009
+    },
+    "seconds": 601.258474042,
+    "timings": {
+      "click": {
+        "n": 7371,
+        "median": 12.2,
+        "p95": 16.4,
+        "p99": 17.4,
+        "max": 48.1
+      },
+      "key": {
+        "n": 818,
+        "median": 11.8,
+        "p95": 16.3,
+        "p99": 17.7,
+        "max": 266.2
+      },
+      "slider": {
+        "n": 16599,
+        "median": 8.5,
+        "p95": 9.5,
+        "p99": 10,
+        "max": 26.5
+      },
+      "handler": {
+        "n": 26596,
+        "median": 0.1,
+        "p95": 0.5,
+        "p99": 1,
+        "max": 3.3
+      },
+      "frame": {
+        "n": 71303,
+        "median": 8.3,
+        "p95": 9.3,
+        "p99": 9.4,
+        "max": 475
+      },
+      "draw": {
+        "n": 26103,
+        "median": 0.3,
+        "p95": 0.7,
+        "p99": 1.2,
+        "max": 7.5
+      },
+      "long": {
+        "n": 0
+      },
+      "dispatch": {
+        "n": 26596,
+        "median": 0,
+        "p95": 0.3,
+        "p99": 0.9,
+        "max": 9.7
+      },
+      "hidden": 2,
+      "changes": 26103,
+      "svg": 0,
+      "clickJS": {
+        "n": 8272,
+        "median": 0.3,
+        "p95": 0.7,
+        "p99": 1.2,
+        "max": 3.3
+      },
+      "keyJS": {
+        "n": 1236,
+        "median": 0.3,
+        "p95": 0.9,
+        "p99": 1.2,
+        "max": 3
+      },
+      "sliderJS": {
+        "n": 17088,
+        "median": 0,
+        "p95": 0.1,
+        "p99": 0.2,
+        "max": 2.3
+      },
+      "coalesced": 1808
+    },
+    "frames": {
+      "fps": 119.75837706513629,
+      "delayed": 17,
+      "missedSlots": 148
+    },
+    "resources": {
+      "cpuPct": {
+        "n": 352,
+        "median": 50.5337,
+        "p95": 55.7238,
+        "p99": 56.5506,
+        "max": 66.6176
+      },
+      "rssMiB": {
+        "n": 353,
+        "median": 725.6563,
+        "p95": 796.2188,
+        "p99": 961.9531,
+        "max": 962.8594
+      },
+      "heapMiB": {
+        "n": 353,
+        "median": 3.9954,
+        "p95": 4.6829,
+        "p99": 4.9348,
+        "max": 5.1171
+      },
+      "nodes": {
+        "n": 353,
+        "median": 965,
+        "p95": 3271,
+        "p99": 4275,
+        "max": 5183
+      },
+      "layoutMsPerSec": {
+        "n": 352,
+        "median": 41.138,
+        "p95": 47.2485,
+        "p99": 56.0474,
+        "max": 58.799
+      },
+      "scriptMsPerSec": {
+        "n": 352,
+        "median": 11.8955,
+        "p95": 13.9365,
+        "p99": 14.7844,
+        "max": 15.7719
+      },
+      "heapEndMinusStart": 2.542766571044922,
+      "rssEndMinusStart": -150.515625,
+      "samples": 353
+    },
+    "errors": [],
+    "externalRequests": 0
+  },
+  "repeat": {
+    "protocol": 2,
+    "baseline": false,
+    "chrome": "Chrome/159.0.8154.112",
+    "os": "26.5.2",
+    "hardware": [
+      "MacBookPro18,3",
+      "17179869184",
+      "8",
+      "Apple M1 Pro"
+    ],
+    "visits": 30,
+    "clicks": 705,
+    "keys": 105,
+    "sweeps": 60,
+    "rapid": 30,
+    "lights": 30,
+    "resets": 30,
+    "lost": 0,
+    "skipped": 0,
+    "viewports": {
+      "1280x733": 5,
+      "1280x800": 5,
+      "1366x768": 5,
+      "1440x900": 5,
+      "1920x1080": 5,
+      "1512x982": 5
+    },
+    "firstOpenWithChromeMs": 1022.05,
+    "startup": {
+      "n": 5,
+      "median": 93.1861,
+      "p95": 247.908,
+      "p99": 247.908,
+      "max": 247.908
+    },
+    "domReady": {
+      "n": 5,
+      "median": 8.3,
+      "p95": 12.3,
+      "p99": 12.3,
+      "max": 12.3
+    },
+    "screen": [
+      1512,
+      982,
+      2,
+      1280,
+      733,
+      "visible"
+    ],
+    "cadence": {
+      "n": 99,
+      "median": 8.3,
+      "p95": 9.1,
+      "p99": 9.4,
+      "max": 9.4
+    },
+    "inference": {
+      "n": 500,
+      "median": 0.002,
+      "p95": 0.003,
+      "p99": 0.006,
+      "max": 0.008
+    },
+    "seconds": 51.317176374999995,
+    "timings": {
+      "click": {
+        "n": 632,
+        "median": 12.1,
+        "p95": 16.2,
+        "p99": 17.1,
+        "max": 18.9
+      },
+      "key": {
+        "n": 72,
+        "median": 12.1,
+        "p95": 17.3,
+        "p99": 18.2,
+        "max": 18.2
+      },
+      "slider": {
+        "n": 1343,
+        "median": 8.5,
+        "p95": 9.5,
+        "p99": 10,
+        "max": 12.2
+      },
+      "handler": {
+        "n": 2198,
+        "median": 0.1,
+        "p95": 0.6,
+        "p99": 0.9,
+        "max": 1.7
+      },
+      "frame": {
+        "n": 6043,
+        "median": 8.3,
+        "p95": 9.2,
+        "p99": 9.3,
+        "max": 17.6
+      },
+      "draw": {
+        "n": 2153,
+        "median": 0.3,
+        "p95": 0.7,
+        "p99": 1.2,
+        "max": 1.7
+      },
+      "long": {
+        "n": 0
+      },
+      "dispatch": {
+        "n": 2198,
+        "median": 0,
+        "p95": 0.3,
+        "p99": 0.9,
+        "max": 1.8
+      },
+      "hidden": 0,
+      "changes": 2153,
+      "svg": 0,
+      "clickJS": {
+        "n": 705,
+        "median": 0.3,
+        "p95": 0.7,
+        "p99": 1.2,
+        "max": 1.7
+      },
+      "keyJS": {
+        "n": 105,
+        "median": 0.3,
+        "p95": 0.8,
+        "p99": 1.1,
+        "max": 1.1
+      },
+      "sliderJS": {
+        "n": 1388,
+        "median": 0,
+        "p95": 0.1,
+        "p99": 0.2,
+        "max": 0.8
+      },
+      "coalesced": 151
+    },
+    "frames": {
+      "fps": 119.98054262257651,
+      "delayed": 2,
+      "missedSlots": 2
+    },
+    "resources": {
+      "cpuPct": {
+        "n": 30,
+        "median": 49.4535,
+        "p95": 55.8517,
+        "p99": 56.7734,
+        "max": 56.7734
+      },
+      "rssMiB": {
+        "n": 31,
+        "median": 903.8281,
+        "p95": 983.4844,
+        "p99": 998.7188,
+        "max": 998.7188
+      },
+      "heapMiB": {
+        "n": 31,
+        "median": 3.0689,
+        "p95": 3.4036,
+        "p99": 3.4798,
+        "max": 3.4798
+      },
+      "nodes": {
+        "n": 31,
+        "median": 3099,
+        "p95": 4590,
+        "p99": 4901,
+        "max": 4901
+      },
+      "layoutMsPerSec": {
+        "n": 30,
+        "median": 37.3795,
+        "p95": 47.6414,
+        "p99": 48.2758,
+        "max": 48.2758
+      },
+      "scriptMsPerSec": {
+        "n": 30,
+        "median": 11.3329,
+        "p95": 13.2081,
+        "p99": 14.2464,
+        "max": 14.2464
+      },
+      "heapEndMinusStart": 0.7471466064453125,
+      "rssEndMinusStart": -154.90625,
+      "samples": 31
+    },
+    "errors": [],
+    "externalRequests": 0
+  },
+  "activeIntervalCountsByUpperCycleLimit": {
+    "1.5": 71286,
+    "2.5": 10,
+    "4.5": 3,
+    "above4.5": 4
+  },
+  "offline": {
+    "version": "Chrome/159.0.8154.112",
+    "issues": [],
+    "shots": [
+      "challenge",
+      "dim",
+      "corrected",
+      "clipping",
+      "cloth",
+      "preference",
+      "predict",
+      "warm",
+      "palette",
+      "pass",
+      "balance",
+      "solved",
+      "all",
+      "usable",
+      "setup"
+    ],
+    "display": [
+      1512,
+      982,
+      1280,
+      732,
+      2,
+      "visible",
+      true
+    ],
+    "controls": [
+      "again",
+      "apply",
+      "bet/no",
+      "bet/reset",
+      "bet/skip",
+      "bet/yes",
+      "compare",
+      "condition/blue",
+      "condition/bright",
+      "condition/dark",
+      "condition/left",
+      "condition/red",
+      "condition/right",
+      "details",
+      "exposure",
+      "fix",
+      "gain/0",
+      "gain/1",
+      "gain/2",
+      "goto/balance",
+      "goto/model",
+      "guess/down",
+      "guess/same",
+      "guess/skip",
+      "guess/up",
+      "hint",
+      "lamp",
+      "newtag",
+      "next",
+      "preset/clip",
+      "preset/dim",
+      "preset/normal",
+      "presetStock/all",
+      "presetStock/four",
+      "reset",
+      "retry",
+      "stock/A1",
+      "stock/A2",
+      "stock/P1",
+      "stock/P2",
+      "stock/S1",
+      "stock/S2",
+      "stock/W1",
+      "stock/W2",
+      "subset",
+      "tab/balance",
+      "tab/mirror",
+      "tab/model",
+      "tab/report",
+      "tab/setup",
+      "vote/A1",
+      "vote/A2",
+      "vote/P1",
+      "vote/P2",
+      "vote/S1",
+      "vote/S2",
+      "vote/W1",
+      "vote/W2",
+      "vote/skip",
+      "vote/tie",
+      "warmth"
+    ],
+    "errors": [],
+    "externalRequests": 0,
+    "idleSeconds": 120.00366162499999
+  },
+  "nativeFullscreen": {
+    "before": {
+      "enabled": true,
+      "fullscreen": false,
+      "focused": true,
+      "visibility": "visible",
+      "view": [
+        1280,
+        732
+      ],
+      "native": "normal"
+    },
+    "after": {
+      "enabled": true,
+      "fullscreen": true,
+      "focused": true,
+      "visibility": "visible",
+      "view": [
+        1512,
+        893
+      ],
+      "native": "fullscreen"
+    },
+    "correct": true
+  },
+  "qr": {
+    "decoder": "OpenCV 4.13.0",
+    "exact": 8
+  },
+  "tkSynthetic": {
+    "before": {
+      "scope": "Synthetic input and 16 ms callback steps, no native window. Counts include initiating and final paint. No real latency or FPS.",
+      "selection_after_slide_40ms": {
+        "pick:A1": false,
+        "pick:P1": false,
+        "1": false,
+        "2": false
+      },
+      "selection_after_return_40ms": {
+        "pick:A1": false,
+        "pick:P1": false,
+        "1": false,
+        "2": false
+      },
+      "escape_after_slide_request": {
+        "animated": true,
+        "cleared": true
+      },
+      "escape_after_tint_request": {
+        "animated": true,
+        "cleared": true
+      },
+      "same_point_double_click_100ms_no_skips": {
+        "start": true,
+        "next": true,
+        "pick:P1": true,
+        "warm": true
+      },
+      "first_key_accepted_by_post_slide_delay_ms": {
+        "0": false,
+        "40": false,
+        "100": false,
+        "159": false,
+        "161": true,
+        "280": true
+      },
+      "next_after_tint_40ms": false,
+      "next_after_start_100ms": false,
+      "slide": {
+        "synthetic_ms": 432,
+        "animation_callbacks": 27,
+        "created_items": 14259,
+        "canvas_calls": 14343,
+        "breakdown": {
+          "configure": 28,
+          "create_polygon": 431,
+          "create_rectangle": 13602,
+          "create_text": 226,
+          "delete_all": 28,
+          "delete_subset": 28
+        },
+        "image_calls": {}
+      },
+      "tint": {
+        "synthetic_ms": 688,
+        "animation_callbacks": 43,
+        "created_items": 13555,
+        "canvas_calls": 13687,
+        "breakdown": {
+          "configure": 44,
+          "create_polygon": 661,
+          "create_rectangle": 12540,
+          "create_text": 354,
+          "delete_all": 44,
+          "delete_subset": 44
+        },
+        "image_calls": {}
+      }
+    },
+    "after": {
+      "scope": "Synthetic input and 16 ms callback steps, no native window. Counts include initiating and final paint. No real latency or FPS.",
+      "selection_after_slide_40ms": {
+        "pick:A1": true,
+        "pick:P1": true,
+        "1": true,
+        "2": true
+      },
+      "selection_after_return_40ms": {
+        "pick:A1": true,
+        "pick:P1": true,
+        "1": true,
+        "2": true
+      },
+      "escape_after_slide_request": {
+        "animated": false,
+        "cleared": true
+      },
+      "escape_after_tint_request": {
+        "animated": false,
+        "cleared": true
+      },
+      "same_point_double_click_100ms_no_skips": {
+        "start": true,
+        "next": true,
+        "pick:P1": true,
+        "warm": true
+      },
+      "first_key_accepted_by_post_slide_delay_ms": {
+        "0": true,
+        "40": true,
+        "100": true,
+        "159": true,
+        "161": true,
+        "280": true
+      },
+      "next_after_tint_40ms": true,
+      "next_after_start_100ms": true,
+      "slide": {
+        "synthetic_ms": 0,
+        "animation_callbacks": 0,
+        "created_items": 319,
+        "canvas_calls": 323,
+        "breakdown": {
+          "configure": 2,
+          "create_polygon": 21,
+          "create_rectangle": 285,
+          "create_text": 13,
+          "delete_all": 1,
+          "delete_subset": 1
+        },
+        "image_calls": {}
+      },
+      "tint": {
+        "synthetic_ms": 0,
+        "animation_callbacks": 0,
+        "created_items": 311,
+        "canvas_calls": 315,
+        "breakdown": {
+          "configure": 2,
+          "create_polygon": 16,
+          "create_rectangle": 285,
+          "create_text": 10,
+          "delete_all": 1,
+          "delete_subset": 1
+        },
+        "image_calls": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="434" viewBox="0 0 1040 434" role="img" aria-labelledby="title desc">
+<title id="title">How quickly does the screen respond?</title><desc id="desc">352 visits in Chrome   /   Event to second animation frame in ms   /   Shorter is faster</desc>
+<rect width="100%" height="100%" fill="#faf9f5"/>
+<g font-family="Arial, sans-serif">
+<text x="36" y="45" font-size="29" fill="#193434" text-anchor="start" font-weight="700">How quickly does the screen respond?</text>
+<text x="36" y="79" font-size="18" fill="#476262" text-anchor="start" font-weight="400">352 visits in Chrome   /   Event to second animation frame in ms   /   Shorter is faster</text>
+<text x="488" y="128" font-size="17" fill="#476262" text-anchor="end" font-weight="400">Samples</text>
+<text x="610" y="128" font-size="17" fill="#476262" text-anchor="end" font-weight="400">Median</text>
+<text x="730" y="128" font-size="17" fill="#476262" text-anchor="end" font-weight="400">p95</text>
+<text x="850" y="128" font-size="17" fill="#476262" text-anchor="end" font-weight="400">p99</text>
+<text x="997" y="128" font-size="17" fill="#476262" text-anchor="end" font-weight="400">Max</text>
+<text x="39" y="128" font-size="17" fill="#476262" text-anchor="start" font-weight="400">Response at p95</text>
+<rect x="36" y="141" width="968.00" height="1" rx="0.5" fill="#e2e9e5"/>
+<text x="39" y="179" font-size="20" fill="#193434" text-anchor="start" font-weight="700">Button</text>
+<rect x="158" y="163" width="215.00" height="19" rx="4" fill="#006958"/>
+<text x="488" y="179" font-size="20" fill="#476262" text-anchor="end" font-weight="400">7,371</text>
+<text x="610" y="179" font-size="21" fill="#193434" text-anchor="end" font-weight="400">12.2</text>
+<text x="730" y="179" font-size="21" fill="#006958" text-anchor="end" font-weight="700">16.4</text>
+<text x="850" y="179" font-size="21" fill="#193434" text-anchor="end" font-weight="400">17.4</text>
+<text x="997" y="179" font-size="21" fill="#193434" text-anchor="end" font-weight="400">48.1</text>
+<rect x="36" y="205" width="968.00" height="1" rx="0.5" fill="#e2e9e5"/>
+<text x="39" y="243" font-size="20" fill="#193434" text-anchor="start" font-weight="700">Keyboard</text>
+<rect x="158" y="227" width="213.69" height="19" rx="4" fill="#006958"/>
+<text x="488" y="243" font-size="20" fill="#476262" text-anchor="end" font-weight="400">818</text>
+<text x="610" y="243" font-size="21" fill="#193434" text-anchor="end" font-weight="400">11.8</text>
+<text x="730" y="243" font-size="21" fill="#006958" text-anchor="end" font-weight="700">16.3</text>
+<text x="850" y="243" font-size="21" fill="#193434" text-anchor="end" font-weight="400">17.7</text>
+<text x="997" y="243" font-size="21" fill="#193434" text-anchor="end" font-weight="400">266.2</text>
+<rect x="36" y="269" width="968.00" height="1" rx="0.5" fill="#e2e9e5"/>
+<text x="39" y="307" font-size="20" fill="#193434" text-anchor="start" font-weight="700">Slider</text>
+<rect x="158" y="291" width="124.54" height="19" rx="4" fill="#006958"/>
+<text x="488" y="307" font-size="20" fill="#476262" text-anchor="end" font-weight="400">16,599</text>
+<text x="610" y="307" font-size="21" fill="#193434" text-anchor="end" font-weight="400">8.5</text>
+<text x="730" y="307" font-size="21" fill="#006958" text-anchor="end" font-weight="700">9.5</text>
+<text x="850" y="307" font-size="21" fill="#193434" text-anchor="end" font-weight="400">10.0</text>
+<text x="997" y="307" font-size="21" fill="#193434" text-anchor="end" font-weight="400">26.5</text>
+<rect x="36" y="337" width="968.00" height="1" rx="0.5" fill="#e2e9e5"/>
+<text x="38" y="375" font-size="19" fill="#006958" text-anchor="start" font-weight="700">Targets     Button p95 &lt; 50 ms and p99 &lt; 100 ms     /     Slider p95 &lt; 33 ms</text>
+<text x="38" y="406" font-size="17" fill="#476262" text-anchor="start" font-weight="400">Superseded events share a frame. This proxy excludes hardware and display scanout.</text>
+</g></svg>

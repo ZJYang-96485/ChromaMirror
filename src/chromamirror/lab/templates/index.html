@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChromaMirror · Color Lab</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf9f5">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<style>/* STYLE */</style>
+</head>
+<body>
+<noscript>Enable JavaScript to run the four offline experiments.</noscript>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+  <symbol id="dim" viewBox="0 0 24 24"><path d="M20.9 13.4A9 9 0 0 1 10.6 3.1a9 9 0 1 0 10.3 10.3Z"/></symbol>
+  <symbol id="over" viewBox="0 0 24 24"><use href="#sun"/><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="m7 2 1 2m8 16 1 2M2 17l2-1m16-8 2-1M2 7l2 1m16 8 2 1M7 22l1-2m8-16 1-2"/></symbol>
+  <symbol id="sliders" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></symbol>
+  <symbol id="stack" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5Zm0 4 10 5 10-5M2 16l10 5 10-5"/></symbol>
+</svg>
+<header>
+  <div class="brand"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>ChromaMirror</div>
+  <nav aria-label="Experiments">
+    <button data-op="tab/model">AI Challenge</button>
+    <button data-op="tab/mirror">Fabric Lab</button>
+    <button data-op="tab/balance">White Balance</button>
+    <button data-op="tab/report">Model Tests</button>
+  </nav>
+  <div class="tools">
+    <button data-op="tab/setup" title="Fabric setup" aria-label="Fabric setup"><svg><use href="#stack"/></svg></button>
+    <button data-op="reset"><svg><use href="#reset"/></svg>Reset visit</button>
+  </div>
+</header>
+<main id="figure">
+  <section id="model" aria-labelledby="ai-title">
+    <h1 id="ai-title">Can you fool the AI?</h1>
+    <p class="lead" id="cue" aria-live="polite"></p>
+    <div class="duo">
+      <div class="sample">
+        <div class="cloth" id="known"></div>
+        <div class="caption"><div><small>Original fabric</small><strong id="actual"></strong></div>
+          <button class="quiet" data-op="newtag">Next swatch <svg><use href="#arrow"/></svg></button></div>
+      </div>
+      <span class="bridge"><svg><use href="#arrow"/></svg></span>
+      <div class="sample">
+        <div class="cloth" id="seen"></div>
+        <div class="caption"><div><small id="guess-label">AI prediction</small><strong id="prediction"></strong></div>
+          <div class="score" title="The network’s strongest softmax output. High scores can be wrong."><strong id="confidence"></strong>Model score</div></div>
+      </div>
+    </div>
+    <div class="row lights">
+      <div class="segments" aria-label="Simulated light" role="group">
+        <button data-op="preset/dim"><svg><use href="#dim"/></svg>Dim</button>
+        <button data-op="preset/normal"><svg><use href="#sun"/></svg>Neutral</button>
+        <button data-op="preset/clip"><svg><use href="#over"/></svg>Overexpose</button>
+      </div>
+      <button data-op="fix" class="outlined"><i class="gray"></i><span id="fix-label">Use gray card</span></button>
+    </div>
+    <div id="engineering" hidden>
+      <div class="readings" id="sensor"></div>
+      <div class="adjust" id="light-sliders"></div>
+      <p id="explain"></p>
+    </div>
+    <div class="foot">
+      <button class="quiet" data-op="details" aria-controls="engineering" aria-expanded="false"><svg><use href="#sliders"/></svg><span id="details-label">RGB &amp; sliders</span></button>
+      <button data-op="compare" class="link"><span id="compare-label">Compare the pair</span><svg><use href="#arrow"/></svg></button>
+    </div>
+  </section>
+  <section id="mirror" hidden aria-labelledby="fabric-title">
+    <h1 id="fabric-title"></h1>
+    <p class="lead" id="fabric-cue" aria-live="polite"></p>
+    <div id="round">
+      <div class="cloth wide" id="strip"><span class="tag" id="in-view"></span><span id="lamp-label"></span></div>
+      <div id="pair-key"></div>
+      <div class="row" id="choices"></div>
+    </div>
+    <div id="result" hidden>
+      <div class="keepsake">
+        <div class="summary">
+          <div class="answers"><div><small>Neutral light</small><strong id="choice-a"></strong></div><div><small>Warm light</small><strong id="choice-b"></strong></div></div>
+          <div id="personal"><h2 id="palette-name"></h2><div id="palette"></div></div>
+          <p id="no-choice">No single swatch selected. A tie or a pass is fine.</p>
+        </div>
+        <div id="save"><canvas width="225" height="225" id="qr" aria-label="Static text palette QR code"></canvas><small>Scan for palette text</small></div>
+      </div>
+      <div class="row"><button data-op="again" class="outlined">Try another pair</button><button data-op="goto/balance" class="primary">Fix the white balance <svg><use href="#arrow"/></svg></button></div>
+    </div>
+  </section>
+  <section id="balance" hidden aria-labelledby="balance-title">
+    <h1 id="balance-title">Can you make this gray?</h1>
+    <p class="lead">Match all three channels to 160 ± 2. Keep lamp warmth at 75% or higher.</p>
+    <div class="calibration">
+      <div class="patches" id="patches"></div>
+      <div class="adjust" id="calibrate"></div>
+    </div>
+    <p id="feedback" aria-live="polite"></p>
+    <div class="row"><button data-op="retry" class="outlined">Restart</button><button data-op="hint" class="primary">Show a hint</button><button data-op="goto/model" class="primary" hidden>Try the AI challenge</button></div>
+  </section>
+  <section id="report" hidden aria-labelledby="report-title">
+    <h1 id="report-title">Will the model repeat its picks?</h1>
+    <p class="lead">MobileNet suggested two seasons per image. We changed the input and ran it again.</p>
+    <div class="segments" id="conditions" aria-label="Recorded CP03 tests" role="group"></div>
+    <div id="forecast">
+      <h2>Will at least 90% keep the same pair?</h2>
+      <p>Start with 565 usable portraits. A rejected repeat counts as a miss.</p>
+      <div class="row"><button class="outlined" data-op="bet/yes">1　Yes</button><button class="outlined" data-op="bet/no">2　No</button><button class="link" data-op="bet/skip">Show me the data <svg><use href="#arrow"/></svg></button></div>
+    </div>
+    <div id="outcomes" hidden>
+      <div id="fraction" aria-live="polite"></div>
+      <div id="bars" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div id="legend"></div>
+      <p id="interpret"></p>
+      <div class="row"><button data-op="subset" class="primary"></button><button class="outlined" data-op="bet/reset">Predict again</button></div>
+    </div>
+    <small class="source">Recorded CP03 results · MobileNetV3-Small · A repeatable prediction can still be wrong.</small>
+  </section>
+  <section id="setup" hidden aria-labelledby="setup-title">
+    <h1 id="setup-title">Choose your fabrics</h1>
+    <p class="lead">Pick at least two for Fabric Lab. The AI challenge always uses all eight.</p>
+    <div id="inventory"></div>
+    <div class="row"><button class="outlined" data-op="presetStock/four">Starter four</button><button class="outlined" data-op="presetStock/all">All eight</button>
+      <button class="primary" data-op="apply">Open Fabric Lab</button><span id="minimum" hidden>Select two or more</span>
+    </div>
+  </section>
+</main>
+<footer><span>UIUC　/　Engineering Open House 2027</span><span>Simulated light　·　No camera</span></footer>
+<script>
+/* APP_BUNDLE */
+</script></body></html>

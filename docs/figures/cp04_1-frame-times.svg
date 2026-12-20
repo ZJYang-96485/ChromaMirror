@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="434" viewBox="0 0 1040 434" role="img" aria-labelledby="title desc">
+<title id="title">Frame intervals during interaction</title><desc id="desc">71,303 active intervals   /   8.3 ms resting median   /   119.8 frames per second on average</desc>
+<rect width="100%" height="100%" fill="#faf9f5"/>
+<g font-family="Arial, sans-serif">
+<text x="36" y="45" font-size="29" fill="#193434" text-anchor="start" font-weight="700">Frame intervals during interaction</text>
+<text x="36" y="79" font-size="18" fill="#476262" text-anchor="start" font-weight="400">71,303 active intervals   /   8.3 ms resting median   /   119.8 frames per second on average</text>
+<text x="38" y="142" font-size="19" fill="#193434" text-anchor="start" font-weight="400">Up to 1.5 cycles</text>
+<rect x="228" y="126" width="496.00" height="19" rx="4" fill="#e2e9e5"/>
+<rect x="228" y="126" width="495.88" height="19" rx="4" fill="#006958"/>
+<text x="835" y="142" font-size="20" fill="#193434" text-anchor="end" font-weight="700">71,286</text>
+<text x="998" y="142" font-size="20" fill="#476262" text-anchor="end" font-weight="400">99.976%</text>
+<text x="38" y="196" font-size="19" fill="#193434" text-anchor="start" font-weight="400">1.5 to 2.5 cycles</text>
+<rect x="228" y="180" width="496.00" height="19" rx="4" fill="#e2e9e5"/>
+<rect x="228" y="180" width="0.07" height="19" rx="4" fill="#ae482b"/>
+<text x="835" y="196" font-size="20" fill="#193434" text-anchor="end" font-weight="700">10</text>
+<text x="998" y="196" font-size="20" fill="#476262" text-anchor="end" font-weight="400">0.014%</text>
+<text x="38" y="250" font-size="19" fill="#193434" text-anchor="start" font-weight="400">2.5 to 4.5 cycles</text>
+<rect x="228" y="234" width="496.00" height="19" rx="4" fill="#e2e9e5"/>
+<rect x="228" y="234" width="0.02" height="19" rx="4" fill="#ae482b"/>
+<text x="835" y="250" font-size="20" fill="#193434" text-anchor="end" font-weight="700">3</text>
+<text x="998" y="250" font-size="20" fill="#476262" text-anchor="end" font-weight="400">0.004%</text>
+<text x="38" y="304" font-size="19" fill="#193434" text-anchor="start" font-weight="400">Above 4.5 cycles</text>
+<rect x="228" y="288" width="496.00" height="19" rx="4" fill="#e2e9e5"/>
+<rect x="228" y="288" width="0.03" height="19" rx="4" fill="#ae482b"/>
+<text x="835" y="304" font-size="20" fill="#193434" text-anchor="end" font-weight="700">4</text>
+<text x="998" y="304" font-size="20" fill="#476262" text-anchor="end" font-weight="400">0.006%</text>
+<rect x="36" y="336" width="968.00" height="1" rx="0.5" fill="#e2e9e5"/>
+<text x="38" y="374" font-size="20" fill="#006958" text-anchor="start" font-weight="700">Median 8.3 ms     /     p95 9.3 ms     /     p99 9.4 ms     /     Longest 475 ms</text>
+<text x="38" y="406" font-size="17" fill="#476262" text-anchor="start" font-weight="400">17 intervals exceeded 1.5 cycles. The 148 estimated missed slots are based on callback timing.</text>
+</g></svg>

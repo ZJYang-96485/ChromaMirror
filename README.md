@@ -1,6 +1,19 @@
 # ChromaMirror
 An AI-powered smart mirror integrating deep learning, computer vision, color science, and automated fabric selection for personalized color analysis. Developed for UIUC Engineering Open House 2027.
 
+## CP04.1 · Interactive Color Engineering Lab
+
+Run `./cp041` for the browser exhibit or open [ChromaMirror.html](ChromaMirror.html)
+directly from disk. Try **Dim**, **Use gray card**, then **Overexpose** with
+Coral. One simulation runs a small neural network locally. A separate activity
+explores earlier validation results. The page uses no camera or visitor storage.
+
+[Launch and rehearsal guide](docs/CP04_1.md) · [Experience review](output/pdf/CP04_1-Experience-Review.pdf) · [Performance data](docs/cp04_1-performance.json)
+
+For the one-fabric physical rehearsal, use [the manual two-window controls](docs/CP04.md)
+with `./cp04 booth`. For the earlier side-by-side guided visit, use `./cp03 compare`.
+The older checkpoint reports describe the software as it was at each milestone.
+
 ## CP03 · Fabric table
 
 Run `./cp03 compare` with Python 3.11 or 3.12 and Tk. Select the fabrics on hand

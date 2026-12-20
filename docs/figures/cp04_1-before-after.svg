@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="568" viewBox="0 0 1040 568" role="img" aria-labelledby="title desc">
+<title id="title">Where did the time go?</title><desc id="desc">First 100 visits per build   /   Bars share a scale within each row   /   Shorter is faster</desc>
+<rect width="100%" height="100%" fill="#faf9f5"/>
+<g font-family="Arial, sans-serif">
+<text x="36" y="45" font-size="29" fill="#193434" text-anchor="start" font-weight="700">Where did the time go?</text>
+<text x="36" y="79" font-size="18" fill="#476262" text-anchor="start" font-weight="400">First 100 visits per build   /   Bars share a scale within each row   /   Shorter is faster</text>
+<text x="843" y="119" font-size="18" fill="#476262" text-anchor="end" font-weight="700">Original</text>
+<text x="996" y="119" font-size="18" fill="#006958" text-anchor="end" font-weight="700">Revised</text>
+<rect x="36" y="131" width="968.00" height="1" rx="0.5" fill="#e2e9e5"/>
+<text x="38" y="162" font-size="19" fill="#193434" text-anchor="start" font-weight="400">Button handler p95</text>
+<rect x="277" y="143" width="412.00" height="10" rx="4" fill="#476262"/>
+<text x="843" y="162" font-size="19" fill="#476262" text-anchor="end" font-weight="700">1.9 ms</text>
+<rect x="277" y="158" width="151.79" height="10" rx="4" fill="#006958"/>
+<text x="996" y="162" font-size="19" fill="#006958" text-anchor="end" font-weight="700">0.7 ms</text>
+<rect x="36" y="184" width="968.00" height="1" rx="0.5" fill="#e2e9e5"/>
+<text x="38" y="215" font-size="19" fill="#193434" text-anchor="start" font-weight="400">Figure update p95</text>
+<rect x="277" y="196" width="412.00" height="10" rx="4" fill="#476262"/>
+<text x="843" y="215" font-size="19" fill="#476262" text-anchor="end" font-weight="700">1.8 ms</text>
+<rect x="277" y="211" width="160.22" height="10" rx="4" fill="#006958"/>
+<text x="996" y="215" font-size="19" fill="#006958" text-anchor="end" font-weight="700">0.7 ms</text>
+<rect x="36" y="237" width="968.00" height="1" rx="0.5" fill="#e2e9e5"/>
+<text x="38" y="268" font-size="19" fill="#193434" text-anchor="start" font-weight="400">Button response p95</text>
+<rect x="277" y="249" width="412.00" height="10" rx="4" fill="#476262"/>
+<text x="843" y="268" font-size="19" fill="#476262" text-anchor="end" font-weight="700">16.3 ms</text>
+<rect x="277" y="264" width="412.00" height="10" rx="4" fill="#006958"/>
+<text x="996" y="268" font-size="19" fill="#006958" text-anchor="end" font-weight="700">16.3 ms</text>
+<rect x="36" y="290" width="968.00" height="1" rx="0.5" fill="#e2e9e5"/>
+<text x="38" y="321" font-size="19" fill="#193434" text-anchor="start" font-weight="400">Slider response p95</text>
+<rect x="277" y="302" width="407.66" height="10" rx="4" fill="#476262"/>
+<text x="843" y="321" font-size="19" fill="#476262" text-anchor="end" font-weight="700">9.4 ms</text>
+<rect x="277" y="317" width="412.00" height="10" rx="4" fill="#006958"/>
+<text x="996" y="321" font-size="19" fill="#006958" text-anchor="end" font-weight="700">9.5 ms</text>
+<rect x="36" y="343" width="968.00" height="1" rx="0.5" fill="#e2e9e5"/>
+<text x="38" y="374" font-size="19" fill="#193434" text-anchor="start" font-weight="400">Script p95</text>
+<rect x="277" y="355" width="412.00" height="10" rx="4" fill="#476262"/>
+<text x="843" y="374" font-size="19" fill="#476262" text-anchor="end" font-weight="700">38.9 ms/s</text>
+<rect x="277" y="370" width="144.32" height="10" rx="4" fill="#006958"/>
+<text x="996" y="374" font-size="19" fill="#006958" text-anchor="end" font-weight="700">13.6 ms/s</text>
+<rect x="36" y="396" width="968.00" height="1" rx="0.5" fill="#e2e9e5"/>
+<text x="38" y="427" font-size="19" fill="#193434" text-anchor="start" font-weight="400">Style + layout p95</text>
+<rect x="277" y="408" width="270.87" height="10" rx="4" fill="#476262"/>
+<text x="843" y="427" font-size="19" fill="#476262" text-anchor="end" font-weight="700">35.3 ms/s</text>
+<rect x="277" y="423" width="412.00" height="10" rx="4" fill="#006958"/>
+<text x="996" y="427" font-size="19" fill="#006958" text-anchor="end" font-weight="700">53.7 ms/s</text>
+<rect x="36" y="449" width="968.00" height="1" rx="0.5" fill="#e2e9e5"/>
+<text x="38" y="480" font-size="19" fill="#193434" text-anchor="start" font-weight="400">Browser CPU p95</text>
+<rect x="277" y="461" width="290.02" height="10" rx="4" fill="#476262"/>
+<text x="843" y="480" font-size="19" fill="#476262" text-anchor="end" font-weight="700">39.2 %</text>
+<rect x="277" y="476" width="412.00" height="10" rx="4" fill="#006958"/>
+<text x="996" y="480" font-size="19" fill="#006958" text-anchor="end" font-weight="700">55.6 %</text>
+<text x="38" y="539" font-size="17" fill="#476262" text-anchor="start" font-weight="400">A CPU reading of 100% represents one core. Response uses two animation frames.</text>
+</g></svg>

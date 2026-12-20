@@ -1,0 +1,21 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+py=.venv/bin/python
+if [ ! -x "$py" ]; then py=python3; fi
+export PYTHONPATH="$PWD/src"
+case "${1:-}" in
+  build) exec "$py" -B -S tools/build_lab.py ;;
+  test)
+    "$py" -B -S tools/build_lab.py --check
+    "$py" -B -S -m unittest discover -s tests/lab -v
+    exec node --test tests/lab/*.cjs ;;
+  benchmark) shift; exec node tools/bench/run.mjs "$@" ;;
+  verify)
+    shift
+    node tools/bench/verify.mjs "$@"
+    node tools/bench/fullscreen.mjs
+    exec "$py" -B tools/bench/check_qr.py ;;
+  demo) shift ;;
+esac
+exec "$py" -B -S -m chromamirror.lab.app "$@"

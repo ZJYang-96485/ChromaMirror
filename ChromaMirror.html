@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChromaMirror · Color Lab</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf9f5">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<style>:root{--ink:#172f31;--muted:#536665;--paper:#faf9f5;--border:#d8ddd6;--accent:#006958;--soft:#dff1e9;--gap:clamp(15px,3vh,32px);font:17px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;display:flex;flex-direction:column}
+[hidden],.symbols{display:none!important}
+header,footer,.row,.foot,.tools,.brand,nav,.segments,.caption,.answers,#pair-key,#inventory button{display:flex;align-items:center}
+header,footer,.caption,.foot,.answers{justify-content:space-between}
+header,footer{width:min(94%,1490px);margin:auto;padding:14px 0;gap:12px}
+header{border-bottom:1px solid var(--border);margin-top:0}
+.brand{font-size:22px;letter-spacing:-1px;font-weight:750;gap:10px}
+.brand i{display:flex;gap:3px;align-items:center;transform:skewX(-12deg)}
+.brand b{height:27px;width:7px;background:#ca5938;border-radius:2px}
+.brand b:nth-child(2){background:#edb131;height:34px}
+.brand b:nth-child(3){background:#157963;height:23px}
+button,input{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:none;border-radius:13px;padding:0 21px;min-height:51px;font-weight:600;background:none;white-space:nowrap;transition:background-color .13s,color .13s,transform .12s}
+button:hover{background:#e9eee9}
+button:active{transform:scale(.978)}
+button:focus-visible,input:focus-visible{outline:3px solid #115fcb;outline-offset:4px}
+button svg,.bridge svg{width:21px;height:21px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+button>*{pointer-events:none}
+nav,.tools{gap:3px}
+nav button,.tools button,.quiet,.link{min-height:44px;padding:0 15px;font-size:16px;color:var(--muted)}
+nav button[aria-pressed=true],.tools button[aria-pressed=true]{color:var(--accent);background:var(--soft)}
+.tools button:last-child{border:1px solid var(--border)}
+main{width:min(94%,clamp(890px,76vw,1170px));margin:auto;text-align:center;padding:clamp(18px,3vh,38px) 0}
+h1,h2,p{margin:0;text-wrap:balance}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(38px,min(4.2vw,6.4vh),66px);letter-spacing:-.04em;font-weight:normal;line-height:1.14}
+h2{font-size:clamp(21px,2.1vw,32px);line-height:1.22;letter-spacing:-.025em}
+p{color:var(--muted)}
+.lead{font-size:clamp(18px,1.46vw,23px);margin:10px auto var(--gap)}
+small{display:block;font-size:15px;font-weight:500;color:var(--muted)}
+strong{font-size:clamp(21px,2vw,31px);letter-spacing:-.02em;line-height:1.25;font-weight:650}
+.outlined{background:white;border:1px solid #c6d1ca}
+.row{justify-content:center;gap:14px;flex-wrap:wrap;margin-top:var(--gap)}
+.link{color:var(--accent);font-weight:650}
+.quiet{font-weight:500}
+.foot{margin-top:var(--gap);border-top:1px solid var(--border);padding-top:10px}
+.segments{background:#eaede8;border-radius:16px;padding:4px;gap:3px;width:fit-content;margin:auto}
+.segments button{min-height:47px;flex:1}
+.segments button[aria-pressed=true]{box-shadow:0 2px 5px #0b382017;background:white;color:var(--ink)}
+button.primary,.segments button.primary{background:var(--accent);color:white}
+button.primary:hover,.segments button.primary:hover{background:#004f43}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;position:relative}
+.sample,.calibration,.keepsake,#forecast,#outcomes,#engineering{background:white;border:1px solid var(--border);border-radius:21px}
+.cloth{isolation:isolate;position:relative;border-radius:20px;overflow:hidden;height:clamp(155px,27vh,330px);background-color:var(--color);box-shadow:inset 0 0 0 1px #0001}
+.sample .cloth{border-radius:19px 19px 0 0}
+.cloth:before,.cloth:after{content:"";position:absolute;inset:0;pointer-events:none}
+.cloth:before{background:linear-gradient(107deg,#fff1,#0001 23%,transparent 42%,#fff2 77%,#0001),linear-gradient(96deg,#0002,#fff2 7%,transparent 15%,#0003 21%,#0002 23%,#fff2 29%,#fff0 42%,#0002 48%,#fff2 57%,#fff1 64%,#0002 76%,#0003 78%,#fff1 84%,#fff2 89%,#0001),repeating-linear-gradient(27deg,#fff1 0 .8px,#0001 1px 1.9px,transparent 2px 3.4px),repeating-linear-gradient(92deg,transparent 0 1px,#fff1 1px 1.6px,#0001 1.6px 2.3px)}
+.cloth:after{inset:auto 0 11px;border-bottom:1.5px dashed #fff9;box-shadow:0 1px #0002}
+.bridge{position:absolute;z-index:1;top:calc((100% - 91px)/2);left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:53px;height:53px;border-radius:50%;background:var(--paper);box-shadow:0 2px 8px #152f3112}
+.bridge svg{width:27px;height:27px}
+.caption{text-align:left;gap:8px;padding:15px 22px;min-height:90px}
+.caption strong{display:block;margin-top:3px}
+.caption .quiet{font-size:15px;padding:0 8px}
+.score{text-align:right;font-size:14px;color:var(--muted)}
+.score strong{font-size:21px;font-variant-numeric:tabular-nums;color:var(--ink)}
+#prediction{color:var(--accent)}
+#prediction.wrong{color:#b33f28}
+.gray{width:22px;height:22px;border-radius:4px;background:#999;box-shadow:inset 0 0 0 1px #0002}
+.lights{gap:21px}
+.lights .segments{margin:0}
+.lights>button{min-width:205px;min-height:54px}
+#engineering{padding:15px 22px;margin:15px auto 0;text-align:left}
+#engineering .adjust{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:10px 0}
+.readings{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;font-size:16px}
+#engineering p{font-size:16px}
+#model:has(#engineering:not([hidden])) .cloth{height:clamp(90px,13vh,190px)}
+.wide{height:clamp(225px,38vh,450px);max-width:880px;margin:auto}
+.tag,#lamp-label{position:absolute;top:24px;left:25px;background:var(--paper);padding:12px 19px;border-radius:8px;font-weight:650;font-size:24px}
+#lamp-label{left:auto;right:25px;top:25px;font-size:16px}
+#pair-key{justify-content:center;gap:38px;margin:16px auto 0}
+#pair-key span{padding:6px 14px;border-radius:10px}
+#pair-key .active{background:var(--soft);color:var(--accent)}
+#choices button{min-width:154px;min-height:56px}
+#choices .primary{min-width:220px}
+.keepsake,.calibration{display:flex;align-items:center;justify-content:center;padding:clamp(24px,4vw,54px);gap:5%}
+.summary{flex:1;text-align:left}
+.answers{margin-bottom:32px;justify-content:space-around;gap:20px}
+.answers>*{flex:1}
+#palette{margin-top:14px;display:flex}
+#palette div{width:20%;border-top:80px solid;font:15px/2 monospace;text-align:center}
+#qr{display:block;margin:auto}
+.calibration{text-align:left;min-height:310px;justify-content:space-between}
+.patches,.adjust{flex:1}
+.patches{display:flex;gap:9px;text-align:center}
+.patches>div{flex:1}
+.patches b{display:block;height:clamp(120px,21vh,224px);border-radius:8px;margin:9px 0}
+.patches small{font-size:15px}
+.patches output{font-variant-numeric:tabular-nums;font-size:16px}
+.adjust label{display:block;font-weight:600}
+.adjust output{float:right;font-variant-numeric:tabular-nums}
+input[type=range]{display:block;appearance:none;min-height:33px;width:100%;margin:0;touch-action:pan-y;background:transparent;cursor:ew-resize}
+input::-webkit-slider-runnable-track{height:7px;background:var(--track);border-radius:9px}
+input::-webkit-slider-thumb{appearance:none;width:21px;height:21px;background:white;border:3px solid var(--track);box-shadow:0 1px 4px #1233;border-radius:100%;margin-top:-7px}
+input::-moz-range-track{height:7px;background:var(--track);border-radius:9px}
+input::-moz-range-thumb{width:18px;height:18px;border-radius:100%;border:3px solid var(--track);background:white}
+#calibrate label+label{margin-top:9px}
+#feedback{margin:20px auto;font-size:20px;color:var(--accent);font-weight:550}
+#forecast,#outcomes{max-width:900px;padding:clamp(22px,4vh,52px);margin:var(--gap) auto}
+#forecast{padding:clamp(50px,9vh,110px) 24px}
+#forecast p,#interpret{margin-top:16px}
+#fraction{font-size:clamp(23px,2vw,32px);font-weight:650;letter-spacing:-.03em}
+#bars,#legend{display:flex;justify-content:space-between}
+#bars{height:36px;border-radius:8px;overflow:hidden;margin:26px auto 16px}
+#bars i:first-child{background:var(--accent)}
+#bars i:nth-child(2){background:#e8ad4e}
+#bars i:last-child{background:#c25441}
+#legend{font-variant-numeric:tabular-nums;font-weight:600}
+#inventory{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+#inventory button{min-height:110px;flex-direction:column;gap:5px;background:white;border:1px solid var(--border);padding:12px}
+#inventory button[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+#inventory button[aria-pressed=true] span:before{content:"✓ ";color:var(--accent)}
+#inventory i{width:100%;height:clamp(62px,10vh,139px);border-radius:5px}
+footer{border-top:1px solid var(--border);margin-bottom:0;font-size:14px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){
+  .enter{animation:reveal 165ms ease-out}
+  @keyframes reveal{from{opacity:.65;transform:translateY(5px)}}
+}
+@media(max-height:810px){
+  :root{--gap:18px}header,footer{padding:8px 0}main{padding:15px 0}
+  .caption{min-height:80px;padding:11px 17px}.foot{margin-top:16px;padding-top:6px}
+  .lead{margin:7px auto 17px}.calibration{padding:22px}
+  #engineering{margin-top:10px;padding:8px 16px}
+  #engineering .adjust{margin:4px 0}#engineering p{font-size:15px}
+}
+@media(max-width:1080px){nav button,.tools button{font-size:15px;padding:0 9px}.brand{font-size:19px}.calibration{gap:24px;padding:20px}.segments button{padding:0 12px}}
+@media(max-width:920px){
+  header{flex-wrap:wrap;gap:7px}nav{order:3;justify-content:center;width:100%}
+  #inventory{grid-template-columns:1fr 1fr}.caption,.calibration,.keepsake{flex-direction:column;gap:16px}
+  .adjust,.patches{width:100%}.score,.caption{text-align:center}.bridge{display:none}
+  .segments{flex-wrap:wrap;justify-content:center}.readings{gap:7px;flex-wrap:wrap}
+}
+@media(max-width:620px){
+  :root{font-size:15px}.brand{font-size:17px}.tools button{font-size:14px}
+  nav{display:grid;grid-template-columns:1fr 1fr}.duo{gap:6px}.cloth{height:135px}
+  .caption{gap:8px;padding:9px 2px}.caption .quiet{font-size:13px}
+  .segments button{font-size:14px;padding:0 8px;gap:4px}.lights{gap:8px}
+  .segments button svg{display:none}.foot button{font-size:14px;padding:0 4px}
+  #engineering .adjust{grid-template-columns:1fr;gap:10px}
+  .tag,#lamp-label{font-size:15px;padding:6px;left:8px;top:12px}
+  #lamp-label{left:auto;right:8px}
+  #pair-key{gap:5px}#pair-key span{padding:5px}
+  .keepsake{padding:18px 10px}.summary{width:100%}#palette div{font-size:11px}
+  #legend,.patches output,.patches small{font-size:13px}.calibration{padding:14px}
+  footer{flex-wrap:wrap;gap:8px}
+}
+</style>
+</head>
+<body>
+<noscript>Enable JavaScript to run the four offline experiments.</noscript>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+  <symbol id="dim" viewBox="0 0 24 24"><path d="M20.9 13.4A9 9 0 0 1 10.6 3.1a9 9 0 1 0 10.3 10.3Z"/></symbol>
+  <symbol id="over" viewBox="0 0 24 24"><use href="#sun"/><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="m7 2 1 2m8 16 1 2M2 17l2-1m16-8 2-1M2 7l2 1m16 8 2 1M7 22l1-2m8-16 1-2"/></symbol>
+  <symbol id="sliders" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></symbol>
+  <symbol id="stack" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5Zm0 4 10 5 10-5M2 16l10 5 10-5"/></symbol>
+</svg>
+<header>
+  <div class="brand"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>ChromaMirror</div>
+  <nav aria-label="Experiments">
+    <button data-op="tab/model">AI Challenge</button>
+    <button data-op="tab/mirror">Fabric Lab</button>
+    <button data-op="tab/balance">White Balance</button>
+    <button data-op="tab/report">Model Tests</button>
+  </nav>
+  <div class="tools">
+    <button data-op="tab/setup" title="Fabric setup" aria-label="Fabric setup"><svg><use href="#stack"/></svg></button>
+    <button data-op="reset"><svg><use href="#reset"/></svg>Reset visit</button>
+  </div>
+</header>
+<main id="figure">
+  <section id="model" aria-labelledby="ai-title">
+    <h1 id="ai-title">Can you fool the AI?</h1>
+    <p class="lead" id="cue" aria-live="polite"></p>
+    <div class="duo">
+      <div class="sample">
+        <div class="cloth" id="known"></div>
+        <div class="caption"><div><small>Original fabric</small><strong id="actual"></strong></div>
+          <button class="quiet" data-op="newtag">Next swatch <svg><use href="#arrow"/></svg></button></div>
+      </div>
+      <span class="bridge"><svg><use href="#arrow"/></svg></span>
+      <div class="sample">
+        <div class="cloth" id="seen"></div>
+        <div class="caption"><div><small id="guess-label">AI prediction</small><strong id="prediction"></strong></div>
+          <div class="score" title="The network’s strongest softmax output. High scores can be wrong."><strong id="confidence"></strong>Model score</div></div>
+      </div>
+    </div>
+    <div class="row lights">
+      <div class="segments" aria-label="Simulated light" role="group">
+        <button data-op="preset/dim"><svg><use href="#dim"/></svg>Dim</button>
+        <button data-op="preset/normal"><svg><use href="#sun"/></svg>Neutral</button>
+        <button data-op="preset/clip"><svg><use href="#over"/></svg>Overexpose</button>
+      </div>
+      <button data-op="fix" class="outlined"><i class="gray"></i><span id="fix-label">Use gray card</span></button>
+    </div>
+    <div id="engineering" hidden>
+      <div class="readings" id="sensor"></div>
+      <div class="adjust" id="light-sliders"></div>
+      <p id="explain"></p>
+    </div>
+    <div class="foot">
+      <button class="quiet" data-op="details" aria-controls="engineering" aria-expanded="false"><svg><use href="#sliders"/></svg><span id="details-label">RGB &amp; sliders</span></button>
+      <button data-op="compare" class="link"><span id="compare-label">Compare the pair</span><svg><use href="#arrow"/></svg></button>
+    </div>
+  </section>
+  <section id="mirror" hidden aria-labelledby="fabric-title">
+    <h1 id="fabric-title"></h1>
+    <p class="lead" id="fabric-cue" aria-live="polite"></p>
+    <div id="round">
+      <div class="cloth wide" id="strip"><span class="tag" id="in-view"></span><span id="lamp-label"></span></div>
+      <div id="pair-key"></div>
+      <div class="row" id="choices"></div>
+    </div>
+    <div id="result" hidden>
+      <div class="keepsake">
+        <div class="summary">
+          <div class="answers"><div><small>Neutral light</small><strong id="choice-a"></strong></div><div><small>Warm light</small><strong id="choice-b"></strong></div></div>
+          <div id="personal"><h2 id="palette-name"></h2><div id="palette"></div></div>
+          <p id="no-choice">No single swatch selected. A tie or a pass is fine.</p>
+        </div>
+        <div id="save"><canvas width="225" height="225" id="qr" aria-label="Static text palette QR code"></canvas><small>Scan for palette text</small></div>
+      </div>
+      <div class="row"><button data-op="again" class="outlined">Try another pair</button><button data-op="goto/balance" class="primary">Fix the white balance <svg><use href="#arrow"/></svg></button></div>
+    </div>
+  </section>
+  <section id="balance" hidden aria-labelledby="balance-title">
+    <h1 id="balance-title">Can you make this gray?</h1>
+    <p class="lead">Match all three channels to 160 ± 2. Keep lamp warmth at 75% or higher.</p>
+    <div class="calibration">
+      <div class="patches" id="patches"></div>
+      <div class="adjust" id="calibrate"></div>
+    </div>
+    <p id="feedback" aria-live="polite"></p>
+    <div class="row"><button data-op="retry" class="outlined">Restart</button><button data-op="hint" class="primary">Show a hint</button><button data-op="goto/model" class="primary" hidden>Try the AI challenge</button></div>
+  </section>
+  <section id="report" hidden aria-labelledby="report-title">
+    <h1 id="report-title">Will the model repeat its picks?</h1>
+    <p class="lead">MobileNet suggested two seasons per image. We changed the input and ran it again.</p>
+    <div class="segments" id="conditions" aria-label="Recorded CP03 tests" role="group"></div>
+    <div id="forecast">
+      <h2>Will at least 90% keep the same pair?</h2>
+      <p>Start with 565 usable portraits. A rejected repeat counts as a miss.</p>
+      <div class="row"><button class="outlined" data-op="bet/yes">1　Yes</button><button class="outlined" data-op="bet/no">2　No</button><button class="link" data-op="bet/skip">Show me the data <svg><use href="#arrow"/></svg></button></div>
+    </div>
+    <div id="outcomes" hidden>
+      <div id="fraction" aria-live="polite"></div>
+      <div id="bars" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div id="legend"></div>
+      <p id="interpret"></p>
+      <div class="row"><button data-op="subset" class="primary"></button><button class="outlined" data-op="bet/reset">Predict again</button></div>
+    </div>
+    <small class="source">Recorded CP03 results · MobileNetV3-Small · A repeatable prediction can still be wrong.</small>
+  </section>
+  <section id="setup" hidden aria-labelledby="setup-title">
+    <h1 id="setup-title">Choose your fabrics</h1>
+    <p class="lead">Pick at least two for Fabric Lab. The AI challenge always uses all eight.</p>
+    <div id="inventory"></div>
+    <div class="row"><button class="outlined" data-op="presetStock/four">Starter four</button><button class="outlined" data-op="presetStock/all">All eight</button>
+      <button class="primary" data-op="apply">Open Fabric Lab</button><span id="minimum" hidden>Select two or more</span>
+    </div>
+  </section>
+</main>
+<footer><span>UIUC　/　Engineering Open House 2027</span><span>Simulated light　·　No camera</span></footer>
+<script>
+// Static palette cards and text QR codes from CP04.
+const FABRICS={"A1":{"name":"Terracotta","season":"Autumn","colors":["#E8CFC6","#CC9482","#AC5235","#773E32","#4C2D2F"],"text":"ChromaMirror\nA1 Terracotta\nAutumn-inspired\n#E8CFC6 #CC9482 #AC5235 #773E32 #4C2D2F","qr":["1111111000010101010101011000001111111","1000001000010001000011101001001000001","1011101010100100000101001000001011101","1011101011011011010000100011001011101","1011101011000000001101010010001011101","1000001010100100100000001001101000001","1111111010101010101010101010101111111","0000000010000011101111100001000000000","1011111001100001100100001101101111100","1001010110000111011101111000000000010","0100111011011001101001000011001000011","0111110011111111000001100001000001001","1001001001100001010001000110111110100","0010100110000110101111010000010101001","0110111010001011111010100101101101111","0100010111101111100011110011010010010","1100011101001001011100010011111011101","0110110101101111110100111000001001100","1111101101110010010000000011001011011","0100010101001110101101011011100100010","0100011000100010010001101111011011001","1001100000100100100111010011100100100","1010101000010101011010100001001100101","0110100010111100001011111010010110000","0010101010101111000010000010111111100","1000110100001111001101111000001001001","1000101001010011011011001101110110111","1011000010110110100101111001010000000","1011101001011001110010101110111111001","0000000011010010100111110011100010101","1111111000101001100000000101101010001","1000001010100011001011101011100010001","1011101010101000011011100101111111111","1011101010011011100101011011111000011","1011101011111001001011100101010101111","1000001001011110001011100000101100001","1111111010110111010010101111010001011"]},"P1":{"name":"Sunflower","season":"Spring","colors":["#FCECC6","#F9D582","#F5BB35","#A78332","#68552F"],"text":"ChromaMirror\nP1 Sunflower\nSpring-inspired\n#FCECC6 #F9D582 #F5BB35 #A78332 #68552F","qr":["1111111000111001000011110110101111111","1000001011010010101001000000001000001","1011101011111100000111011001001011101","1011101011001111110010100000101011101","1011101001100011111111010010001011101","1000001001100101001010000100101000001","1111111010101010101010101010101111111","0000000010011001001010100010000000000","1000001010100110011110001011011001110","1010000111101100010111011011101110110","1101101000100010010010001101001110111","1100100100100011101100001011000001001","1011101011110100100111011001001001110","1110000011100000000100110011010100001","1001101011010001000010100111011101111","1010110101001100000100010010100001100","1010101001110011111000001101101011111","1111010101010110000100111011010001000","1100111111111011001110110101111110101","0001000000000010000000100010000001010","1010011001110001010000100110111011001","1101010001110111000101010010000111001","1000011001100111100001000011000100111","1110100011110110100110010011011111010","1100001110101011101010100100001101011","1110100011010010100100111101001000001","1000001110110000001001000111110010111","1011010001010111001110111010010111111","1000101010100000010000101111111111001","0000000011111101101110110000100011100","1111111000011001101100111011101010111","1000001000111001001000100000100011000","1011101001111001000110010011111111100","1011101000110010111110011010011010111","1011101001110111001010001111010100111","1000001001001101100100011001111100001","1111111011001111000110011001111110001"]},"S1":{"name":"Cornflower","season":"Summer","colors":["#DCE4F2","#B2C3E2","#829ED0","#5C7098","#3C4A6A"],"text":"ChromaMirror\nS1 Cornflower\nSummer-inspired\n#DCE4F2 #B2C3E2 #829ED0 #5C7098 #3C4A6A","qr":["1111111010101001010010011111001111111","1000001001010011100100101110001000001","1011101001010101011101010000101011101","1011101010101000101000010011101011101","1011101011000110001010110111001011101","1000001010000111111111000110101000001","1111111010101010101010101010101111111","0000000010011001011101001001100000000","1000101111111100100111001010111111001","0001000011001010011010111111000111010","0110101101000001010000110101010001100","0001010010110101111001110011011000110","1110101000001000010100000000111000000","1100000100100111101000010111010010001","0000101100110001000011011101010101000","1011110000011011011011001010101010101","1101001101010010011110110010011100101","1110000011110110110011011000101110000","1111111011001110101000110111010010000","1011100011001100010001111010111000101","1111101100010011010010101000111100001","0010100101001001100000110000100011100","1111011111100001111010110001110100010","1100010011101000110011011000111110111","1100001110000000000001011011101000100","1001000011100110001010100101010111001","0000011011011111000010111101001010100","0001010110011111111001011000101101111","1100011011111110110011101000111111101","0000000010011011100000110110100011101","1111111011001101010010010101101010110","1000001001011011111011001001100010110","1011101011100001011001001010111110111","1011101000110110100010100000111111011","1011101001001011110001011111101101100","1000001001010110010001010001110100110","1111111010011000010111111001000110011"]},"W1":{"name":"Pine","season":"Winter","colors":["#B9D3D0","#659E97","#066257","#0A4848","#0D343C"],"text":"ChromaMirror\nW1 Pine\nWinter-inspired\n#B9D3D0 #659E97 #066257 #0A4848 #0D343C","qr":["1111111010110000001110111101001111111","1000001000100011011100101110001000001","1011101000111101110101111000101011101","1011101011000000101010011011101011101","1011101011100010011001010101001011101","1000001010111000010100001100101000001","1111111010101010101010101010101111111","0000000011000011000001101011100000000","1000101110110100100011010010111111001","1000110100100100001100011101010110010","0111001001110001011011010001110101100","0101000001011101111101010000011011110","0011001011110000110111111000111000100","0000010010110101001000110111010010000","1111001111101001110001111111000101010","1110000011011001011001110010001010110","1100101001000100001101010010101000101","1011010011001100100010011011000110000","0010101110011010111000110001110100000","1011000011001100010011111010011101101","0111001000000111001101001000111101101","0101010010100010111000010110100011110","0111101000001111001010111001110100010","0000010110010111100101001000110110110","0010111011101001100101000011101110111","1110110110011000011011111011000011001","0000001011001101000011011111101101000","0011010000011011110101010001101011110","1100111001111100111101100000111111110","0000000010111111001000000110100011101","1111111010100101110001110101101010100","1000001001000110111111100011100010101","1011101011111110001000111010111110101","1011101000000000100011000100111111001","1011101000000010100001110011101100100","1000001000010100011011010010010101110","1111111011110011000111101110010111111"]},"A2":{"name":"Olive","season":"Autumn","colors":["#D9DBCA","#ABAF8A","#777E43","#545B3B","#383E35"],"text":"ChromaMirror\nA2 Olive\nAutumn-inspired\n#D9DBCA #ABAF8A #777E43 #545B3B #383E35","qr":["1111111000100000110101111001101111111","1000001001011001001011101001101000001","1011101011010011000101011000101011101","1011101010110000110000100011001011101","1011101011000001000111110000001011101","1000001011111111000000000011001000001","1111111010101010101010101010101111111","0000000011001011000001100010000000000","1011111000001110001011101101101111100","0110010001101011101101000110010001010","1000111010000100011011100111101010011","1111110000100110101011100010100101001","0010111111110000010010100111111111100","0111100101101011111111010000010101001","1010001101011101110010000011100101111","0001100111111011011101001001001010010","1110001111011100100000000101111001101","1010010000010011001010011110001101000","1000011001001011100011101011101101011","0011110110110011000101100000100001010","0010101011001101110010101111011011101","0101010001100110001111000001100100101","0110011110100001001001001101001100111","0001000101111101100111011010011110000","0111101100000101001110010100101001101","1100010010010111100100011100000101001","1010111111111110000000100001110010111","1000110000010110101001000010010000011","1011001011110100001100001111111111010","0000000011011101111111001011100010101","1111111000111111110010000001101010011","1000001011110010011001100001100010001","1011101011101011100110000101111111111","1011101011110101011100111001111001001","1011101010000101111011100111010100011","1000001001000011001101111001101100001","1111111011010011011000101111001001011"]},"P2":{"name":"Coral","season":"Spring","colors":["#FED9D1","#FCAA99","#FA765B","#AB564B","#6A3B3E"],"text":"ChromaMirror\nP2 Coral\nSpring-inspired\n#FED9D1 #FCAA99 #FA765B #AB564B #6A3B3E","qr":["1111111000100110111011111010001111111","1000001000100001001010001001101000001","1011101011101111000101010000101011101","1011101011010110010000100011001011101","1011101011110010000111010000001011101","1000001011011110100001101111001000001","1111111010101010101010101010101111111","0000000010100010100001001000000000000","1011111000001000001011100101101111100","0000100001111011101100011010010001010","0111101111000000011001000101101100011","0011010010000110101101100011000001001","1010001100000010010010100111111111100","1100100110110111111111010000010101010","1110111100011101110010000011000101101","0010110011010111111101011011011010001","0010001101110001100000000011001001111","1011000100111101001010011101110101000","0100001110000101100010101111001101011","1100110100011011000101011010100001010","0001111001011111010010100111111011101","1011000001000111101111000011100100101","1000001110111011001001001101000100111","0000100001011010100111011000011110011","1001011101011011001110011100001001100","1001100111011111100101000001100101001","1011101111110010000010100101110110111","1000010100111010101001101000010000011","1010101001011100001000001111111111010","0000000011111011111111001001100010110","1111111001010111110010001001101010001","1000001010000110011001100001100010001","1011101011011111100100011101111111111","1011101011111111011010100001111000001","1011101011100011111001100001010101111","1000001000001001001111111011101100001","1111111010000111011000101111001001011"]},"S2":{"name":"Heather","season":"Summer","colors":["#EBDDE7","#D4B4CB","#B986AB","#806080","#51415C"],"text":"ChromaMirror\nS2 Heather\nSummer-inspired\n#EBDDE7 #D4B4CB #B986AB #806080 #51415C","qr":["1111111010000100010011001100101111111","1000001001111010010001000000001000001","1011101011100010010101011110101011101","1011101001011110011011101010001011101","1011101001111010010001010010101011101","1000001010001110100001100000001000001","1111111010101010101010101010101111111","0000000000110000101110010011000000000","1010001101110111101000100011100100101","1101100001001010101100110110100101011","1001101000000010111101011111011111101","0010010101010111100000100001001101000","0111011011110110100110001001001001110","0000110010000010100110000101011100000","1101011101000101010101111111011011001","0100110010001111001000010001001011000","0001111111011011010000110011111001001","0011100100100100010101110011011001001","0111101101110001011101010101111110101","1001000100101010001010110010001100011","0001111001001111100110010001001100011","1011110010100101001111011000101101100","1110011110011011101101110001101010001","0101000101100011001010001001000111001","1101101011010000111000111100101111011","0000000111100110100101110001000101000","1111101101010110101101011111100000001","0001000111010011100100100011011000011","1110101001011110100110011001111111000","0000000011111010010100011010100011100","1111111011101111100111111111101010101","1000001000000000110100000010100011010","1011101001111111010110101101111111001","1011101000010100000100010000110000000","1011101011010001010111011101100011101","1000001001000110001000110000000100000","1111111010000101100100011000100111001"]},"W2":{"name":"Berry","season":"Winter","colors":["#E3BDD0","#C26C97","#9C1257","#6D1448","#46153C"],"text":"ChromaMirror\nW2 Berry\nWinter-inspired\n#E3BDD0 #C26C97 #9C1257 #6D1448 #46153C","qr":["1111111010010110111101111101001111111","1000001001011111001101101110101000001","1011101000011100111101111001101011101","1011101010111111001000010011101011101","1011101011001110100000110111001011101","1000001011010001011110100010001000001","1111111010101010101010101010101111111","0000000011011111111001110000100000000","1000101110101011001101010010111111001","0100110110011000101010111101010110010","0010001101110110100011011101010111100","1011000011110110010011110000111001110","1110011010110011010101101000111000100","1011110010010110111001010111010010010","1101011011100011001011111011011101010","0111000101010010100101101010000010110","1101101000101110100101000010001110111","0101000001010110001010011100110010000","1100001100010011011011010011010011100","0100000000110001111001011011111101101","1010001001010000110101100001111100101","0100100100101011001000100100100011101","0101011011010011010001110111100100000","1110000011000011011111100010101110110","0001101101111100001001011011101000111","1011000000010100100010000111000110001","0011111001101000111000110101001010000","0011100000010000010111101000101000100","1110111111001011001111001000111110010","0000000010111000111000001100100011101","1111111010000001001010111001101010100","1000001001010010100001010001100010111","1011101011100000100001010010111110101","1011101000111000011011111110111110001","1011101000100001000001011101101100000","1000001001111001110011000001010101110","1111111010111110011111100000001111111"]}};
+
+/* Offline exhibit state. No rendering, waiting, calls to devices or storage. */
+const CM = (() => {
+  "use strict";
+
+  const starter = ["A1", "P1", "S1", "W1"];
+  const tags = [...starter, "A2", "P2", "S2", "W2"];
+  const tabs = ["mirror", "balance", "model", "report", "setup"];
+
+  // CP03 MobileNetV3-Small, original crop. Rejected repeats stay in the
+  // denominator of 565 originally usable validation images for each condition.
+  const model = {
+    bright: { label: "+0.5 EV", same: 413, changed: 33, rejected: 119 },
+    dark:   { label: "−0.5 EV", same: 531, changed: 34, rejected: 0 },
+    red:    { label: "Red gain", same: 520, changed: 36, rejected: 9 },
+    blue:   { label: "Blue gain", same: 537, changed: 28, rejected: 0 },
+    left:   { label: "8 px left", same: 507, changed: 58, rejected: 0 },
+    right:  { label: "8 px right", same: 505, changed: 60, rejected: 0 }
+  };
+  for (const row of Object.values(model)) {
+    if (row.same + row.changed + row.rejected !== 565) throw new Error("Invalid CP03 totals");
+    Object.freeze(row);
+  }
+  Object.freeze(model);
+
+  function pairAt(stock, count) {
+    const pairs = [];
+    for (let a = 0; a < stock.length; a++) {
+      for (let b = a + 1; b < stock.length; b++) pairs.push([stock[a], stock[b]]);
+    }
+    const pair = pairs[count % pairs.length];
+    return Math.floor(count / pairs.length) % 2 ? pair.reverse() : pair;
+  }
+
+  function initial(stock, counter) {
+    return {
+      tab: "mirror", stock: stock.slice(), counter, pair: pairAt(stock, counter),
+      phase: "first", first: null, last: null, guess: null,
+      gains: [100, 100, 100], light: 100, condition: "bright"
+    };
+  }
+  function create() {
+    return initial(starter, 0);
+  }
+
+  function now(s) {
+    const second = ["vote1", "predict", "second"].includes(s.phase);
+    return { id: s.pair[second ? 1 : 0], warm: ["second", "vote2", "result"].includes(s.phase) };
+  }
+
+  function inRange(v, low, high) {
+    return Number.isInteger(v) && v >= low && v <= high;
+  }
+
+  // A successful action commits synchronously. Once the stage changes a second
+  // press of the old action cannot cast another vote or advance the next stage.
+  function act(s, action, value) {
+    switch (action) {
+      case "tab":
+        if (!tabs.includes(value)) return false;
+        s.tab = value;
+        break;
+      case "stock":
+        if (!Array.isArray(value) || !inRange(value.length, 2, 8) ||
+            new Set(value).size !== value.length || !Array.from(value).every(t => tags.includes(t))) return false;
+        Object.assign(s, initial(value, 0));
+        break;
+      case "again":
+        if (s.tab !== "mirror" || s.phase !== "result") return false;
+        Object.assign(s, initial(s.stock, s.counter + 1));
+        break;
+      case "reset":
+        Object.assign(s, initial(s.stock, s.counter + 1));
+        break;
+      case "next":
+        if (s.tab !== "mirror" || !["first", "second"].includes(s.phase)) return false;
+        s.phase = s.phase === "first" ? "vote1" : "vote2";
+        break;
+      case "vote":
+        if (s.tab !== "mirror" || !["vote1", "vote2"].includes(s.phase) ||
+            !(s.pair.includes(value) || value === "tie" || value === "skip")) return false;
+        if (s.phase === "vote1") {
+          s.first = value;
+          s.phase = "predict";
+        } else {
+          s.last = value;
+          s.phase = "result";
+        }
+        break;
+      case "guess":
+        if (s.tab !== "mirror" || s.phase !== "predict" ||
+            !["up", "down", "same", "skip"].includes(value)) return false;
+        s.guess = value;
+        s.phase = "second";
+        break;
+      case "gain":
+        if (!Array.isArray(value) || value.length !== 2 ||
+            !inRange(value[0], 0, 2) || !inRange(value[1], 65, 165)) return false;
+        s.gains[value[0]] = value[1];
+        break;
+      case "light":
+        if (!inRange(value, 0, 100)) return false;
+        s.light = value;
+        break;
+      case "retry":
+        s.gains = [100, 100, 100];
+        s.light = 100;
+        break;
+      case "condition":
+        if (typeof value !== "string" || !Object.prototype.hasOwnProperty.call(model, value)) return false;
+        s.condition = value;
+        break;
+      default:
+        return false;
+    }
+    return true;
+  }
+
+  // CP04's illustrative RGB gains, interpolated from neutral to warm.
+  // This models display-channel values rather than measured spectra.
+  const byte = n => Math.max(0, Math.min(255, Math.round(n)));
+  function rgb(hex, light = 100) {
+    if (typeof hex !== "string" || !/^#?[0-9a-f]{6}$/i.test(hex)) {
+      throw new TypeError("Expected a six-digit RGB color");
+    }
+    if (!Number.isFinite(light)) throw new TypeError("Expected a numeric lamp setting");
+    const amount = Math.max(0, Math.min(light, 100));
+    const digits = hex.slice(-6);
+    return [8, -6, -26].map((gain, i) => {
+      const before = parseInt(digits.slice(2 * i, 2 * i + 2), 16);
+      return byte(before * (10000 + gain * amount) / 10000);
+    });
+  }
+
+  function reading(s) {
+    const source = rgb("#A0A0A0", s.light);
+    const corrected = source.map((v, i) => byte(v * s.gains[i] / 100));
+    const error = Math.max(...corrected.map(v => Math.abs(v - 160)));
+    return { source, corrected, error, solved: s.light >= 75 && error <= 2 };
+  }
+
+  return Object.freeze({ create, act, now, rgb, reading, model });
+})();
+
+if (typeof module !== "undefined" && module.exports) module.exports = CM;
+
+/* Generated by tools/train_toy.py from 2,048 synthetic RGB samples.
+   Eight swatch identities. Scores are softmax outputs, not calibrated odds. */
+const Toy = (() => {
+  "use strict";
+  const anchors = {"A1": [172, 82, 53], "P1": [245, 187, 53], "S1": [130, 158, 208], "W1": [6, 98, 87], "A2": [119, 126, 67], "P2": [250, 118, 91], "S2": [185, 134, 171], "W2": [156, 18, 87]};
+  const ids = Object.keys(anchors);
+  const net = [[[0.33192552,-0.06360572,0.27101538,1.70893556,0.04464758,0.84732552,0.68187625,1.80716075,-0.64852692,1.0983994,2.32135385,-1.09993558,0.61167108,-0.56477991,-0.04338818,0.29618539],[1.20363097,1.67619434,0.92604792,0.30387771,-1.08586625,1.30538694,-0.99821748,0.36553886,-0.30754106,0.20570105,-0.57691851,0.12406672,1.1291756,0.20827228,-1.36156794,-0.24317837],[-0.59169053,-0.10015521,1.16430915,1.63454834,-0.45971014,-1.68271524,0.29753216,-0.20846396,0.38657267,-0.15170365,0.32957966,0.75227711,-0.15322438,-0.8277178,0.50102575,1.72053038]],[-0.02963079,0.51363073,0.44406875,0.46045823,0.13753807,0.58197326,0.32058173,-0.05219729,0.27004506,0.08184469,0.08748363,0.16121595,-0.10616571,0.66989879,-0.43894233,0.20499856],[[-1.41641404,0.53758133,0.16832619,-0.22663989,-0.32016134,-1.0073177,-1.00836061,0.6057166,0.62428846,-0.04599859,-0.44254185,-0.31489419,0.10089697,-0.28035626,-1.26842506,0.09409701],[-0.69346552,0.51804505,-0.1984782,-0.87826906,-0.57445931,-0.27855234,-0.95827896,0.26786452,0.0907443,-0.04518734,-0.10866322,0.70599783,0.43002328,-0.05977985,-0.19106335,0.13691218],[0.5205294,0.19529139,0.82860101,-0.72120962,-0.50685623,-0.03458104,-1.05275971,0.88775131,-0.0217196,-0.48986414,-0.12830896,0.46305949,0.41552231,0.17674763,0.71214999,-0.44644638],[-0.21112496,-0.39748278,0.37112524,0.22963246,0.3002156,0.0552194,-1.11461172,0.27177023,1.0027249,-0.12071475,-0.29745094,0.4488177,0.36211887,-0.38342952,0.45781706,-0.25920914],[1.12565355,0.47601843,-0.02667203,0.84498996,-0.72601532,0.01214383,0.8684842,0.14307795,0.01156638,0.40294116,0.04799464,0.16795265,-0.3741978,-0.3347733,-0.02159854,0.54140222],[0.32382018,1.14007261,-0.34262479,0.17688665,-0.1552238,-1.71738663,-0.47519443,0.27027426,0.58999162,0.94673019,-0.29149776,-0.85570371,-0.23522656,-0.47474946,-1.1987207,0.14270707],[0.14961954,0.11691034,1.18959408,0.40746677,-0.42378835,0.63176371,0.83105017,-0.13161986,-0.09718963,-0.37972293,0.28879768,0.14795925,-0.48026434,0.10778659,0.22925265,-0.31935966],[0.20969554,0.31800352,-0.28836412,0.52942912,-0.56723545,0.13322144,0.28083258,0.00605387,0.7453782,-0.14475603,0.03749196,-0.79886877,0.44483656,0.23465266,-0.43819232,-0.03686743],[-0.72590248,0.71716353,0.25729315,0.27439933,0.09418669,0.17077898,0.79265608,-0.53984468,-0.01652964,-0.70772833,0.22517836,0.03674356,0.82318881,0.44215386,1.16128748,0.17804947],[0.33001616,-0.41619278,-0.12001228,-0.51794806,-0.00743998,1.04125094,0.78233022,0.08830277,1.14658538,-0.08823505,-0.47248792,-1.06639075,-0.24887308,-0.64020752,-0.71018933,-0.38933315],[0.28012596,-0.43034018,0.33466786,0.97226373,-0.47681093,0.28174496,0.13211352,-0.01311792,0.13021337,-0.43890866,-0.0502543,-0.17953288,-0.29356401,0.09413487,-0.6491801,-0.39411336],[-1.23558178,0.33166431,0.06803264,0.67157377,-0.35991283,-0.90328919,0.64846245,0.3179378,-0.07012368,-0.68331286,1.01906841,0.17484181,0.65256669,-0.37017652,0.39825978,-0.09052881],[-0.59569022,0.48600818,0.30668352,-0.01586733,-0.18299078,-0.10883917,-0.84195569,0.28480372,0.15547813,-0.32833944,-0.43636778,0.01129707,0.09885662,0.00071945,-0.34655118,0.24825003],[-0.00389228,0.89812787,-0.35297648,-0.15622508,0.41225575,0.55327503,0.4329766,-0.54086739,-0.78442835,0.63562531,0.55849244,-0.39861912,1.04559644,0.13042469,0.56003353,0.93345622],[-0.86462459,-0.31243027,0.4884266,0.30048069,0.13594149,0.89341888,-0.02122023,0.61354595,-0.33634897,-0.2573942,-0.79374068,0.31562266,0.33392663,-0.39490795,-0.33443088,0.72011392],[0.58956296,0.60481522,-0.18344509,-0.62946157,0.27356747,0.80155685,0.47310597,0.19332646,0.85933476,0.46953161,0.41251553,0.5966543,0.52407364,-0.47728672,0.57282215,-0.06229992]],[0.44454035,0.11420047,0.01368593,-0.31415889,-0.12329706,0.45369208,0.45390263,-0.16194018,0.09687896,0.53234385,-0.02537172,0.32068019,0.57175179,-0.14245025,0.18037139,0.23891823],[[1.30623935,-0.82485124,-0.67084158,-0.21408251,-0.39367855,-0.15674914,0.71943264,-0.13077786],[0.43961698,0.77225574,-0.08761845,-0.05224835,0.79625759,-0.45846785,-1.06296502,-0.35233449],[-0.66541138,-0.5280358,0.05243779,-0.49518967,-0.32785631,-0.00903059,0.31148889,0.57869217],[0.68306206,0.21675565,0.13192877,0.72918782,-0.47171976,1.82639764,-0.3851461,0.59805941],[-0.18555909,0.02054439,-0.67594648,0.7465027,-0.66116422,-0.14373133,0.09391522,0.0546591],[-1.04973061,-0.84413797,-0.68728199,-0.47087842,-0.3455234,-1.16528122,0.40179029,0.66986205],[0.52288664,-0.96347826,-0.73169684,0.35707033,-1.1752792,-0.77335005,-0.48690411,0.79834261],[0.19388486,0.52403422,0.51520543,-0.33942542,0.03670826,-0.06552487,0.47150893,0.66059412],[-0.38146582,0.29030631,-0.3636314,-0.52184132,-0.56183751,0.40539645,0.4686191,-1.0493862],[0.28590282,-0.02233115,-0.43203499,-0.27300168,1.36058363,-0.70963595,-0.39711669,-0.74599677],[-0.5672703,-0.28671511,-0.07079032,0.47038163,-0.4802511,-0.75568037,-0.25365995,-0.86682012],[-0.35677048,-0.51024986,1.2538851,-0.47597633,-0.0860308,0.13846895,-0.53989162,0.43996219],[-1.39017201,0.0687673,0.54196761,0.74547403,0.26927271,-0.44147381,0.44474788,-0.346183],[0.11171886,-0.05907213,-0.16173394,0.07470844,0.00301767,0.000778,0.15305893,-0.20735649],[0.20103364,-0.51711008,0.40480352,0.48911806,-0.84451038,-0.17613435,-0.73951897,-0.6606179],[-0.58314272,-0.42808499,-0.35944886,-0.22344081,0.7601096,-0.16269143,-0.48057769,-0.04802892]],[0.43759829,-0.22686355,-0.30637023,0.10008446,0.54782474,-0.24295062,0.05907225,0.39319545]];
+
+  function dense(x, w, b, relu) {
+    return b.map((bias, j) => {
+      const z = x.reduce((sum, value, i) => sum + value * w[i][j], bias);
+      return relu ? Math.max(0, z) : z;
+    });
+  }
+
+  function predict(rgb) {
+    if (!Array.isArray(rgb) || rgb.length !== 3 ||
+        !Array.from(rgb).every(x => Number.isInteger(x) && x >= 0 && x <= 255)) {
+      throw new RangeError("Expected an 8-bit RGB triple.");
+    }
+    const a = dense(rgb.map(x => (x - 128) / 64), net[0], net[1], true);
+    const b = dense(a, net[2], net[3], true);
+    const z = dense(b, net[4], net[5], false);
+    const top = Math.max(...z);
+    const score = 1 / z.reduce((sum, v) => sum + Math.exp(v - top), 0);
+    return { id: ids[z.indexOf(top)], score };
+  }
+
+  const byte = x => Math.max(0, Math.min(255, Math.round(x)));
+
+  function camera(id, exposure = 100, warm = 0, fix = false) {
+    if (!ids.includes(id) || !Number.isInteger(exposure) || exposure < 35 || exposure > 190 ||
+        !Number.isInteger(warm) || warm < 0 || warm > 100 || typeof fix !== "boolean") {
+      throw new RangeError("Expected a fabric ID, 35–190% exposure, 0–100% warmth and a boolean correction flag.");
+    }
+    // Simple channel gain model. Light and exposure are applied before rounding.
+    const gains = [8, -6, -26].map(g => (10000 + g * warm) * exposure);
+    const raw = anchors[id].map((x, i) => byte(x * gains[i] / 1000000));
+    const reference = gains.map(g => byte(160 * g / 1000000));
+    const clipped = raw.includes(255) || reference.includes(255);
+    const rgb = fix ? raw.map((x, i) => byte(x * 160 / reference[i])) : raw.slice();
+    return { rgb, raw, reference, clipped, ...predict(rgb) };
+  }
+  return Object.freeze({predict, camera});
+})();
+if (typeof module !== "undefined" && module.exports) module.exports = Toy;
+
+const Lab = (() => {
+  'use strict';
+  const tags=Object.freeze(Object.keys(FABRICS));
+  const game=()=>({tag:'P2',exposure:100,light:0,fix:false,stage:0});
+  function create(){
+    const s=CM.create();
+    CM.act(s,'stock',['A1','P2',...tags.filter(k=>!['A1','P2'].includes(k))]);
+    s.tab='model';
+    return {s,game:game(),draft:s.stock.slice(),bet:null,details:false,hint:false,usable:false};
+  }
+  function activate(lab,id,value){
+    const s=lab.s,g=lab.game;
+    const [cmd,arg]=id.split('/');
+    if(cmd==='compare'&&s.tab==='model'){
+      if(s.phase==='first'&&g.tag==='P2'&&s.stock.includes('P2')&&s.stock.includes('A1')){
+        s.pair=['A1','P2'];
+      }
+      return CM.act(s,'tab','mirror');
+    }
+    if(cmd==='tab'||cmd==='goto'){
+      if(arg==='setup')lab.draft=s.stock.slice();
+      return CM.act(s,'tab',arg);
+    }
+    if(cmd==='reset'||cmd==='again'){
+      if(!CM.act(s,cmd))return false;
+      lab.game=game();lab.draft=s.stock.slice();lab.bet=null;lab.usable=false;lab.hint=false;lab.details=false;
+      if(cmd==='reset')s.tab='model';
+      return true;
+    }
+    switch(s.tab){
+      case 'model':
+        if(cmd==='details'){lab.details=!lab.details;return true;}
+        if(cmd==='fix'){
+          g.fix=!g.fix;
+          if(g.tag==='P2'&&g.light===0&&g.fix){
+            if(g.exposure===65)g.stage=Math.max(2,g.stage);
+            if(g.exposure===190&&g.stage>=2)g.stage=Math.max(3,g.stage);
+          }
+          return true;
+        }
+        if(cmd==='preset'&&['dim','normal','clip'].includes(arg)){
+          g.exposure={dim:65,normal:100,clip:190}[arg];g.light=0;g.fix=false;
+          if(g.tag==='P2'){
+            if(arg==='dim')g.stage=Math.max(1,g.stage);
+            if(arg==='normal'&&g.stage===3)g.stage=4;
+          }
+          return true;
+        }
+        if(cmd==='newtag'){
+          const next=tags[(tags.indexOf(g.tag)+1)%tags.length];
+          lab.game=game();lab.game.tag=next;return true;
+        }
+        if(!Number.isInteger(value))return false;
+        if(cmd==='exposure'&&value>=35&&value<=190){g.exposure=value;
+          if(g.tag==='P2'&&g.light===0&&value===65&&!g.fix)g.stage=Math.max(1,g.stage);
+          return true;}
+        if(cmd==='warmth'&&value>=0&&value<=100){g.light=value;return true;}
+        return false;
+      case 'balance':
+        if(cmd==='gain')return CM.act(s,cmd,[Number(arg),value]);
+        if(cmd==='lamp')return CM.act(s,'light',value);
+        if(cmd==='hint'){lab.hint=!lab.hint;return true;}
+        if(cmd==='retry'){lab.hint=false;return CM.act(s,cmd);}
+        return false;
+      case 'setup':
+        if(cmd==='stock'&&tags.includes(arg)){
+          lab.draft=lab.draft.includes(arg)?lab.draft.filter(k=>k!==arg):[...lab.draft,arg];
+          return true;
+        }
+        if(cmd==='presetStock'){lab.draft=tags.slice(0,arg==='all'?8:4);return true;}
+        if(cmd==='apply'){
+          if(!CM.act(s,'stock',lab.draft))return false;
+          lab.bet=null;lab.usable=false;lab.hint=false;lab.details=false;lab.game=game();return true;
+        }
+        return false;
+      case 'report':
+        if(cmd==='condition'&&CM.act(s,'condition',arg)){lab.bet=null;lab.usable=false;return true;}
+        if(cmd==='subset'&&lab.bet&&CM.model[s.condition].rejected){lab.usable=!lab.usable;return true;}
+        if(cmd==='bet'&&['yes','no','skip','reset'].includes(arg)){lab.usable=false;lab.bet=arg==='reset'?null:arg;return true;}
+        return false;
+      case 'mirror':return ['next','vote','guess'].includes(cmd)&&CM.act(s,cmd,arg);
+    }
+    return false;
+  }
+  function shortcut(lab,key){
+    if(key==='Escape')return 'reset';
+    const s=lab.s;
+    if(s.tab==='report'&&!lab.bet) return {'1':'bet/yes','2':'bet/no'}[key];
+    if(s.tab!=='mirror')return;
+    if(s.phase==='vote1'||s.phase==='vote2'){
+      const v=[...s.pair,'tie','skip'][Number(key)-1];
+      if(v)return 'vote/'+v;
+    }else if(s.phase==='predict'){
+      const v=['up','down','same','skip'][Number(key)-1];
+      if(v)return 'guess/'+v;
+    }else if((s.phase==='first'||s.phase==='second')&&['Enter',' '].includes(key))return 'next';
+  }
+  return Object.freeze({create,activate,shortcut,tags});
+})();
+
+// Keep the controls and fabric surfaces alive across updates. Only the choice
+// row changes shape during a visit. QR bitmaps depend on stock, never a visitor.
+const View = (() => {
+  'use strict';
+  const el=id=>document.getElementById(id);
+  const op=id=>document.querySelector('[data-op="'+id+'"]');
+  const name=k=>FABRICS[k].name;
+  const base=k=>FABRICS[k].colors[2];
+  const label=k=>FABRICS[k]?k+'  '+name(k):k==='tie'?'Both equally':'Skipped';
+  const rgb=values=>'rgb('+values.join(',')+')';
+  function text(node,value){
+    if(typeof node==='string')node=el(node);
+    if(node.textContent!==value)node.textContent=value;
+  }
+  function show(node,visible){
+    if(typeof node==='string')node=el(node);
+    if(node.hidden===!!visible)node.hidden=!visible;
+  }
+  function pressed(id,active){
+    const node=op(id);
+    if(node.getAttribute('aria-pressed')!==String(active))node.setAttribute('aria-pressed',active);
+  }
+  function make(parent,type,content){
+    const n=document.createElement(type);
+    if(content)n.textContent=content;
+    parent.appendChild(n);
+    return n;
+  }
+  function button(parent,id,caption,style=''){
+    const b=make(parent,'button',caption);
+    b.dataset.op=id;b.className=style;
+    return b;
+  }
+  function paint(element,value){
+    const node=el(element);
+    if(node.style.getPropertyValue('--color')!==value)node.style.setProperty('--color',value);
+  }
+  const sliders=new Map();
+  function range(parent,id,title,low,high,color){
+    const group=make(el(parent),'label',title);
+    const value=make(group,'output'), input=make(group,'input');
+    input.type='range';input.min=low;input.max=high;input.dataset.op=id;
+    input.setAttribute('aria-label',title);
+    input.style.setProperty('--track',color);
+    sliders.set(id,{input,value});
+  }
+  function setSlider(id,v){
+    const {input,value}=sliders.get(id);
+    if(+input.value!==v)input.value=v;
+    text(value,v+'%');
+    if(input.getAttribute('aria-valuetext')!==v+'%')input.setAttribute('aria-valuetext',v+'%');
+  }
+  function mount(){
+    range('light-sliders','exposure','Exposure',35,190,'#006958');
+    range('light-sliders','warmth','Lamp warmth',0,100,'#bd6d12');
+    range('calibrate','lamp','Lamp warmth',0,100,'#bd6d12');
+    ['Red','Green','Blue'].forEach((c,i)=>range('calibrate','gain/'+i,c+' gain',65,165,['#b54537','#218365','#396ab9'][i]));
+    for(const title of ['Target','Under lamp','Corrected']){
+      const cell=make(el('patches'),'div');
+      make(cell,'small',title);make(cell,'b');make(cell,'output');
+    }
+    for(const t of Lab.tags){
+      const b=button(el('inventory'),'stock/'+t);
+      make(b,'i').style.background=base(t);
+      make(b,'span',label(t));
+    }
+    for(const [k,v] of Object.entries(CM.model))button(el('conditions'),'condition/'+k,v.label);
+    for(let i=0;i<3;i++){make(el('legend'),'span');make(el('sensor'),'span')}
+    for(let i=0;i<5;i++)make(el('palette'),'div');
+    make(el('pair-key'),'span');make(el('pair-key'),'span');
+  }
+
+  function challenge({game:g,details,s}){
+    const data=Toy.camera(g.tag,g.exposure,g.light,g.fix);
+    const ok=g.tag===data.id,plain=g.exposure===100&&!g.light&&!g.fix;
+    paint('known',base(g.tag));paint('seen',rgb(data.rgb));
+    text('actual',label(g.tag));text('prediction',label(data.id));
+    text('guess-label',g.fix?'AI after correction':'AI prediction');
+    el('prediction').classList.toggle('wrong',!ok);
+    text('confidence',(data.score>.99995?'>99.99':(100*data.score).toFixed(2))+'%');
+    text('fix-label',g.fix?'Undo correction':'Use gray card');
+    pressed('fix',g.fix);
+    let cue,action;
+    if(data.clipped){
+      cue=g.fix?'The card can’t restore clipped color. Choose Neutral to start fresh.':'The sensor hit its limit of 255. Can the gray card still fix it?';
+      action=g.fix?'preset/normal':'fix';
+    }else if(!ok){
+      cue=g.fix?'Still a mismatch. Try Neutral to get a new reading.':data.score>.9?'A high score, but the wrong fabric. Try the gray card.':'The fabric stayed the same. Try the gray card to correct the label.';
+      action=g.fix?'preset/normal':'fix';
+    }else if(g.fix){
+      cue='The label matches. Try Overexpose to see where the fix breaks.';
+      action='preset/clip';
+    }else if(plain&&g.stage===4){
+      cue='Challenge complete! Now compare the two fabrics yourself.';
+      action='compare';
+    }else if(plain){
+      cue='Keep '+name(g.tag)+' in place. Try Dim and watch the AI’s prediction.';
+      action='preset/dim';
+    }else{
+      cue='The label still matches. Try a stronger light change.';
+      action='preset/clip';
+    }
+    text('cue',cue);
+    for(const [k,v] of [['dim',65],['normal',100],['clip',190]])pressed('preset/'+k,g.exposure===v&&!g.light);
+    for(const id of ['preset/dim','preset/normal','preset/clip','fix','compare'])op(id).classList.toggle('primary',action===id);
+    text('compare-label',s.phase!=='first'?'Resume Fabric Lab':g.tag==='P2'&&s.stock.includes('A1')&&s.stock.includes('P2')?'Compare the pair':'Try Fabric Lab');
+    show('engineering',details);
+    op('details').setAttribute('aria-expanded',String(details));
+    text('details-label',details?'Hide sliders':'RGB & sliders');
+    if(!details)return;
+    setSlider('exposure',g.exposure);setSlider('warmth',g.light);
+    const readings=[['Sensor',data.raw],['Gray card',data.reference],['AI input',data.rgb]];
+    readings.forEach(([k,v],i)=>text(el('sensor').children[i],k+'  '+v.join(' · ')));
+    text('explain',data.clipped?'Several light levels can all read 255. No calculation can tell which one was there.':
+      g.fix?'Each channel is scaled by 160 ÷ its gray-card reading. The network itself never changes.':
+      'The network trained on simulated RGB near eight neutral colors. A high score can still be wrong.');
+  }
+
+  const codes=new Map();
+  function palette(k){
+    text('palette-name',FABRICS[k].season+'-inspired palette');
+    FABRICS[k].colors.forEach((c,i)=>{
+      const tile=el('palette').children[i];
+      tile.style.borderColor=c;text(tile,c);
+    });
+    if(!codes.has(k)){
+      const canvas=document.createElement('canvas');canvas.width=canvas.height=225;
+      const ctx=canvas.getContext('2d');
+      ctx.fillStyle='white';ctx.fillRect(0,0,225,225);ctx.fillStyle='black';
+      FABRICS[k].qr.forEach((row,y)=>{
+        for(let x=0;x<row.length;x++)if(row[x]==='1')ctx.fillRect(20+x*5,20+y*5,5,5);
+      });
+      codes.set(k,canvas);
+    }
+    el('qr').getContext('2d').drawImage(codes.get(k),0,0);
+  }
+  function fabric(s){
+    const {id,warm}=CM.now(s),p=s.phase;
+    const [a,b]=s.pair;
+    const done=p==='result';
+    show('round',!done);show('result',done);
+    if(done){
+      const valid=!!FABRICS[s.last];
+      text('fabric-title',valid&&FABRICS[s.first]?(s.last===s.first?'You kept your pick.':'You changed your pick.'):'Two lights, two choices.');
+      text('fabric-cue',valid?'Your second pick inspired this palette. Light and viewing order can both affect preference.':'Your taste is personal. Light and viewing order can both affect preference.');
+      text('choice-a',label(s.first));text('choice-b',label(s.last));
+      show('personal',valid);show('save',valid);show('no-choice',!valid);
+      if(valid)palette(s.last);
+      return;
+    }
+    const blue=v=>CM.rgb(base(b),v)[2];
+    const prompt={
+      first:['Can light change your pick?','Remember '+name(a)+'. Next you’ll see '+name(b)+' under the same light.'],
+      vote1:['Which fabric do you prefer?','Both fabrics were under neutral light. Choose one, call a tie or skip.'],
+      predict:['What happens to blue?','Hold '+name(b)+' still. Predict how its blue reading will change under warmer light.'],
+      second:[(s.guess==='down'?'You got it! ':'')+'Blue fell from '+blue(0)+' to '+blue(100)+'.','Only the light changed. This simulated warm lamp reduces the blue signal by 26%.'],
+      vote2:['Which do you prefer now?','You’ve seen both fabrics under warm light. The number keys still mean the same fabrics.']
+    }[p];
+    text('fabric-title',prompt[0]);text('fabric-cue',prompt[1]);
+    paint('strip',rgb(CM.rgb(base(id),warm?100:0)));
+    text('in-view',label(id));text('lamp-label',warm?'Warm light':'Neutral light');
+    const voting=p==='vote1'||p==='vote2';
+    show('pair-key',!voting);
+    s.pair.forEach((k,i)=>{
+      const slot=el('pair-key').children[i];
+      text(slot,(i+1)+'　'+label(k)+(k===id?'  ·  In view':''));
+      slot.classList.toggle('active',k===id);
+    });
+    const choices=el('choices');
+    choices.replaceChildren();
+    if(voting){
+      [...s.pair,'tie','skip'].forEach((k,i)=>button(choices,'vote/'+k,(i+1)+'　'+(k==='skip'?'Skip':label(k)),'outlined'));
+    }else if(p==='predict'){
+      ['up','down','same','skip'].forEach((k,i)=>button(choices,'guess/'+k,(i+1)+'　'+['Goes up','Goes down','Stays the same','Skip'][i],'outlined'));
+    }else button(choices,'next','Next fabric  →','primary');
+  }
+
+  function balance({s,hint}){
+    const {source,corrected,error,solved}=CM.reading(s);
+    [[160,160,160],source,corrected].forEach((v,i)=>{
+      const cell=el('patches').children[i];
+      cell.children[1].style.backgroundColor=rgb(v);text(cell.lastElementChild,v.join('  '));
+    });
+    setSlider('lamp',s.light);
+    s.gains.forEach((v,i)=>setSlider('gain/'+i,v));
+    const worst=corrected.findIndex(v=>Math.abs(v-160)===error);
+    const help=(corrected[worst]>160?'Lower ':'Raise ')+['red','green','blue'][worst]+' gain to bring that channel closer to 160.';
+    text('feedback',solved?'Calibration complete! All three channels are near 160 under warm light.':
+      s.light<75?'Bring the warm light back to 75% or higher.':
+      hint?'160 ÷ measured value × 100. Try '+source.map(v=>Math.round(16000/v)+'%').join(' / ')+'.':help);
+    show(op('goto/model'),solved);show(op('hint'),!solved);
+    text(op('hint'),hint?'Hide hint':'Show a hint');
+  }
+
+  function report({s,usable,bet}){
+    const k=s.condition, row=CM.model[k];
+    for(const key of Object.keys(CM.model))pressed('condition/'+key,key===k);
+    show('forecast',!bet);show('outcomes',!!bet);
+    if(!bet)return;
+    const n=usable?565-row.rejected:565;
+    const score=total=>(row.same/total*100).toFixed(1)+'%';
+    text('fraction',row.same+' of '+n+' kept the same pair ('+score(n)+')');
+    [row.same,row.changed,row.rejected].forEach((v,i)=>{
+      el('bars').children[i].style.width=(usable&&i===2?0:v/n*100)+'%';
+      text(el('legend').children[i],v+' '+['same pair','changed pair',usable?'excluded':'rejected'][i]);
+    });
+    const lead=bet==='skip'?'':(bet==='yes')===(row.same>=509)?'You called it. ':'A surprise! ';
+    text('interpret',usable?'Excluding rejected repeats raises the rate. Counting all 565 gives '+score(565)+'.':
+      lead+(row.rejected?'What happens if you exclude the '+row.rejected+' rejected repeats?':
+       'All 565 repeats were usable. The goal is at least 509 matching pairs.'));
+    show(op('subset'),!!row.rejected);
+    text(op('subset'),usable?'Count all 565':'Count usable only');
+  }
+  function setup({draft}){
+    for(const t of Lab.tags)pressed('stock/'+t,draft.includes(t));
+    show(op('apply'),draft.length>=2);show('minimum',draft.length<2);
+  }
+  let lastTab;
+  function render(lab,id){
+    const tab=lab.s.tab;
+    if(lastTab!==tab){
+      for(const section of el('figure').children){
+        show(section,section.id===tab);
+        pressed('tab/'+section.id,section.id===tab);
+      }
+      if(lastTab)el(lastTab).classList.remove('enter');
+      if(lastTab)el(tab).classList.add('enter');
+      lastTab=tab;
+    }
+    if(tab==='model')challenge(lab);
+    if(tab==='balance')balance(lab);
+    if(tab==='mirror')fabric(lab.s);
+    if(tab==='report')report(lab);
+    if(tab==='setup')setup(lab);
+    if(id==='next'||id?.startsWith('guess/'))animate(el('strip'));
+    if(id==='fix'||id?.startsWith('preset/'))animate(el('seen'));
+  }
+  function animate(node){
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    node.getAnimations().forEach(a=>a.cancel());
+    node.animate([{opacity:.78,transform:'translateY(3px)'},{opacity:1,transform:'none'}],{duration:155,easing:'ease-out'});
+  }
+  function clear(){
+    for(const id of ['choice-a','choice-b','palette-name','fabric-cue','fabric-title','in-view','feedback','fraction','interpret'])text(id,'');
+    for(const id of ['palette','sensor','pair-key','legend'])for(const n of el(id).children)text(n,'');
+    for(const n of el('patches').children){n.children[1].style.backgroundColor='';text(n.lastElementChild,'')}
+    el('strip').style.removeProperty('--color');
+    el('choices').replaceChildren();
+    el('qr').getContext('2d').clearRect(0,0,225,225);
+    for(const n of el('palette').children)n.style.borderColor='';
+    for(const slider of sliders.values()){slider.input.value=100;slider.input.removeAttribute('aria-valuetext');text(slider.value,'')}
+    show('result',false);
+  }
+  return {mount,render,clear};
+})();
+
+// Button actions commit in the input event. Only continuous updates share a paint.
+(() => {
+  'use strict';
+  const lab=Lab.create(), idleMs=120000;
+  let timer,deadline,last,frame;
+  function paint(id){
+    if(frame)cancelAnimationFrame(frame);
+    frame=null;
+    View.render(lab,id);
+  }
+  function reset(){
+    clearTimeout(timer);
+    deadline=last=null;
+    Lab.activate(lab,'reset');
+    View.clear();
+    paint('reset');
+  }
+  function execute(id,value){
+    if(id==='reset'){reset();return}
+    if(!Lab.activate(lab,id,value))return;
+    clearTimeout(timer);
+    deadline=performance.now()+idleMs;
+    timer=setTimeout(reset,idleMs);
+    if(value!==undefined){
+      if(!frame)frame=requestAnimationFrame(()=>paint(id));
+    }else{
+      if(['again','apply'].includes(id))View.clear();
+      paint(id);
+    }
+  }
+  function control(target){
+    const node=target.closest('[data-op]');
+    return node&&!node.closest('[hidden]')?node:null;
+  }
+  document.addEventListener('input',e=>{
+    const node=control(e.target);
+    if(node?.type==='range')execute(node.dataset.op,Number(node.value));
+  });
+  document.addEventListener('click',e=>{
+    const node=control(e.target);
+    if(!node||node.tagName!=='BUTTON')return;
+    const id=node.dataset.op;
+    if(e.detail>0){
+      // Protect a second press on a newly exposed action, never lock all controls.
+      if(last && e.detail>=2 && id!=='reset' && (id!==last.id||last.label!==node.textContent)
+          && Math.hypot(e.clientX-last.x,e.clientY-last.y)<=7)return;
+      last={id,x:e.clientX,y:e.clientY,label:node.textContent};
+      node.blur();
+    }else last=null;
+    execute(id);
+  });
+  document.addEventListener('keydown',e=>{
+    if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey)return;
+    if(e.repeat&&['Enter',' ','1','2','3','4','Escape'].includes(e.key)){
+      e.preventDefault();return;
+    }
+    if((e.key==='Enter'||e.key===' ')&&e.target.tagName==='BUTTON')return;
+    if(e.target.type==='range'&&e.key!=='Escape')return;
+    const id=Lab.shortcut(lab,e.key);
+    if(id){e.preventDefault();last=null;execute(id)}
+  });
+  document.addEventListener('visibilitychange',()=>{
+    if(!document.hidden&&deadline&&performance.now()>=deadline)reset();
+  });
+  window.addEventListener('pagehide',reset);
+  View.mount();
+  paint();
+})();
+
+</script></body></html>

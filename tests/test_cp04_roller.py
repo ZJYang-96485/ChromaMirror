@@ -242,17 +242,17 @@ class InterfaceTests(unittest.TestCase):
                     s.act(action)
                     self.inspect(s)
 
-    def test_transition_cannot_leak_a_vote(self):
-        from chromamirror.roller.ui import visitor, between
-        s = Session()
-        for _,action,_ in visit(False):
-            before = visitor(s)
-            s.act(action)
-            after = visitor(s)
-            if action in ("next","warm"):
-                for step in range(11):
-                    frame = between(before,after,action,step/10)
-                    self.assertEqual([b[4] for b in frame.buttons],["cancel"])
+    def test_static_swatches_cache_only_artwork_and_respect_light(self):
+        from chromamirror.roller.ui import roller_items, fabric_color
+        roller_items.cache_clear()
+        for tag in ALL:
+            art = roller_items((tag,), False)
+            warm_art = roller_items((tag,), True)
+            self.assertIs(art, roller_items((tag,), False))
+            self.assertNotEqual(art, warm_art)
+            for warm, display in ((False,art),(True,warm_art)):
+                self.assertIn(fabric_color(tag,warm), [i[5] for i in display if i[0]=="box"])
+                self.assertEqual([i[3] for i in display if i[0]=="text"], [tag])
 
     def test_qr_pixels_are_square_and_have_quiet_zone(self):
         from chromamirror.roller.ui import qr_rectangles
@@ -356,9 +356,11 @@ class ControllerTests(unittest.TestCase):
         event = SimpleNamespace(x=view.ox+(x+w/2)*view.scale,y=view.oy+(y+h/2)*view.scale)
         view.c.callbacks["<Button-1>"](event)
 
-    def frame(self, dt):
-        self.t += dt
-        self.root.timers.pop(self.app.animation)()
+    def click_at(self, view, x, y, delay=.04):
+        from types import SimpleNamespace
+        self.t += delay
+        event = SimpleNamespace(x=view.ox+x*view.scale,y=view.oy+y*view.scale)
+        view.c.callbacks["<Button-1>"](event)
 
     def test_booth_clicks_and_keys_keep_windows_in_sync(self):
         self.open(True)
@@ -392,36 +394,84 @@ class ControllerTests(unittest.TestCase):
         self.app.close()
         self.assertTrue(self.root.closed)
 
-    def test_demo_tween_and_double_press(self):
+    def test_demo_blocked_input_regression(self):
+        # Both picks can come from keys or clicks immediately after Next.
+        for first, second, method in product(("1","2"), ("1","2"), ("key","tap")):
+            with self.subTest(first=first, second=second, method=method):
+                self.open(False)
+                def pick(key):
+                    if method=="key":
+                        self.key(self.v,key,delay=.04)
+                    else:
+                        self.tap(self.v,"pick:"+self.s.pair[int(key)-1],delay=.04)
+                self.tap(self.v,"start")
+                self.tap(self.v,"next",delay=.10)
+                self.assertEqual(self.s.phase,"neutral_vote")
+                pick(first)
+                self.assertEqual(self.s.first,self.s.pair[int(first)-1])
+                self.tap(self.v,"warm",delay=.04)
+                self.assertTrue(self.s.warm)
+                self.tap(self.v,"next",delay=.04)
+                pick(second)
+                self.assertEqual(self.s.result_id,self.s.pair[int(second)-1])
+                self.assertTrue(any(t[0]=="qr" for t in self.v.scene.items))
+                self.assertEqual(list(self.root.timers),[self.app.timer])
+                self.tap(self.v,"done",delay=.04)
+                self.assertEqual(self.s.phase,"home")
+                self.assertFalse(any(t[0]=="qr" for t in self.v.scene.items))
+
+    def test_same_spot_repeat_never_votes_or_changes_the_lamp(self):
+        self.open(False)
+        self.click_at(self.v,600,642)
+        self.click_at(self.v,603,644)
+        self.assertEqual(self.s.phase,"show_a")
+        self.click_at(self.v,600,642,delay=.20)
+        self.click_at(self.v,601,642)
+        self.assertEqual(self.s.phase,"neutral_vote")
+        self.assertIsNone(self.s.first)
+        self.tap(self.v,"pick:P1",delay=.04)
+        self.click_at(self.v,569,625)
+        self.assertEqual(self.s.phase,"switch")
+        self.assertFalse(self.s.warm)
+        self.key(self.v,"Return",delay=.01)
+        self.assertTrue(self.s.warm)
+
+    def test_held_keys_are_suppressed_but_distinct_events_work(self):
         self.open(False)
         self.key(self.v,"Return",release=False)
-        self.key(self.v,"Return")
+        self.key(self.v,"Return",delay=.4)
         self.assertEqual(self.s.phase,"show_a")
-        self.tap(self.v,"next")
-        self.frame(.18)
-        self.key(self.v,"2",delay=.01)
-        self.assertIsNone(self.s.first)
-        self.frame(.30)
-        self.key(self.v,"1")
-        self.tap(self.v,"warm",delay=.06)
-        self.assertFalse(self.s.warm)
-        self.tap(self.v,"warm")
-        self.frame(.24)
-        self.frame(.6)
-        self.assertEqual(self.s.phase,"show_b")
-        self.tap(self.v,"next")
-        self.frame(.55)
-        self.tap(self.v,"pick:P1")
-        self.assertTrue(any(t[0]=="qr" for t in self.v.scene.items))
-        self.tap(self.v,"done")
-        self.assertEqual(self.s.phase,"home")
+        self.key(self.v,"Return",delay=.01)
+        self.key(self.v,"KP_1",delay=.01)
+        self.assertEqual(self.s.first,"A1")
+        self.key(self.v,"space",delay=.01)
+        self.key(self.v,"space",delay=.01)
+        self.key(self.v,"KP_2",delay=.01)
+        self.assertEqual(self.s.result_id,"P1")
 
-    def test_abort_during_slide_and_idle_on_lamp(self):
+    def test_no_global_lockout_between_windows(self):
+        self.open(True)
+        self.tap(self.h,"ready")
+        self.tap(self.v,"start",delay=.01)
+        self.tap(self.h,"tag:A1",delay=.01)
+        self.tap(self.v,"next",delay=.01)
+        self.tap(self.h,"tag:P1",delay=.01)
+        self.key(self.v,"2",delay=.01)
+        self.assertEqual(self.s.phase,"switch")
+        self.assertEqual(self.s.first,"P1")
+        self.key(self.v,"Return",delay=.01)
+        self.assertFalse(self.s.warm)
+        self.tap(self.h,"warm",delay=.01)
+        self.assertTrue(self.s.warm)
+        self.key(self.h,"Escape",delay=.01)
+        self.assertEqual(self.s.phase,"check")
+
+    def test_abort_after_cut_and_idle_on_lamp(self):
         self.open(False)
         self.tap(self.v,"start")
         self.tap(self.v,"next")
-        self.assertTrue(self.app.busy)
-        self.key(self.v,"Escape",delay=.1)
+        self.assertEqual(self.s.phase,"neutral_vote")
+        self.key(self.v,"Escape",delay=.01)
         self.assertEqual(self.s.phase,"home")
         self.assertFalse(self.app.busy)
         self.assertIsNone(self.app.animation)
